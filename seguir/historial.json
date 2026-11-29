@@ -69,6 +69,76 @@
       "sector": "asociación de autónomos",
       "url": "https://www.instagram.com/uatae_es/",
       "fecha": "2026-11-28"
+    },
+    {
+      "nombre": "La Navaja Barbershop",
+      "ciudad": "Sevilla",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/lanavajabarber/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Le Barbier",
+      "ciudad": "Sevilla",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/lebarbierbarberias/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Barbería Artesanal",
+      "ciudad": "Sevilla",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/artesanalbarberia/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "M.barbers Pinomontano",
+      "ciudad": "Sevilla",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/m.barberspinomontano/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "KatuVet Medicina Felina",
+      "ciudad": "Bilbao",
+      "sector": "veterinaria",
+      "url": "https://www.instagram.com/katuvet.bilbao/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Clínica Veterinaria Abereen Santutxu",
+      "ciudad": "Bilbao",
+      "sector": "veterinaria",
+      "url": "https://www.instagram.com/abereenklinikasantutxu/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Clínicas Veterinarias Ensanche",
+      "ciudad": "Bilbao",
+      "sector": "veterinaria",
+      "url": "https://www.instagram.com/clinicasveterinariasensanche/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Green Pet / Green Vet",
+      "ciudad": "Bilbao",
+      "sector": "veterinaria y tienda de mascotas",
+      "url": "https://www.instagram.com/greenpet.bilbao/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Cámara de Comercio de Sevilla",
+      "ciudad": "Sevilla",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaradesevilla/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Cámara de Comercio de España",
+      "ciudad": "España",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaracomercio_es/",
+      "fecha": "2026-11-29"
     }
   ],
   "facebook": [
@@ -141,6 +211,76 @@
       "sector": "asociación de autónomos",
       "url": "https://www.facebook.com/ata.aragon/",
       "fecha": "2026-11-28"
+    },
+    {
+      "nombre": "La Navaja Barbershop",
+      "ciudad": "Sevilla",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/navajabarberia/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "La Barbería de la Alfalfa",
+      "ciudad": "Sevilla",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/labarberiadelaalfalfa/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "El Jardín del Barbero",
+      "ciudad": "Sevilla",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/eljardindelbarbero/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Baños25 Barbería",
+      "ciudad": "Sevilla",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/Banos25barberia/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "BRIS Clínica Veterinaria",
+      "ciudad": "Bilbao",
+      "sector": "veterinaria",
+      "url": "https://www.facebook.com/BrisCV/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Clínica Veterinaria Garellano",
+      "ciudad": "Bilbao",
+      "sector": "veterinaria",
+      "url": "https://www.facebook.com/clinicaveterinariagarellano/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Clínica Veterinaria Bidarte",
+      "ciudad": "Bilbao",
+      "sector": "veterinaria",
+      "url": "https://www.facebook.com/centroveterinarioramonycajal/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Clínica Veterinaria Txurdinaga",
+      "ciudad": "Bilbao",
+      "sector": "veterinaria",
+      "url": "https://www.facebook.com/p/Cl%C3%ADnica-Veterinaria-Txurdinaga-100057068335411/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Cámarabilbao",
+      "ciudad": "Bilbao",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/CamaraBilbao/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "CECOBI",
+      "ciudad": "Bizkaia",
+      "sector": "confederación de comercio",
+      "url": "https://www.facebook.com/CecobiBizkaia/",
+      "fecha": "2026-11-29"
     }
   ]
 }
