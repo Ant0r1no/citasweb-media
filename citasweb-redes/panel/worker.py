@@ -26,7 +26,7 @@ def _parar(*_):
 
 
 def sincronizar():
-    for path, as_json in ((datos.CAL, True), (datos.TIKTOK, True), (datos.VOZ, True), (datos.ESTADO, False), (reserva.INDICE, True)):
+    for path, as_json in ((datos.CAL, True), (datos.TIKTOK, True), (datos.VOZ, True), (datos.ESTADO, False), (reserva.INDICE, True), ("informes/avisos.md", False)):
         try:
             gh.leer_archivo(path, as_json=as_json)
         except gh.GitHubError as e:

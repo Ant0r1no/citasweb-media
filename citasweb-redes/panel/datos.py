@@ -281,6 +281,11 @@ def alertas():
     vacios = [d for d in vacios if d not in ocupados]
     if vacios:
         out.append({"nivel": "naranja", "texto": "Días sin publicación (se cubrirán con vídeos de reserva): " + ", ".join(v[8:10] + "/" + v[5:7] for v in vacios), "id": ""})
+    hace3 = (now - dt.timedelta(days=3)).date().isoformat()
+    for linea in (_leer("informes/avisos.md", as_json=False) or "").splitlines():
+        m = re.match(r"^\s*[-*]\s*\**(\d{4}-\d{2}-\d{2})\**\s*[:·—-]?\s*(.+)", linea)
+        if m and m.group(1) >= hace3:
+            out.append({"nivel": "azul", "texto": "Claude: " + m.group(2).replace("**", "")[:160], "id": ""})
     s = ultima_sync()
     if gh.configurado() and s and time.time() - s > 15 * 60:
         out.append({"nivel": "naranja", "texto": "Hace más de 15 minutos que el panel no se sincroniza con GitHub", "id": ""})
