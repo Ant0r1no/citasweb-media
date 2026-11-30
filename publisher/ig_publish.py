@@ -315,6 +315,7 @@ def fb_due(cal, now):
 
 def run_facebook(cal, now, problems):
     """Devuelve la línea de estado de Facebook para ESTADO.md."""
+    global FB_CONN
     fb = FB()
     if not fb.connect():
         return f"⚪ Facebook sin conectar: {fb.why}"
@@ -335,10 +336,12 @@ def run_facebook(cal, now, problems):
             e["fb_error"] = limpio(ex)[:300]
             problems.append({"id": "FB " + e["id"], "when": e["when"], "error": e["fb_error"]})
             print(f"   ERROR FB: {ex}")
+    FB_CONN = fb
     n = sum(1 for e in cal if e.get("fb_status") == "published")
     return f"🟢 Facebook conectado: página {fb.name} · publicadas allí: {n}"
 
 
+FB_CONN = None  # página de Facebook conectada en esta ejecución (métricas y, en la 1.2, comentarios)
 VALIDATE = ROOT / "calendar" / "validar.txt"
 
 
@@ -396,6 +399,53 @@ def refresh_stats(cal, now, limite=15):
         print(f"Métricas actualizadas: {hechos}")
 
 
+def refresh_fb_stats(cal, now, limite=15):
+    """Métricas de Facebook (me gusta, comentarios, compartidos, reproducciones) de lo publicado
+    en los últimos 30 días, cada 6 h como mucho. Se guardan en "fb_stats" de cada entrada."""
+    fb = FB_CONN
+    if not fb or not fb.page:
+        return
+    hechos = 0
+    for e in sorted(cal, key=lambda x: x.get("fb_published_at", ""), reverse=True):
+        if hechos >= limite:
+            break
+        pid, pub = e.get("fb_post_id"), e.get("fb_published_at")
+        if not pid or not pub:
+            continue
+        try:
+            if now - datetime.fromisoformat(pub) > timedelta(days=30):
+                continue
+            ts = (e.get("fb_stats") or {}).get("ts")
+            if ts and now - datetime.fromisoformat(ts) < timedelta(hours=6):
+                continue
+        except ValueError:
+            continue
+        st = {}
+        try:
+            b = fb.call("GET", pid, fields="likes.limit(0).summary(true),comments.limit(0).summary(true)")
+            st["likes"] = ((b.get("likes") or {}).get("summary") or {}).get("total_count", 0)
+            st["comments"] = ((b.get("comments") or {}).get("summary") or {}).get("total_count", 0)
+        except (IGError, requests.RequestException) as ex:
+            print(f"   métricas FB {e['id']}: {limpio(ex)}")
+            continue
+        for campo, llamada in (("views", lambda: fb.call("GET", f"{pid}/video_insights", metric="total_video_views")),
+                               ("shares", lambda: fb.call("GET", pid, fields="shares"))):
+            try:
+                d = llamada()
+                if campo == "views":
+                    v = (d.get("data") or [{}])[0].get("values") or [{}]
+                    st["views"] = v[0].get("value", 0)
+                else:
+                    st["shares"] = (d.get("shares") or {}).get("count", 0)
+            except (IGError, requests.RequestException, IndexError, AttributeError):
+                pass  # no todos los tipos de publicación tienen este dato
+        st["ts"] = now.isoformat(timespec="minutes")
+        e["fb_stats"] = st
+        hechos += 1
+    if hechos:
+        print(f"Métricas de Facebook actualizadas: {hechos}")
+
+
 def main():
     cal = json.loads(CAL.read_text(encoding="utf-8"))
     now = datetime.now(TZ)
@@ -450,6 +500,10 @@ def main():
             if not due:
                 connect()
             refresh_stats(cal, now)
+        except Exception as ex:  # las métricas nunca deben impedir publicar
+            print(f"Métricas: {ex}")
+        try:
+            refresh_fb_stats(cal, now)
         except Exception as ex:  # las métricas nunca deben impedir publicar
             print(f"Métricas: {ex}")
     for e in cal:
