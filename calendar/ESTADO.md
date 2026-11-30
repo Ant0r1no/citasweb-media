@@ -1,6 +1,6 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 30/11/2026 18:36 (hora de Madrid)
+Última revisión: 30/11/2026 18:39 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
 Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 4
@@ -37,3 +37,8 @@ En espera de activar: **3**
 | 2026-11-29 11:04 | 2026-11-29-pelu-domingo-libre | https://www.instagram.com/reel/DgUkjpoKw_l/ |
 | 2026-11-28 11:13 | 2026-11-28-barber-whatsapp-noche | https://www.instagram.com/reel/DgSA4P4or50/ |
 | 2026-11-27 10:31 | 2026-11-27-test-agenda | https://www.instagram.com/p/DgPXUmopWYe/ |
+
+## Prueba sin publicar
+
+- ✅ 2026-12-07-blog-reducir-clientes-que-no-se-presentan: validado (contenedor listo, sin publicar)
+- ✅ 2026-12-07-historia-reducir-clientes-que-no-se-presentan: validado (contenedor listo, sin publicar)
