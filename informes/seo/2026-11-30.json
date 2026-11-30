@@ -1,0 +1,11 @@
+{
+ "fuente": "Google Search Console (cuenta citasweb.es@gmail.com), propiedad https://citasweb.es/, leído a mano el 30/11/2026",
+ "periodo": "2026-09-30 a 2026-11-28 (3 meses)",
+ "totales": {"clics": 13, "impresiones": 220, "ctr": 5.9, "posicion_media": 16.1},
+ "consultas": [["citasweb", 8, 59], ["citas web", 1, 34], ["reservas de citas", 0, 27], ["fecha web", 0, 5], ["web cita", 0, 4], ["agendar citas", 0, 4], ["cita de negocios", 0, 4], ["cita website", 0, 2], ["citawebaapp", 0, 2], ["citasw", 0, 2]],
+ "consultas_nota": "[consulta, clics, impresiones]; 20 consultas en total, las 10 primeras",
+ "paginas": [["https://citasweb.es/", 13, 210], ["https://citasweb.es/legal/privacidad", 0, 23], ["https://citasweb.es/legal/reembolsos", 0, 17], ["https://citasweb.es/legal/aviso-legal", 0, 11], ["https://citasweb.es/legal/cookies", 0, 2]],
+ "sitemap": {"url": "/sitemap.xml", "enviado": "2026-11-26", "ultima_lectura": "2026-11-28", "estado": "Correcto", "paginas_descubiertas": 11},
+ "indexacion": {"indexadas": 7, "sin_indexar": 2, "motivos": ["Excluida por una etiqueta noindex (1)", "Página alternativa con etiqueta canónica adecuada (1)"]},
+ "lectura": "Casi todo el tráfico viene de gente que ya busca la marca. Los artículos del blog aún no reciben impresiones. Para búsquedas genéricas («reservas de citas», 27 impresiones) aparece pero sin clics."
+}
