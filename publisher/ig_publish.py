@@ -343,6 +343,44 @@ def validate(cal):
     return "\n".join(out)
 
 
+def refresh_stats(cal, now, limite=15):
+    """Métricas de Instagram de lo publicado en los últimos 30 días (para el panel del servidor).
+    Se refrescan como mucho cada 6 h; si falta algún permiso de métricas, se guarda lo básico."""
+    hechos = 0
+    for e in sorted(cal, key=lambda x: x.get("published_at", ""), reverse=True):
+        if hechos >= limite:
+            break
+        mid, pub = e.get("ig_media_id"), e.get("published_at")
+        if not mid or not pub:
+            continue
+        try:
+            if now - datetime.fromisoformat(pub) > timedelta(days=30):
+                continue
+            ts = (e.get("stats") or {}).get("ts")
+            if ts and now - datetime.fromisoformat(ts) < timedelta(hours=6):
+                continue
+        except ValueError:
+            continue
+        st = {}
+        try:
+            b = api("GET", mid, fields="like_count,comments_count")
+            st.update(likes=b.get("like_count", 0), comments=b.get("comments_count", 0))
+            try:
+                ins = api("GET", f"{mid}/insights", metric="reach,saved,shares,views")
+                for m in ins.get("data", []):
+                    st[m["name"]] = (m.get("values") or [{}])[0].get("value", m.get("total_value", {}).get("value"))
+            except IGError:
+                pass
+        except (IGError, requests.RequestException) as ex:
+            print(f"   métricas {e['id']}: {ex}")
+            continue
+        st["ts"] = now.isoformat(timespec="minutes")
+        e["stats"] = st
+        hechos += 1
+    if hechos:
+        print(f"Métricas actualizadas: {hechos}")
+
+
 def main():
     cal = json.loads(CAL.read_text(encoding="utf-8"))
     now = datetime.now(TZ)
@@ -387,6 +425,11 @@ def main():
             problems.append(e)
             print(f"   ERROR: {ex}")
     fbline = run_facebook(cal, now, problems) if not DRY or TOKEN else ""
+    if TOKEN and not DRY and not ONLY:
+        try:
+            refresh_stats(cal, now)
+        except Exception as ex:  # las métricas nunca deben impedir publicar
+            print(f"Métricas: {ex}")
     for e in cal:
         if e.get("status") == "missed" and not e.get("notified"):
             problems.append(e)

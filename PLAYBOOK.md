@@ -120,3 +120,19 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
 - Solo negocios y marcas, nunca perfiles de particulares: negocios locales de España de los sectores a los que vendemos (rotando sector y ciudad cada día), y cuentas útiles del sector (asociaciones de autónomos, medios de emprendimiento, gremios).
 - Solo enlaces que aparezcan en resultados de búsqueda reales (no inventar usuarios). Nada relacionado con la cuenta personal del dueño.
 - Sin repetir: todo lo propuesto se apunta en `seguir/historial.json`.
+
+## Panel del servidor y buzón
+- El dueño tiene un panel propio en su servidor (app «CitasWeb Redes», código en la carpeta `citasweb-redes/` de este repo). Lee este repositorio por la API de GitHub y:
+  - lanza el publicador a su hora (así no dependemos del reloj de GitHub);
+  - muestra calendario, métricas (`stats` que guarda el publicador en cada entrada), TikTok (`calendar/tiktok.json`) y recursos;
+  - permite editar texto y hora, pausar (`status: "hold"`) y «publicar ahora»;
+  - guarda lo que el dueño sube en `buzon/` (ver `buzon/README.md`).
+- **TikTok en el panel:** cada vez que se programe o cambie algo en Metricool, volver a exportar: pedir getScheduledPosts por tramos (uno o dos meses por llamada) y ejecutar `python3 publisher/tiktok_export.py <archivos>`; hacer commit de `calendar/tiktok.json`.
+- **Buzón del panel** (cada revisión del buzón y también en la ejecución semanal):
+  1. Buscar `buzon/*/nota.json` con `estado: "pendiente"` (de la más antigua a la más nueva).
+  2. Ponerla `en proceso`, hacer lo que pide y terminar con `hecho` (o `descartado` si no se puede o no encaja con las normas) y una `respuesta` corta para el dueño: qué se ha creado y cuándo sale.
+     - **Idea / serie:** convertirla en publicaciones (vídeos con slideshow.py o vozmix.py) y programarlas en huecos libres o sustituyendo genéricas futuras; anotar la idea en «Ideas del dueño».
+     - **Audio con su voz:** transcribirlo (faster-whisper), recortar y montar el vídeo con voicevideo.py/vozmix.py; si son frases sueltas, añadirlas al banco `voz/` e `indice.json`.
+     - **Fotos:** revisarlas y moverlas a `marca/fotos/<sector>/` (o usarlas en el vídeo que pida la nota). Nunca publicar fotos de clientes o menores sin que la nota diga que hay permiso.
+     - **Vídeo grabado por él:** recortarlo si hace falta, ponerle texto y música y programarlo (Instagram/Facebook en el calendario; TikTok en Metricool si quedan huecos del mes).
+  3. Commit y push de todo (incluido el `nota.json`).
