@@ -146,3 +146,6 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
 
 ## Vigilancia después de cada hora de publicación
 - Tras las 10:00, 11:00, 13:30 y 18:00 se lanza el publicador y se comprueba que lo que tocaba ha salido en Instagram y Facebook (y en TikTok, en Metricool o desde el servidor). Si algo está en `error`/`missed` o lleva más de 30 min pendiente: relanzarlo con `only_id`; si vuelve a fallar, leer el motivo, arreglarlo si es posible (vídeo roto, texto largo, token) y, si no, reprogramarlo al siguiente hueco y dejarlo escrito en `informes/avisos.md` con líneas «- AAAA-MM-DD: qué pasó y qué se ha hecho» (el panel enseña las de los últimos 3 días en Avisos).
+
+## Normas de texto (auditoría 30/11/2026)
+- Una sola publicación al día en Instagram/Facebook. Máximo 5 hashtags, sin #murcia, sin «funcionando el mismo día» (plazo real 24-48 h) y sin prometer cumplimiento legal («cumple el RGPD»).
