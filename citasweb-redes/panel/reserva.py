@@ -40,13 +40,6 @@ def rellenar_huecos():
     for when, r in zip(objetivos, libres):
         usados.append((when, r))
 
-    def marcar(indice):
-        for when, r in usados:
-            for x in indice:
-                if x["id"] == r["id"]:
-                    x["usado_en"] = when[:10]
-    gh.modificar_json(INDICE, marcar, "Reserva: vídeos usados para cubrir huecos")
-
     def anadir(c):
         ocupados = {e["when"][:10] for e in c if e.get("status") in ("pending", "published", "error")}
         for when, r in usados:
@@ -57,6 +50,13 @@ def rellenar_huecos():
                       "ai": False, "status": "pending", "facebook": True, "reserva": True})
         c.sort(key=lambda x: x["when"])
     gh.modificar_json(datos.CAL, anadir, "Panel: hueco cubierto con un vídeo de reserva")
+    def marcar(indice):
+        for when, r in usados:
+            for x in indice:
+                if x["id"] == r["id"]:
+                    x["usado_en"] = when[:10]
+    gh.modificar_json(INDICE, marcar, "Reserva: vídeos usados para cubrir huecos")
+
     ids = [f"{w[:10]}-reserva-{r['id']}" for w, r in usados]
     for i in ids:
         db.actividad("reserva", f"Día sin publicación cubierto con un vídeo de reserva: {i}")

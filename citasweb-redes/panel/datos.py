@@ -59,6 +59,14 @@ def ultima_sync():
     return float(db.ajuste("ultima_sync", "0") or 0)
 
 
+def _fecha_ok(s):
+    try:
+        dt.datetime.fromisoformat(str(s)[:16])
+        return True
+    except ValueError:
+        return False
+
+
 def _dt(s):
     return dt.datetime.fromisoformat(s[:16]).replace(tzinfo=TZ)
 
@@ -67,6 +75,8 @@ def publicaciones():
     """Instagram/Facebook (calendario) + TikTok (Metricool), normalizadas."""
     out = []
     for e in calendario():
+        if not isinstance(e, dict) or not e.get("id") or not _fecha_ok(e.get("when")):
+            continue
         st = e.get("status", "pending")
         out.append({
             "id": e["id"], "when": e["when"][:16], "dt": _dt(e["when"]), "tipo": e.get("type", "REELS"),
@@ -79,6 +89,8 @@ def publicaciones():
             "tt_privacidad": e.get("tt_privacy", ""), "reserva": bool(e.get("reserva")),
         })
     for t in tiktok():
+        if not isinstance(t, dict) or not _fecha_ok(t.get("when")):
+            continue
         out.append({
             "id": "tt-" + str(t.get("id")), "when": t["when"][:16], "dt": _dt(t["when"]), "tipo": "TIKTOK",
             "caption": t.get("text", ""), "cover": t.get("cover", ""), "video": t.get("video", ""), "media": [],

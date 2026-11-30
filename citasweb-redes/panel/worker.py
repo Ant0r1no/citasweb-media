@@ -67,7 +67,8 @@ def pendientes_vencidas(now):
         if when > now or now - when > MAX_TARDE or e.get("status") == "hold":
             continue
         ig = e.get("status", "pending") in ("pending", "error") and e.get("tries", 0) < 3
-        fb = e.get("facebook") is not False and e.get("fb_status", "pending") in ("pending", "error") and e.get("fb_tries", 0) < 3
+        fb = (e.get("facebook") is not False and e.get("fb_status", "pending") in ("pending", "error") and e.get("fb_tries", 0) < 3
+              and "Facebook sin conectar" not in datos.estado_md())
         if ig or fb:
             out.append(e["id"])
     return out
@@ -138,7 +139,7 @@ def publicar_tiktok():
         if not video:
             continue
         try:
-            pid, priv = tiktok.publicar(video, e.get("tt_caption") or e.get("caption", ""))
+            pid, priv = tiktok.publicar(video, e.get("tt_caption") or e.get("caption", ""), ia=bool(e.get("ai")))
             _tt_actualizar(e["id"], tt_status="processing", tt_publish_id=pid, tt_privacy=priv)
             db.actividad("tiktok", f"Subido a TikTok: {e['id']}" + (" (privado)" if priv == "SELF_ONLY" else ""))
             log(f"tiktok {e['id']}: subido ({priv})")

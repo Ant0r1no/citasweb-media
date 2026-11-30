@@ -2,7 +2,7 @@
 
 Requisitos: una app en developers.tiktok.com con Login Kit + Content Posting API, y en el Gestor las variables
 TIKTOK_CLIENT_KEY y TIKTOK_CLIENT_SECRET. Redirect URI de la app: <PANEL_URL_PUBLICA>/tiktok/callback
-Mientras TikTok no apruebe (audite) la app, solo deja publicar en privado («Solo yo»): el panel lo indica."""
+Hasta que TikTok apruebe (audite) la app, no deja publicar por la API en cuentas públicas."""
 import json
 import math
 import secrets
@@ -114,7 +114,7 @@ def creador():
     return _post("/post/publish/creator_info/query/", {})
 
 
-def publicar(video_url, texto):
+def publicar(video_url, texto, ia=False):
     """Descarga el vídeo del repositorio y lo sube a TikTok. Devuelve (publish_id, privacidad usada)."""
     tok = token()
     info = creador()
@@ -133,7 +133,7 @@ def publicar(video_url, texto):
     d = _post("/post/publish/video/init/", {
         "post_info": {"title": titulo, "privacy_level": privacidad, "disable_comment": bool(info.get("comment_disabled")),
                       "disable_duet": bool(info.get("duet_disabled")), "disable_stitch": bool(info.get("stitch_disabled")),
-                      "brand_content_toggle": False, "brand_organic_toggle": True, "is_aigc": True},
+                      "brand_content_toggle": False, "brand_organic_toggle": True, "is_aigc": bool(ia)},
         "source_info": {"source": "FILE_UPLOAD", "video_size": tam, "chunk_size": trozo, "total_chunk_count": max(n, 1)}}, tok)
     up, pid = d.get("upload_url"), d.get("publish_id")
     if not up or not pid:

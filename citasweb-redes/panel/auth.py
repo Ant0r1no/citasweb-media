@@ -25,7 +25,9 @@ def hay_clave():
 
 
 def ip():
-    return (request.headers.get("X-Forwarded-For", request.remote_addr or "?").split(",")[0]).strip()
+    # La última IP de X-Forwarded-For la pone el proxy del servidor (no se puede falsear desde fuera)
+    xff = request.headers.get("X-Forwarded-For", "")
+    return (xff.split(",")[-1].strip() if xff else "") or request.remote_addr or "?"
 
 
 def bloqueado():

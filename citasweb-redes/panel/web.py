@@ -17,10 +17,17 @@ ESTADOS = {"pending": ("Programada", "azul"), "published": ("Publicada", "verde"
            "missed": ("No salió", "rojo"), "hold": ("Pausada", "gris"), "draft": ("Borrador", "gris")}
 
 
+def _alertas_seguras():
+    try:
+        return datos.alertas()
+    except Exception as e:  # si el repositorio cambia de formato, el panel sigue funcionando
+        return [{"nivel": "rojo", "texto": f"No se pueden leer los datos del repositorio ({e.__class__.__name__})", "id": ""}]
+
+
 def create_app():
     app = Flask(__name__, static_folder=str(RAIZ / "static"), static_url_path="/static",
                 template_folder=str(RAIZ / "panel" / "templates"))
-    app.secret_key = config.SECRET_KEY or "solo-para-pruebas-locales"
+    app.secret_key = config.SECRET_KEY or __import__("secrets").token_hex(32)
     app.config.update(MAX_CONTENT_LENGTH=config.SUBIDA_MAX_MB * 1024 * 1024 * 4, SESSION_COOKIE_HTTPONLY=True,
                       SESSION_COOKIE_SAMESITE="Lax", SESSION_COOKIE_SECURE=config.URL_PUBLICA.startswith("https://"),
                       PERMANENT_SESSION_LIFETIME=dt.timedelta(days=14))
@@ -31,7 +38,7 @@ def create_app():
     def ctx():
         return {"version": __version__, "csrf": session.get("csrf", ""), "ESTADOS": ESTADOS, "fmt": datos.fmt_fecha,
                 "ahora": datos.ahora(), "sync": datos.ultima_sync(), "gh_ok": gh.configurado(), "repo": config.GITHUB_REPO,
-                "seccion": request.endpoint, "alertas": datos.alertas() if auth.dentro() else []}
+                "seccion": request.endpoint, "alertas": _alertas_seguras() if auth.dentro() else []}
 
     @app.template_filter("hace")
     def hace(ts):
@@ -70,7 +77,8 @@ def create_app():
                 auth.iniciar()
                 db.actividad("acceso", "Entrada al panel")
                 sig = request.args.get("siguiente", "/")
-                return redirect(sig if sig.startswith("/") and not sig.startswith("//") else "/")
+                ok_sig = sig.startswith("/") and not sig.startswith(("//", "/\\")) and "\\" not in sig
+                return redirect(sig if ok_sig else "/")
             else:
                 flash("Contraseña incorrecta.", "error")
         return render_template("login.html", sin_clave=False)
@@ -196,7 +204,7 @@ def create_app():
     @auth.requiere
     def conexiones():
         ok, msg = gh.comprobar()
-        mcp_url = (config.URL_PUBLICA or request.host_url.rstrip("/")) + "/mcp/" + config.MCP_TOKEN if config.MCP_TOKEN else ""
+        mcp_url = (config.URL_PUBLICA or request.host_url.rstrip("/")) + "/mcp?clave=" + config.MCP_TOKEN if config.MCP_TOKEN else ""
         with db.conn() as c:
             lanz = [dict(r) for r in c.execute("SELECT * FROM lanzamientos ORDER BY id DESC LIMIT 8")]
         tt_user = {}

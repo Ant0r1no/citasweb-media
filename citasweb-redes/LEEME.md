@@ -18,7 +18,7 @@ Panel para tu servidor que lo une todo: el calendario de Instagram, Facebook y T
    - Repository access: *Only select repositories* → `Ant0r1no/citasweb-media`.
    - Permissions → Repository: **Contents: Read and write** y **Actions: Read and write**.
    - Caducidad: la más larga que te deje (y apúntate renovarlo).
-2. En el Gestor: **Catálogo → Subir** → elige `citasweb-redes-1.0.0.zip`.
+2. En el Gestor: **Catálogo → Subir** → elige `citasweb-redes-1.1.0.zip`.
 3. Rellena las variables:
    - `GITHUB_TOKEN`: el token del paso 1.
    - `GITHUB_REPO`, `GITHUB_BRANCH` y `PANEL_ZONA`: deja lo que viene.

@@ -1,5 +1,6 @@
 """Conector MCP (HTTP) para que Claude vea y gestione el panel desde claude.ai.
-Dirección: <PANEL_URL_PUBLICA>/mcp/<PANEL_MCP_TOKEN> (el token va en la ruta: no la compartas)."""
+Dirección: <PANEL_URL_PUBLICA>/mcp?clave=<PANEL_MCP_TOKEN> (no la compartas). La clave va en la consulta para que
+no aparezca en el registro de accesos (gunicorn solo registra la ruta). También vale la cabecera Authorization: Bearer."""
 import hmac
 import json
 
@@ -72,8 +73,9 @@ def _res(i, result=None, error=None):
     return body
 
 
-@bp.route("/mcp/<token>", methods=["POST", "GET", "DELETE"])
-def mcp(token):
+@bp.route("/mcp", methods=["POST", "GET", "DELETE"])
+def mcp():
+    token = request.args.get("clave", "") or request.headers.get("Authorization", "").removeprefix("Bearer ").strip()
     if not config.MCP_TOKEN or not hmac.compare_digest(token, config.MCP_TOKEN):
         return Response("No encontrado", status=404)
     if request.method != "POST":
