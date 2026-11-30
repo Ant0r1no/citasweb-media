@@ -53,6 +53,7 @@
   <main>
     {% with msgs = get_flashed_messages(with_categories=true) %}{% for cat, m in msgs %}<div class="aviso aviso-{{ cat }}">{{ m }}</div>{% endfor %}{% endwith %}
     {% if not gh_ok %}<div class="aviso aviso-error">{{ icon('warn') }} Falta el token de GitHub. Añádelo en el Gestor (variable <b>GITHUB_TOKEN</b>) para que el panel funcione.</div>{% endif %}
+    {% if alertas and seccion != 'inicio' %}<a class="aviso aviso-alerta" href="{{ url_for('inicio') }}#alertas">{{ icon('warn') }} {{ alertas|length }} aviso{{ 's' if alertas|length > 1 }}: {{ alertas[0].texto }}{{ ' …' if alertas|length > 1 }}</a>{% endif %}
     {% block contenido %}{% endblock %}
   </main>
 </div>

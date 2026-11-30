@@ -2,13 +2,19 @@
 {% from "base.html" import icon, chip %}
 {% block titulo %}Buzón{% endblock %}
 {% block contenido %}
-<header class="cab"><div><h1>Buzón</h1><p class="sub">Envía ideas, audios con tu voz, fotos o vídeos. Claude los revisa dos veces al día (13:17 y 20:17), los convierte en publicaciones y te deja aquí la respuesta.</p></div></header>
+<header class="cab"><div><h1>Buzón</h1><p class="sub">Pide lo que quieras (una serie de varios días, una idea, tu voz, una música, fotos o vídeos). Claude lo revisa dos veces al día (13:17 y 20:17), lo crea, lo programa y te deja aquí la respuesta.</p></div></header>
 <section class="rejilla2 buzon">
   <form class="tarjeta" method="post" enctype="multipart/form-data">
     <input type="hidden" name="csrf" value="{{ csrf }}">
     <h2>Nuevo</h2>
     <label>¿Qué es?<select name="tipo">{% for k, v in tipos.items() %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>
-    <label>Cuéntalo<textarea name="nota" rows="5" placeholder="Ej.: Haz un vídeo para fisios sobre las cancelaciones de última hora, con mi audio."></textarea></label>
+    <label>Cuéntalo<textarea name="nota" rows="5" placeholder="Ej.: Serie de 7 días para peluquerías sobre cómo llenar la agenda en enero, con la música que adjunto."></textarea></label>
+    <div class="fila"><label>Días (si es una serie)<input type="number" name="dias" min="1" max="90" placeholder="Ej.: 7"></label>
+      <label>Empieza el<input type="date" name="inicio" min="{{ hoy }}"></label></div>
+    <div class="redes-sel"><span>Dónde:</span>
+      <label><input type="checkbox" name="redes" value="instagram" checked> Instagram</label>
+      <label><input type="checkbox" name="redes" value="facebook" checked> Facebook</label>
+      <label><input type="checkbox" name="redes" value="tiktok" checked> TikTok</label></div>
     <label class="soltar" data-soltar>{{ icon('up') }}<span>Arrastra aquí archivos o pulsa para elegir<small>Audio, imagen o vídeo · hasta 50 MB cada uno · máximo 10</small></span>
       <input type="file" name="archivos" multiple accept="audio/*,image/*,video/*,.pdf,.txt"></label>
     <ul class="elegidos"></ul>
@@ -19,6 +25,7 @@
     {% if items %}<ul class="buzon-lista">
       {% for it in items %}<li>
         <div class="b-cab"><b>{{ it.fecha[:10] }} {{ it.fecha[11:16] }}</b> <span class="chip chip-{{ {'pendiente':'azul','en proceso':'naranja','hecho':'verde','descartado':'gris','subiendo':'azul','reintentando':'naranja','error al subir':'rojo'}.get(it.estado,'gris') }}">{{ it.estado }}</span> <span class="sub">{{ tipos.get(it.tipo, it.tipo) }}</span></div>
+        {% if it.dias or it.inicio or it.redes %}<p class="sub">{% if it.dias %}{{ it.dias }} días{% endif %}{% if it.inicio %} · desde el {{ it.inicio[8:10] }}/{{ it.inicio[5:7] }}{% endif %}{% if it.redes %} · {{ it.redes|join(', ') }}{% endif %}</p>{% endif %}
         {% if it.nota %}<p>{{ it.nota }}</p>{% endif %}
         {% for a in it.archivos %}
           {% if a.clase == 'audio' and a.url %}<audio src="{{ a.url }}" controls preload="none"></audio>

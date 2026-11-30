@@ -167,6 +167,7 @@ def subir_buzon():
                 gh.escribir_archivo(f"buzon/{carpeta}/{nombre}", (local / nombre).read_bytes(), f"Buzón: {carpeta}/{nombre}")
             nota = {"fecha": datos.ahora().strftime("%Y-%m-%dT%H:%M"), "tipo": f["tipo"], "nota": f["nota"],
                     "archivos": json.loads(f["archivos"]), "estado": "pendiente", "respuesta": ""}
+            nota.update(json.loads(f.get("extra") or "{}"))
             gh.escribir_archivo(f"buzon/{carpeta}/nota.json", (json.dumps(nota, ensure_ascii=False, indent=1) + "\n").encode(),
                                 f"Buzón: nueva entrada {carpeta}")
             with db.conn() as c:

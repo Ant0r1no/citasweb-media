@@ -25,6 +25,8 @@ MIGRACIONES = [
     """
     CREATE TABLE IF NOT EXISTS seguidos (url TEXT PRIMARY KEY, ts REAL NOT NULL);
     """,
+    # 3 (1.1.0): datos extra de cada entrada del buzón (días, fecha de inicio, redes)
+    "ALTER TABLE subidas ADD COLUMN extra TEXT NOT NULL DEFAULT '{}';",
 ]
 
 

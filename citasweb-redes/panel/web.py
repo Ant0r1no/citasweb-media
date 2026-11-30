@@ -11,8 +11,8 @@ from . import __version__, acciones, auth, config, datos, db, gh, graficos, mcp,
 RAIZ = Path(__file__).resolve().parent.parent
 EXT_OK = {".mp3", ".wav", ".m4a", ".ogg", ".aac", ".opus", ".jpg", ".jpeg", ".png", ".webp", ".gif", ".heic",
           ".mp4", ".mov", ".webm", ".m4v", ".txt", ".pdf"}
-TIPOS = {"idea": "Idea para una publicación", "audio": "Audio con mi voz para un vídeo", "foto": "Fotos para usar en vídeos",
-         "video": "Vídeo grabado por mí", "serie": "Idea para una serie", "otro": "Otra cosa"}
+TIPOS = {"serie": "Serie de varios días", "idea": "Idea para una publicación", "audio": "Audio con mi voz para un vídeo",
+         "musica": "Música para los vídeos", "foto": "Fotos para usar en vídeos", "video": "Vídeo grabado por mí", "otro": "Otra cosa"}
 ESTADOS = {"pending": ("Programada", "azul"), "published": ("Publicada", "verde"), "error": ("Reintentando", "naranja"),
            "missed": ("No salió", "rojo"), "hold": ("Pausada", "gris"), "draft": ("Borrador", "gris")}
 
@@ -31,7 +31,7 @@ def create_app():
     def ctx():
         return {"version": __version__, "csrf": session.get("csrf", ""), "ESTADOS": ESTADOS, "fmt": datos.fmt_fecha,
                 "ahora": datos.ahora(), "sync": datos.ultima_sync(), "gh_ok": gh.configurado(), "repo": config.GITHUB_REPO,
-                "seccion": request.endpoint}
+                "seccion": request.endpoint, "alertas": datos.alertas() if auth.dentro() else []}
 
     @app.template_filter("hace")
     def hace(ts):
@@ -151,8 +151,17 @@ def create_app():
             if not nota and not archivos:
                 flash("Escribe algo o adjunta un archivo.", "error")
                 return redirect(url_for("buzon"))
+            extra = {"redes": [r for r in request.form.getlist("redes") if r in ("instagram", "facebook", "tiktok")]}
+            try:
+                if request.form.get("dias"):
+                    extra["dias"] = max(1, min(90, int(request.form["dias"])))
+                if request.form.get("inicio"):
+                    extra["inicio"] = dt.date.fromisoformat(request.form["inicio"]).isoformat()
+            except ValueError:
+                flash("Revisa los días o la fecha de inicio.", "error")
+                return redirect(url_for("buzon"))
             if not archivos:
-                return _accion(lambda: acciones.nueva_idea(nota, tipo), "Idea enviada al buzón.", url_for("buzon"))
+                return _accion(lambda: acciones.nueva_idea(nota, tipo, extra), "Enviado. Claude lo pondrá en marcha en su próxima revisión.", url_for("buzon"))
             carpeta = acciones.nueva_carpeta(nota or archivos[0].filename)
             destino = config.UPLOAD_DIR / carpeta
             destino.mkdir(parents=True, exist_ok=True)
@@ -171,12 +180,12 @@ def create_app():
             if not nombres:
                 return redirect(url_for("buzon"))
             with db.conn() as c:
-                c.execute("INSERT INTO subidas (ts, carpeta, tipo, nota, archivos) VALUES (?, ?, ?, ?, ?)",
-                          (time.time(), carpeta, tipo, nota, json.dumps(nombres)))
+                c.execute("INSERT INTO subidas (ts, carpeta, tipo, nota, archivos, extra) VALUES (?, ?, ?, ?, ?, ?)",
+                          (time.time(), carpeta, tipo, nota, json.dumps(nombres), json.dumps(extra)))
             db.actividad("buzon", f"Archivos recibidos: {', '.join(nombres)}")
             flash("Recibido. Se sube al repositorio en menos de un minuto y Claude lo procesará en su próxima revisión.", "ok")
             return redirect(url_for("buzon"))
-        return render_template("buzon.html", items=datos.buzon(), tipos=TIPOS)
+        return render_template("buzon.html", items=datos.buzon(), tipos=TIPOS, hoy=datos.ahora().date().isoformat())
 
     @app.route("/recursos")
     @auth.requiere

@@ -5,7 +5,9 @@
 - **Vídeos de reserva**: si en los próximos 3 días queda un día sin publicación en Instagram/Facebook, el servidor mete un vídeo de `reserva/` en el calendario él solo.
 - **Informes**: el informe semanal de Claude se lee en el panel (sección Informes).
 - **Seguir**: la lista diaria de cuentas a seguir, con casillas para marcar las que ya sigues.
-- Migración nueva (solo añade la tabla `seguidos`): la 1.0.0 sigue abriendo los datos.
+- **Avisos**: el panel avisa en todas las páginas si algo no ha salido (Instagram, Facebook, TikTok), si el publicador falla, si hay días vacíos o si se pierde la conexión con GitHub. Claude los ve por el conector.
+- **Buzón para series**: tipo «Serie de varios días» y «Música para los vídeos», con número de días, fecha de inicio y redes.
+- Migraciones nuevas (solo añaden la tabla `seguidos` y la columna `subidas.extra`): la 1.0.0 sigue abriendo los datos.
 
 ## 1.0.0 · 2026-11-30
 - Primera versión del panel CitasWeb Redes.

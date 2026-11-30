@@ -5,6 +5,9 @@
 <header class="cab"><div><h1>Hola 👋</h1><p class="sub">Así van las redes de CitasWeb hoy, {{ fmt(ahora.strftime('%Y-%m-%dT%H:%M'))[:-8] }}.</p></div>
 <a class="btn primario" href="{{ url_for('buzon') }}">{{ icon('up') }} Subir idea o archivo</a></header>
 
+{% if alertas %}<section class="tarjeta alertas" id="alertas"><h2>{{ icon('warn') }} Avisos</h2><ul>
+  {% for a in alertas %}<li class="al-{{ a.nivel }}">{% if a.id %}<a href="{{ url_for('publicacion', pid=a.id) }}">{{ a.texto }}</a>{% else %}{{ a.texto }}{% endif %}</li>{% endfor %}
+</ul><p class="sub">Claude revisa el panel después de cada hora de publicación y lo reintenta o lo arregla.</p></section>{% endif %}
 <section class="kpis">
   <div class="tarjeta kpi destacada">
     <span class="kpi-l">Próxima publicación</span>

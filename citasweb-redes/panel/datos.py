@@ -3,6 +3,7 @@ import calendar as calmod
 import datetime as dt
 import json
 import re
+import time
 from zoneinfo import ZoneInfo
 
 from . import config, db, gh
@@ -172,7 +173,8 @@ def buzon():
         out.append({"carpeta": k, "archivos": [{"path": a, "url": config.RAW + a, "nombre": a.rsplit("/", 1)[-1],
                                                  "clase": clase_archivo(a)} for a in sorted(it["archivos"])],
                     "estado": n.get("estado", "pendiente"), "tipo": n.get("tipo", ""), "nota": n.get("nota", ""),
-                    "respuesta": n.get("respuesta", ""), "fecha": n.get("fecha", k[:16]), "en_repo": True})
+                    "respuesta": n.get("respuesta", ""), "fecha": n.get("fecha", k[:16]), "en_repo": True,
+                    "dias": n.get("dias"), "inicio": n.get("inicio"), "redes": n.get("redes") or []})
     with db.conn() as c:
         for r in c.execute("SELECT * FROM subidas WHERE estado != 'subido' ORDER BY id DESC"):
             out.append({"carpeta": r["carpeta"], "archivos": [{"path": a, "url": "", "nombre": a, "clase": clase_archivo(a)}
@@ -249,3 +251,37 @@ def seguir_fecha(fecha):
     if p not in arbol():
         return None
     return {"path": p, "fecha": fecha, "texto": _leer(p, as_json=False) or "", "anteriores": []}
+
+
+def alertas():
+    """Lo que no ha salido o puede fallar, para avisar en el panel (y a Claude por el conector)."""
+    now = ahora()
+    out = []
+    for p in publicaciones():
+        if p["origen"] != "calendario" or p["dt"] < now - dt.timedelta(days=7):
+            continue
+        nombre = fmt_fecha(p["when"])
+        if p["estado"] == "missed":
+            out.append({"nivel": "rojo", "texto": f"No salió en Instagram: {nombre}", "id": p["id"]})
+        elif p["estado"] == "error":
+            out.append({"nivel": "naranja", "texto": f"Instagram está reintentando: {nombre}", "id": p["id"]})
+        elif p["estado"] == "pending" and p["dt"] < now - dt.timedelta(minutes=30):
+            out.append({"nivel": "rojo", "texto": f"Lleva más de 30 min sin salir: {nombre}", "id": p["id"]})
+        if p["fb_estado"] in ("missed", "error"):
+            out.append({"nivel": "rojo" if p["fb_estado"] == "missed" else "naranja",
+                        "texto": f"Facebook {'no la publicó' if p['fb_estado'] == 'missed' else 'está reintentando'}: {nombre}", "id": p["id"]})
+        if p.get("tt_estado") == "error":
+            out.append({"nivel": "rojo", "texto": f"TikTok falló: {nombre}", "id": p["id"]})
+    runs = db.cache_get("runs")[0] or []
+    if runs and runs[0].get("resultado") not in (None, "success", "cancelled", "skipped"):
+        out.append({"nivel": "rojo", "texto": "La última ejecución del publicador falló", "id": ""})
+    cal = calendario()
+    ocupados = {e["when"][:10] for e in cal if e.get("status") in ("pending", "published", "error")}
+    vacios = [(now + dt.timedelta(days=i)).date().isoformat() for i in range(3)]
+    vacios = [d for d in vacios if d not in ocupados]
+    if vacios:
+        out.append({"nivel": "naranja", "texto": "Días sin publicación (se cubrirán con vídeos de reserva): " + ", ".join(v[8:10] + "/" + v[5:7] for v in vacios), "id": ""})
+    s = ultima_sync()
+    if gh.configurado() and s and time.time() - s > 15 * 60:
+        out.append({"nivel": "naranja", "texto": "Hace más de 15 minutos que el panel no se sincroniza con GitHub", "id": ""})
+    return out

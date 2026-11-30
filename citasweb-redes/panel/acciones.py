@@ -81,12 +81,13 @@ def nueva_carpeta(titulo):
     return datos.ahora().strftime("%Y-%m-%d-%H%M") + "-" + slug(titulo) + "-" + secrets.token_hex(2)
 
 
-def nueva_idea(texto, tipo="idea"):
+def nueva_idea(texto, tipo="idea", extra=None):
     if not texto.strip():
         raise ValueError("Escribe la idea.")
     carpeta = nueva_carpeta(texto)
     nota = {"fecha": datos.ahora().strftime("%Y-%m-%dT%H:%M"), "tipo": tipo, "nota": texto.strip(), "archivos": [],
             "estado": "pendiente", "respuesta": ""}
+    nota.update(extra or {})
     gh.escribir_archivo(f"buzon/{carpeta}/nota.json", (json.dumps(nota, ensure_ascii=False, indent=1) + "\n").encode(),
                         f"Buzón: nueva idea {carpeta}")
     db.actividad("buzon", f"Nueva idea: {texto.strip()[:60]}")

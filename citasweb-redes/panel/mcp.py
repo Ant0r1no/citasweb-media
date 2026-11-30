@@ -41,7 +41,8 @@ def _llamar(nombre, a):
         return {"proxima": _pub(r["proxima"]) if r["proxima"] else None, "pendientes": r["pendientes"],
                 "publicadas_este_mes": r["publicadas_mes"], "problemas": [_pub(p) for p in r["problemas"]],
                 "dias_sin_instagram_facebook_60d": r["huecos"], "calendario_ig_fb_hasta": r["hasta_ig"],
-                "tiktok_hasta": r["hasta_tt"], "por_mes": r["meses"], "conexiones": datos.estado_conexiones()}
+                "tiktok_hasta": r["hasta_tt"], "por_mes": r["meses"], "conexiones": datos.estado_conexiones(),
+                "alertas": datos.alertas()}
     if nombre == "ver_calendario":
         d, h = a.get("desde", ""), a.get("hasta", "") + "T99"
         return [_pub(p) for p in datos.publicaciones() if d <= p["when"] <= h][:200]
