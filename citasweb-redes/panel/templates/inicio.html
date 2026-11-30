@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% from "base.html" import icon, red, chip, mini %}
+{% block titulo %}Inicio{% endblock %}
+{% block contenido %}
+<header class="cab"><div><h1>Hola 👋</h1><p class="sub">Así van las redes de CitasWeb hoy, {{ fmt(ahora.strftime('%Y-%m-%dT%H:%M'))[:-8] }}.</p></div>
+<a class="btn primario" href="{{ url_for('buzon') }}">{{ icon('up') }} Subir idea o archivo</a></header>
+
+<section class="kpis">
+  <div class="tarjeta kpi destacada">
+    <span class="kpi-l">Próxima publicación</span>
+    {% if r.proxima %}{% set p = r.proxima %}
+    <a class="prox" href="{{ url_for('publicacion', pid=p.id) }}">
+      {{ mini(p) }}
+      <div><b>{{ fmt(p.when) }}</b><span class="redes">{% for x in p.redes %}{{ red(x) }}{% endfor %}</span>
+      <span class="txt">{{ (p.titulo or p.caption)[:70] }}…</span>
+      <span class="cuenta" data-cuenta="{{ p.dt.isoformat() }}"></span></div>
+    </a>{% else %}<p class="sub">Nada programado.</p>{% endif %}
+  </div>
+  <div class="tarjeta kpi"><span class="kpi-l">Publicadas este mes</span><b class="kpi-n">{{ r.publicadas_mes }}</b><span class="sub">en todas las redes</span></div>
+  <div class="tarjeta kpi"><span class="kpi-l">Programadas</span><b class="kpi-n">{{ r.pendientes }}</b><span class="sub">IG+FB hasta {{ r.hasta_ig[8:10] }}/{{ r.hasta_ig[5:7] }} · TT hasta {{ r.hasta_tt[8:10] }}/{{ r.hasta_tt[5:7] }}</span></div>
+  <div class="tarjeta kpi {{ 'mal' if r.problemas }}"><span class="kpi-l">Problemas</span><b class="kpi-n">{{ r.problemas|length }}</b>
+    <span class="sub">{% if r.problemas %}<a href="{{ url_for('publicacion', pid=r.problemas[0].id) }}">Ver el primero</a>{% else %}Todo en orden{% endif %}</span></div>
+</section>
+
+<section class="rejilla2">
+  <div class="tarjeta">
+    <div class="t-cab"><h2>Cobertura de los próximos 60 días</h2>{{ ring }}</div>
+    <div class="cobertura">
+      {% for c in r.cobertura %}<a href="{{ url_for('calendario', mes=c.fecha[:7]) }}" class="dia {{ 'ig' if c.ig else 'hueco' }}" title="{{ c.dsem }} {{ c.dia }} {{ c.mes }}: {{ 'Instagram/Facebook ✓' if c.ig else 'sin publicación IG/FB' }}{{ ' · TikTok ✓' if c.tt }}">
+        {% if c.dia == 1 or loop.first %}<i>{{ c.mes }}</i>{% endif %}<span>{{ c.dia }}</span>{% if c.tt %}<em></em>{% endif %}</a>{% endfor %}
+    </div>
+    <p class="leyenda"><span class="lg ig"></span> Instagram + Facebook <span class="lg tt"></span> también TikTok <span class="lg hueco"></span> sin cubrir
+      {% if r.huecos %}· <b>{{ r.huecos|length }} días</b> por rellenar (los rellena Claude cada lunes){% endif %}</p>
+  </div>
+  <div class="tarjeta">
+    <div class="t-cab"><h2>Publicaciones por mes</h2><span class="leyenda"><span class="lg" style="background:#E1306C"></span>IG <span class="lg" style="background:#1877F2"></span>FB <span class="lg" style="background:#111827"></span>TT</span></div>
+    {{ chart }}
+  </div>
+</section>
+
+<section class="rejilla2">
+  <div class="tarjeta">
+    <div class="t-cab"><h2>Lo próximo</h2><a href="{{ url_for('calendario') }}">Ver calendario →</a></div>
+    <ul class="lista-pubs">
+      {% for p in r.proximas %}<li><a href="{{ url_for('publicacion', pid=p.id) }}">
+        {{ mini(p) }}
+        <div><b>{{ fmt(p.when) }}</b><span class="txt">{{ (p.titulo or p.caption)[:80] }}</span></div>
+        <span class="redes">{% for x in p.redes %}{{ red(x) }}{% endfor %}</span></a></li>{% endfor %}
+    </ul>
+  </div>
+  <div class="tarjeta">
+    <div class="t-cab"><h2>Últimas publicadas</h2></div>
+    {% if r.recientes %}<ul class="lista-pubs">
+      {% for p in r.recientes %}<li><a href="{{ url_for('publicacion', pid=p.id) }}">
+        {{ mini(p) }}
+        <div><b>{{ fmt(p.when) }}</b><span class="txt">{{ p.caption[:80] }}</span>
+        {% if p.stats %}<span class="stats">👁 {{ p.stats.reach or p.stats.views or '–' }} · ♥ {{ p.stats.likes or 0 }} · 💬 {{ p.stats.comments or 0 }}</span>{% endif %}</div>
+        <span class="redes">{% for x in p.redes %}{{ red(x) }}{% endfor %}</span></a></li>{% endfor %}
+    </ul>{% else %}<p class="sub">Aún no hay publicaciones.</p>{% endif %}
+  </div>
+</section>
+
+<section class="rejilla2">
+  <div class="tarjeta">
+    <div class="t-cab"><h2>Conexiones</h2><a href="{{ url_for('conexiones') }}">Detalles →</a></div>
+    <ul class="conex">
+      <li><span class="red red-ig">IG</span> {{ conex.instagram }}</li>
+      <li><span class="red red-fb">FB</span> {{ conex.facebook }}</li>
+      <li><span class="red red-tt">TT</span> Programado con Metricool (lo gestiona Claude)</li>
+      <li><span class="red red-gh">GH</span> {% if runs %}Publicador: última ejecución {{ runs[0].inicio|iso_hace }} {{ '✅' if runs[0].resultado == 'success' else ('⏳' if not runs[0].resultado else '❌') }}{% else %}Sin datos todavía{% endif %}</li>
+    </ul>
+  </div>
+  <div class="tarjeta">
+    <div class="t-cab"><h2>Actividad del panel</h2></div>
+    {% if actividad %}<ul class="actividad">{% for a in actividad %}<li><span>{{ a.ts|hace }}</span>{{ a.texto }}</li>{% endfor %}</ul>
+    {% else %}<p class="sub">Aquí verás lo que vaya pasando.</p>{% endif %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% from "base.html" import icon, red, chip %}
+{% block titulo %}Publicación{% endblock %}
+{% block contenido %}
+<header class="cab"><div><a class="volver" href="{{ url_for('calendario', mes=p.when[:7]) }}">← {{ p.when[:7] }}</a>
+<h1>{{ fmt(p.when) }}</h1><p class="sub">{% for x in p.redes %}{{ red(x) }}{% endfor %} {{ chip(p.estado) }} <code>{{ p.id }}</code></p></div>
+{% if p.origen == 'calendario' %}<div class="acciones">
+  {% if p.estado != 'published' or (p.fb and p.fb_estado != 'published') %}
+  <form method="post" action="{{ url_for('publicar', pid=p.id) }}" data-confirma="¿Publicar ahora en Instagram y Facebook?"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn primario">{{ icon('send') }} Publicar ahora</button></form>{% endif %}
+  {% if editable %}<form method="post" action="{{ url_for('pausar', pid=p.id) }}"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <input type="hidden" name="pausar" value="{{ '0' if p.estado == 'hold' else '1' }}">
+    <button class="btn">{{ icon('play' if p.estado == 'hold' else 'pause') }} {{ 'Reactivar' if p.estado == 'hold' else 'Pausar' }}</button></form>{% endif %}
+</div>{% endif %}</header>
+
+<div class="pub">
+  <div class="tarjeta pub-media">
+    {% if p.video %}<video src="{{ p.video }}" poster="{{ p.cover }}" controls playsinline preload="none"></video>
+    {% elif p.media %}<div class="carrusel">{% for m in p.media %}<img src="{{ m }}" alt="" loading="lazy">{% endfor %}</div>
+    {% elif p.cover %}<img src="{{ p.cover }}" alt="">{% else %}<div class="ph grande">Sin vista previa</div>{% endif %}
+  </div>
+  <div class="pub-info">
+    <div class="tarjeta">
+      <h2>Estado</h2>
+      <ul class="conex">
+        {% if 'ig' in p.redes %}<li>{{ red('ig') }} {{ chip(p.estado) }} {% if p.permalink %}<a href="{{ p.permalink }}" target="_blank" rel="noopener">Ver en Instagram {{ icon('ext') }}</a>{% endif %}</li>{% endif %}
+        {% if p.fb %}<li>{{ red('fb') }} {{ chip(p.fb_estado or 'pending') }} {% if p.fb_permalink %}<a href="{{ p.fb_permalink }}" target="_blank" rel="noopener">Ver en Facebook {{ icon('ext') }}</a>{% endif %}</li>{% endif %}
+        {% if 'tt' in p.redes %}<li>{{ red('tt') }} {{ chip(p.estado) }} <span class="sub">Programado en Metricool</span></li>{% endif %}
+      </ul>
+      {% if p.error %}<div class="aviso aviso-error">{{ p.error }}</div>{% endif %}
+      {% if p.stats %}<div class="stats-grid">
+        {% for k, n in [('reach','Alcance'),('views','Reproducciones'),('likes','Me gusta'),('comments','Comentarios'),('saved','Guardados'),('shares','Compartidos')] %}
+        {% if p.stats.get(k) is not none %}<div><b>{{ p.stats[k] }}</b><span>{{ n }}</span></div>{% endif %}{% endfor %}
+      </div><p class="sub">Métricas de Instagram, actualizadas {{ p.stats.get('ts', '')[:16]|replace('T', ' ') }}</p>{% endif %}
+    </div>
+    {% if editable %}
+    <form class="tarjeta" method="post" action="{{ url_for('editar', pid=p.id) }}">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <h2>Editar</h2>
+      <div class="fila"><label>Día<input type="date" name="fecha" value="{{ p.when[:10] }}"></label>
+      <label>Hora<select name="hora">{% for h in horas %}<option {{ 'selected' if p.when[11:16] == h }}>{{ h }}</option>{% endfor %}</select></label></div>
+      <label>Texto<textarea name="texto" rows="12" maxlength="2200" data-contador>{{ p.caption }}</textarea></label>
+      <div class="fila fin"><span class="sub contador"></span><button class="btn primario">Guardar cambios</button></div>
+    </form>
+    {% else %}
+    <div class="tarjeta"><h2>Texto</h2><p class="caption">{{ p.caption }}</p></div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

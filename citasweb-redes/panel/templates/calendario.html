@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% from "base.html" import icon, red, chip, mini %}
+{% block titulo %}Calendario{% endblock %}
+{% block contenido %}
+<header class="cab"><div><h1>{{ g.titulo }}</h1><p class="sub">{{ g.total }} publicaciones este mes</p></div>
+<div class="acciones">
+  <a class="btn" href="{{ url_for('calendario', mes=g.prev, vista=vista) }}">←</a>
+  <a class="btn" href="{{ url_for('calendario', vista=vista) }}">Hoy</a>
+  <a class="btn" href="{{ url_for('calendario', mes=g.next, vista=vista) }}">→</a>
+  <a class="btn {{ 'primario' if vista == 'mes' }}" href="{{ url_for('calendario', mes=g.ym) }}">{{ icon('cal') }} Mes</a>
+  <a class="btn {{ 'primario' if vista == 'lista' }}" href="{{ url_for('calendario', mes=g.ym, vista='lista') }}">{{ icon('list') }} Lista</a>
+</div></header>
+{% if vista == 'lista' %}
+<div class="tarjeta"><ul class="lista-pubs grande">
+  {% for p in lista %}<li><a href="{{ url_for('publicacion', pid=p.id) }}">
+    {{ mini(p) }}
+    <div><b>{{ fmt(p.when) }}</b> {{ chip(p.estado) }}<span class="txt">{{ (p.titulo or p.caption)[:120] }}</span></div>
+    <span class="redes">{% for x in p.redes %}{{ red(x) }}{% endfor %}</span></a></li>
+  {% else %}<li class="sub">Nada este mes.</li>{% endfor %}
+</ul></div>
+{% else %}
+<div class="mes tarjeta">
+  {% for d in ['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'] %}<div class="mes-cab">{{ d }}</div>{% endfor %}
+  {% for semana in g.semanas %}{% for d in semana %}
+  <div class="celda {{ 'fuera' if d.fuera }} {{ 'hoy' if d.hoy }} {{ 'vacia' if not d.pubs and not d.fuera }}">
+    <span class="num">{{ d.dia }}</span>
+    {% for p in d.pubs %}<a class="mini e-{{ p.estado }}" href="{{ url_for('publicacion', pid=p.id) }}" title="{{ (p.titulo or p.caption)[:100] }}">
+      {{ mini(p) }}
+      <span class="h">{{ p.when[11:16] }}</span><span class="redes">{% for x in p.redes %}{{ red(x) }}{% endfor %}</span></a>{% endfor %}
+  </div>{% endfor %}{% endfor %}
+</div>
+<p class="leyenda"><span class="lg e-published"></span> publicada <span class="lg e-pending"></span> programada <span class="lg e-hold"></span> pausada o borrador <span class="lg e-error"></span> con problemas</p>
+{% endif %}
+{% endblock %}

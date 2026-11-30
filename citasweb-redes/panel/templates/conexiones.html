@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% from "base.html" import icon %}
+{% block titulo %}Conexiones{% endblock %}
+{% block contenido %}
+<header class="cab"><div><h1>Conexiones</h1><p class="sub">Cómo está enlazado todo.</p></div>
+<div class="acciones">
+  <form method="post" action="{{ url_for('sincronizar') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn">{{ icon('sync') }} Sincronizar ahora</button></form>
+  <form method="post" action="{{ url_for('lanzar') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn primario">{{ icon('send') }} Lanzar publicador</button></form>
+</div></header>
+
+<div class="esquema tarjeta">
+  <div class="nodo"><b>Tu servidor</b><span>Este panel · reloj · buzón</span></div><div class="flecha">⇄</div>
+  <div class="nodo"><b>GitHub</b><span>{{ repo }}<br>calendario, vídeos, publicador</span></div><div class="flecha">→</div>
+  <div class="nodo"><b>Instagram + Facebook</b><span>se publican a su hora</span></div>
+  <div class="nodo claude"><b>Claude</b><span>crea vídeos y textos, rellena el calendario, procesa el buzón, programa TikTok en Metricool</span></div>
+</div>
+
+<section class="rejilla2">
+  <div class="tarjeta"><h2>GitHub</h2>
+    <p><span class="punto {{ 'ok' if gh_estado[0] else 'mal' }}"></span> {{ gh_estado[1] }}</p>
+    <p class="sub">El panel lanza el publicador a su hora ({{ horas|join(', ') }}) y en cuanto detecta una publicación pendiente.</p>
+    <h3>Últimas ejecuciones del publicador</h3>
+    <table class="tabla"><tr><th>Cuándo</th><th>Origen</th><th>Resultado</th></tr>
+      {% for r in runs[:8] %}<tr><td>{{ r.inicio|iso_hace }}</td><td>{{ {'schedule':'GitHub (reloj)','workflow_dispatch':'Lanzado (panel/Claude)','push':'Cambio en el calendario'}.get(r.evento, r.evento) }}</td>
+      <td><a href="{{ r.url }}" target="_blank" rel="noopener">{{ '✅ bien' if r.resultado == 'success' else ('⏳ en marcha' if not r.resultado else '❌ ' ~ r.resultado) }}</a></td></tr>{% endfor %}
+    </table>
+    {% if lanz %}<h3>Lanzados desde este panel</h3><ul class="actividad">{% for l in lanz %}<li><span>{{ l.ts|hace }}</span>{{ '✅' if l.ok else '❌' }} {{ l.motivo }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+  <div class="tarjeta"><h2>Redes</h2>
+    <ul class="conex">
+      <li><span class="red red-ig">IG</span> {{ conex.instagram }}</li>
+      <li><span class="red red-fb">FB</span> {{ conex.facebook }}</li>
+      <li><span class="red red-tt">TT</span> Metricool (plan gratuito, máx. 20 al mes). Lo programa Claude.</li>
+    </ul>
+    <p class="sub">Revisión del publicador: {{ conex.revision or '—' }}. Las claves de Instagram y Facebook están guardadas como secretos en GitHub, no en este servidor.</p>
+    <h2>Conector de Claude</h2>
+    <p>Con este conector, Claude puede ver y gestionar este panel desde cualquier chat (calendario, buzón, publicar, pausar).</p>
+    {% if mcp_url %}<div class="copiar"><input readonly value="{{ mcp_url }}" data-secreto><button class="btn pequeno" data-copiar>Copiar</button></div>
+    <ol class="pasos"><li>En claude.ai: <b>Ajustes → Conectores → Añadir conector personalizado</b>.</li><li>Nombre: <b>CitasWeb Redes</b>. URL: la de arriba.</li><li>Guarda. No compartas esta dirección: quien la tenga puede usar el panel.</li></ol>
+    {% if not mcp_url.startswith('https://') %}<p class="aviso aviso-error">Claude necesita una dirección pública con https. Pon la del panel en la variable <b>PANEL_URL_PUBLICA</b> del Gestor.</p>{% endif %}
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

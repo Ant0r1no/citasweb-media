@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block titulo %}Entrar{% endblock %}
+{% block cuerpo %}
+<div class="login">
+  <form method="post" class="tarjeta login-caja">
+    <div class="marca grande"><span class="logo">✓</span><span>CitasWeb<small>Redes</small></span></div>
+    {% with msgs = get_flashed_messages(with_categories=true) %}{% for cat, m in msgs %}<div class="aviso aviso-{{ cat }}">{{ m }}</div>{% endfor %}{% endwith %}
+    {% if sin_clave %}
+      <p>Todavía no hay contraseña de administrador.</p>
+      <p class="sub">Ponla desde el Gestor del servidor con la acción <b>Acceso</b> de esta app y vuelve aquí.</p>
+    {% else %}
+      <label>Contraseña<input type="password" name="clave" autofocus required autocomplete="current-password"></label>
+      <button class="btn primario ancho">Entrar</button>
+    {% endif %}
+  </form>
+</div>
+{% endblock %}

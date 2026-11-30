@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block titulo %}Recursos{% endblock %}
+{% block contenido %}
+<header class="cab"><div><h1>Recursos</h1><p class="sub">Tu banco de voz, las fotos para los vídeos y los vídeos ya creados.</p></div></header>
+<div class="tabs" data-tabs>
+  <button class="on" data-tab="voz">Banco de voz ({{ r.voz|length }})</button>
+  <button data-tab="videos">Vídeos ({{ r.videos|length }})</button>
+  <button data-tab="fotos">Fotos ({{ r.fotos.values()|map('length')|sum }})</button>
+</div>
+<section class="tab on" id="tab-voz">
+  <div class="filtros">{% for t in ['todas','gancho','profesion','problema','solucion','oferta','cierre'] %}<button class="btn pequeno {{ 'primario' if loop.first }}" data-filtro="{{ t }}">{{ t|capitalize }}</button>{% endfor %}</div>
+  <div class="voz-grid">{% for v in r.voz %}<div class="tarjeta voz" data-tipo="{{ v.tipo }}">
+    <span class="sub">#{{ v.n }} · {{ v.tipo }} · {{ v.segundos }} s</span><p>{{ v.texto }}</p><audio src="{{ v.url }}" controls preload="none"></audio></div>{% endfor %}</div>
+</section>
+<section class="tab" id="tab-videos"><div class="video-grid">{% for v in r.videos %}
+  <a class="tarjeta vid" href="{{ v.video }}" target="_blank" rel="noopener"><img src="{{ v.cover }}" alt="" loading="lazy"><span>{{ v.carpeta[:10] }}<small>{{ v.carpeta[11:] }}</small></span></a>{% endfor %}</div></section>
+<section class="tab" id="tab-fotos">{% for sector, fs in r.fotos.items() %}<h2>{{ sector|capitalize }}</h2><div class="foto-grid">{% for f in fs %}<a href="{{ f }}" target="_blank" rel="noopener"><img src="{{ f }}" alt="" loading="lazy"></a>{% endfor %}</div>{% endfor %}
+  <p class="sub">Para añadir fotos propias, súbelas al <a href="{{ url_for('buzon') }}">buzón</a> como «Fotos para usar en vídeos».</p></section>
+{% endblock %}

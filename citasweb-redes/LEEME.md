@@ -1,0 +1,38 @@
+# CitasWeb Redes · panel de control
+
+Panel para tu servidor que lo une todo: el calendario de Instagram, Facebook y TikTok, el publicador, tus archivos e ideas y Claude.
+
+## Qué hace
+- **Inicio:** próxima publicación con cuenta atrás, publicadas este mes, problemas, cobertura de los próximos 60 días y gráfico por mes y red.
+- **Calendario:** mes o lista con miniaturas. En cada publicación puedes ver el vídeo, **publicarla ya**, **pausarla**, cambiar día y hora o editar el texto.
+- **Buzón:** subes ideas, audios con tu voz, fotos o vídeos (hasta 50 MB). Claude los procesa y te deja la respuesta aquí.
+- **Recursos:** banco de voz (80 frases con reproductor), fotos y vídeos creados.
+- **Conexiones:** estado de GitHub, Instagram y Facebook, últimas ejecuciones, botón para lanzar el publicador y la dirección del **conector de Claude**.
+- **Trabajo en segundo plano (worker):** cada 2 minutos se sincroniza con GitHub, lanza el publicador en cuanto toca publicar algo y sube el buzón.
+
+## Instalar (Gestor del servidor 4.x)
+1. **Crea un token de GitHub** (gratis): github.com → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token.
+   - Repository access: *Only select repositories* → `Ant0r1no/citasweb-media`.
+   - Permissions → Repository: **Contents: Read and write** y **Actions: Read and write**.
+   - Caducidad: la más larga que te deje (y apúntate renovarlo).
+2. En el Gestor: **Catálogo → Subir** → elige `citasweb-redes-1.0.0.zip`.
+3. Rellena las variables:
+   - `GITHUB_TOKEN`: el token del paso 1.
+   - `GITHUB_REPO`, `GITHUB_BRANCH` y `PANEL_ZONA`: deja lo que viene.
+   - `PANEL_URL_PUBLICA`: la dirección con https con la que abres el panel (por ejemplo `https://redes.tudominio.es`). Hace falta para el conector de Claude.
+4. Instala y usa la acción **Acceso** del Gestor para poner tu contraseña (mínimo 8 caracteres).
+5. Entra en el panel. En 1-2 minutos aparecen el calendario y todo lo demás.
+
+## Conectar Claude al panel
+En el panel, abre **Conexiones** y copia la dirección del conector. Después, en claude.ai: **Ajustes → Conectores → Añadir conector personalizado**, con el nombre *CitasWeb Redes* y esa dirección.
+Desde entonces, en cualquier chat (también en el de siempre) Claude puede ver el panel, leer el buzón, publicar o pausar publicaciones.
+No compartas esa dirección: lleva una clave dentro.
+
+## Cómo encaja todo
+- **Tu servidor (este panel):** el reloj y el mando. Decide cuándo se publica, guarda tus archivos y te lo enseña todo.
+- **GitHub (`Ant0r1no/citasweb-media`):** guarda el calendario, los vídeos y el publicador. Las claves de Instagram y Facebook siguen allí como secretos, no en el servidor.
+- **Claude:** crea los vídeos y los textos, rellena el calendario, procesa el buzón y programa TikTok en Metricool.
+
+## Datos
+Todo lo del servidor va en la carpeta de datos del Gestor (`panel.db`, SQLite, y los archivos en espera de subir). Las migraciones solo añaden, así que puedes volver a la versión anterior sin perder nada.
+`/healthz` responde sin contraseña y comprueba la base de datos.

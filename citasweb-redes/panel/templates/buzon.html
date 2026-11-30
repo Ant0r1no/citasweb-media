@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% from "base.html" import icon, chip %}
+{% block titulo %}Buzón{% endblock %}
+{% block contenido %}
+<header class="cab"><div><h1>Buzón</h1><p class="sub">Envía ideas, audios con tu voz, fotos o vídeos. Claude los revisa dos veces al día (13:17 y 20:17), los convierte en publicaciones y te deja aquí la respuesta.</p></div></header>
+<section class="rejilla2 buzon">
+  <form class="tarjeta" method="post" enctype="multipart/form-data">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <h2>Nuevo</h2>
+    <label>¿Qué es?<select name="tipo">{% for k, v in tipos.items() %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label>
+    <label>Cuéntalo<textarea name="nota" rows="5" placeholder="Ej.: Haz un vídeo para fisios sobre las cancelaciones de última hora, con mi audio."></textarea></label>
+    <label class="soltar" data-soltar>{{ icon('up') }}<span>Arrastra aquí archivos o pulsa para elegir<small>Audio, imagen o vídeo · hasta 50 MB cada uno · máximo 10</small></span>
+      <input type="file" name="archivos" multiple accept="audio/*,image/*,video/*,.pdf,.txt"></label>
+    <ul class="elegidos"></ul>
+    <button class="btn primario ancho">{{ icon('send') }} Enviar al buzón</button>
+  </form>
+  <div class="tarjeta">
+    <h2>Enviados</h2>
+    {% if items %}<ul class="buzon-lista">
+      {% for it in items %}<li>
+        <div class="b-cab"><b>{{ it.fecha[:10] }} {{ it.fecha[11:16] }}</b> <span class="chip chip-{{ {'pendiente':'azul','en proceso':'naranja','hecho':'verde','descartado':'gris','subiendo':'azul','reintentando':'naranja','error al subir':'rojo'}.get(it.estado,'gris') }}">{{ it.estado }}</span> <span class="sub">{{ tipos.get(it.tipo, it.tipo) }}</span></div>
+        {% if it.nota %}<p>{{ it.nota }}</p>{% endif %}
+        {% for a in it.archivos %}
+          {% if a.clase == 'audio' and a.url %}<audio src="{{ a.url }}" controls preload="none"></audio>
+          {% elif a.clase == 'imagen' and a.url %}<img class="b-img" src="{{ a.url }}" alt="{{ a.nombre }}" loading="lazy">
+          {% elif a.clase == 'video' and a.url %}<video src="{{ a.url }}" controls preload="none" class="b-img"></video>
+          {% else %}<span class="archivo">📎 {{ a.nombre }}</span>{% endif %}
+        {% endfor %}
+        {% if it.respuesta and it.en_repo %}<div class="respuesta"><b>Claude:</b> {{ it.respuesta }}</div>{% elif it.respuesta %}<div class="aviso aviso-error">No se ha podido subir a GitHub todavía (se reintenta solo): {{ it.respuesta[:160] }}</div>{% endif %}
+      </li>{% endfor %}
+    </ul>{% else %}<p class="sub">Aún no has enviado nada.</p>{% endif %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,58 @@
+{% macro icon(n) -%}
+<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{%- if n == 'home' %}<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>
+{%- elif n == 'cal' %}<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
+{%- elif n == 'inbox' %}<path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/>
+{%- elif n == 'box' %}<path d="M21 8v13H3V8M1 3h22v5H1zM10 12h4"/>
+{%- elif n == 'plug' %}<path d="M12 22v-5M9 8V2M15 8V2M18 8v5a6 6 0 0 1-12 0V8z"/>
+{%- elif n == 'out' %}<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>
+{%- elif n == 'play' %}<path d="m5 3 14 9-14 9z"/>
+{%- elif n == 'pause' %}<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>
+{%- elif n == 'send' %}<path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/>
+{%- elif n == 'sync' %}<path d="M21 12a9 9 0 0 1-15.5 6.2L3 16M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M3 21v-5h5"/>
+{%- elif n == 'up' %}<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+{%- elif n == 'warn' %}<path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01"/>
+{%- elif n == 'list' %}<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>
+{%- elif n == 'ext' %}<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/>
+{%- endif %}</svg>
+{%- endmacro %}
+{% macro red(r) -%}<span class="red red-{{ r }}" title="{{ {'ig':'Instagram','fb':'Facebook','tt':'TikTok'}[r] }}">{{ {'ig':'IG','fb':'FB','tt':'TT'}[r] }}</span>{%- endmacro %}
+{% macro mini(p) -%}{% if p.cover %}<img src="{{ p.cover }}" alt="" loading="lazy">{% elif p.video %}<video src="{{ p.video }}#t=1.5" preload="metadata" muted playsinline></video>{% else %}<div class="ph">{{ 'TT' if 'tt' in p.redes else '—' }}</div>{% endif %}{%- endmacro %}
+{% macro chip(st) -%}{% set e = ESTADOS.get(st, (st, 'gris')) %}<span class="chip chip-{{ e[1] }}">{{ e[0] }}</span>{%- endmacro %}
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titulo %}Panel{% endblock %} · CitasWeb Redes</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v={{ version }}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230B1B3F'/><path d='M9 17l5 5 9-11' stroke='%233DDC97' stroke-width='4' fill='none' stroke-linecap='round'/></svg>">
+</head>
+<body>
+{% block cuerpo %}
+<div class="app">
+  <aside class="nav">
+    <a class="marca" href="{{ url_for('inicio') }}"><span class="logo">✓</span><span>CitasWeb<small>Redes</small></span></a>
+    <nav>
+      <a href="{{ url_for('inicio') }}" class="{{ 'on' if seccion == 'inicio' }}">{{ icon('home') }}<span>Inicio</span></a>
+      <a href="{{ url_for('calendario') }}" class="{{ 'on' if seccion in ('calendario', 'publicacion') }}">{{ icon('cal') }}<span>Calendario</span></a>
+      <a href="{{ url_for('buzon') }}" class="{{ 'on' if seccion == 'buzon' }}">{{ icon('inbox') }}<span>Buzón</span></a>
+      <a href="{{ url_for('recursos') }}" class="{{ 'on' if seccion == 'recursos' }}">{{ icon('box') }}<span>Recursos</span></a>
+      <a href="{{ url_for('conexiones') }}" class="{{ 'on' if seccion == 'conexiones' }}">{{ icon('plug') }}<span>Conexiones</span></a>
+    </nav>
+    <div class="nav-pie">
+      <div class="sync" title="Última sincronización con GitHub"><span class="punto {{ 'ok' if gh_ok and sync else 'mal' }}"></span>{{ sync|hace if gh_ok else 'GitHub sin configurar' }}</div>
+      <form method="post" action="{{ url_for('salir') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="salir">{{ icon('out') }} Salir</button></form>
+      <small class="ver">v{{ version }}</small>
+    </div>
+  </aside>
+  <main>
+    {% with msgs = get_flashed_messages(with_categories=true) %}{% for cat, m in msgs %}<div class="aviso aviso-{{ cat }}">{{ m }}</div>{% endfor %}{% endwith %}
+    {% if not gh_ok %}<div class="aviso aviso-error">{{ icon('warn') }} Falta el token de GitHub. Añádelo en el Gestor (variable <b>GITHUB_TOKEN</b>) para que el panel funcione.</div>{% endif %}
+    {% block contenido %}{% endblock %}
+  </main>
+</div>
+{% endblock %}
+<script src="{{ url_for('static', filename='app.js') }}?v={{ version }}"></script>
+</body>
+</html>
