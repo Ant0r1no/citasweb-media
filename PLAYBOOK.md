@@ -158,6 +158,8 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
 - **Vídeos del dueño**: los sube a Dropbox (conectado) y pasa enlaces `…dl=0`; Metricool los importa. Formatos .mp4 o .mov (no .mkv). Google Drive no.
 - **TikTok (horas preferidas)**: lun 18:00, mié 10:00, jue 18:00, vie 10:00 (también mar 18:00 y algún sáb 11:00). Alternar sectores (nunca dos seguidos del mismo). Evitar Nochebuena y Nochevieja.
 - **Estilo que mejor funciona**: gancho corto con dolor o pregunta, 3-4 líneas, «Pruébala 15 días gratis, sin tarjeta.», «💬 Comenta "PALABRA" y te enseño cómo quedaría la tuya», «👉 https://citasweb.es/», solo 5 hashtags. Título de TikTok obligatorio, con palabras de búsqueda. Palabras: PELU, BARBER, MESA, DENTAL, FISIO, BEAUTY, LIMPIEZA, SERVICIOS, TALLER, VET, CITA, CLASE, ENTRENO, NUTRI, TATTOO, RELAX.
-- **Marca de IA**: sí en vídeos con voz sintética (citasweb_pc_*, los de voz Piper y los nuestros con voz generada); **no** en los reels con la voz real del dueño (reel_*, reel_tv_*, vídeos con su banco de voz).
+- **Marca de IA (decisión del dueño, 30/11/2026): se mantiene en TODOS los vídeos de TikTok**, también en los que llevan su voz real. No quitarla.
 - **Referencia de rendimiento (oct-nov)**: TikTok 240-280 visualizaciones por vídeo; Instagram 0-30 de alcance (los mejores, 97 y 32, fueron reels de texto corto). Tiempo medio de visualización 1,5-11 s: **los 2 primeros segundos (gancho) son lo que más importa**.
+- TikTok del 19, 22 y 29 de diciembre: se quedan con el estilo largo (decisión del dueño); no reescribirlas.
+- Informe semanal: uno solo (tarea «CitasWeb · 1», lunes 10:37), aviso solo en la app, sin correo.
 - Pendiente del dueño (no lo hacemos nosotros): borrar a mano en Metricool los borradores «Día X» ya pasados; arreglos en la web (enlaces a Instagram y TikTok, quitar «No rellenar» del formulario, unificar el correo info@citasweb.es, explicar qué pasa al acabar la prueba y qué es «Reserva una demo»).
