@@ -6,6 +6,9 @@ Panel para tu servidor que lo une todo: el calendario de Instagram, Facebook y T
 - **Inicio:** próxima publicación con cuenta atrás, publicadas este mes, problemas, cobertura de los próximos 60 días y gráfico por mes y red.
 - **Calendario:** mes o lista con miniaturas. En cada publicación puedes ver el vídeo, **publicarla ya**, **pausarla**, cambiar día y hora o editar el texto.
 - **Buzón:** subes ideas, audios con tu voz, fotos o vídeos (hasta 50 MB). Claude los procesa y te deja la respuesta aquí.
+- **Informes y Seguir:** el informe semanal de Claude y la lista diaria de cuentas a seguir, con casillas para marcar las que ya sigues.
+- **Vídeos de reserva:** si un día de los 3 próximos se queda sin publicación, el servidor pone él solo un vídeo de reserva.
+- **TikTok desde el servidor:** con la app de TikTok conectada (en Conexiones), las publicaciones marcadas con TikTok se suben solas. Mientras TikTok no apruebe la app, se suben en privado.
 - **Recursos:** banco de voz (80 frases con reproductor), fotos y vídeos creados.
 - **Conexiones:** estado de GitHub, Instagram y Facebook, últimas ejecuciones, botón para lanzar el publicador y la dirección del **conector de Claude**.
 - **Trabajo en segundo plano (worker):** cada 2 minutos se sincroniza con GitHub, lanza el publicador en cuanto toca publicar algo y sube el buzón.
