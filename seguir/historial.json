@@ -139,6 +139,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.instagram.com/camaracomercio_es/",
       "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Yōkai Tattoo Málaga",
+      "ciudad": "Málaga",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.instagram.com/yokaitattoomalaga/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Bravo Tattoo Málaga",
+      "ciudad": "Málaga",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.instagram.com/bravotattoomalaga/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Studio 15 Fine Line Tattoo",
+      "ciudad": "Málaga",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.instagram.com/studio15fineline/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "La Cueva Tattoo Málaga",
+      "ciudad": "Málaga",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.instagram.com/lacuevatattooclassic/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Autoescuela Vadillos",
+      "ciudad": "Valladolid",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelavadillos/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Autoescuela KM 0 Valladolid",
+      "ciudad": "Valladolid",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelakm0valladolid/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Autoescuela Circular",
+      "ciudad": "Valladolid",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelacircular/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Autoescuela Milenium",
+      "ciudad": "Valladolid",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelamilenium/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Cámara de Comercio de Málaga",
+      "ciudad": "Málaga",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaracomerciomalaga/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "ANAES (Asociación Nacional de Autoescuelas)",
+      "ciudad": "España",
+      "sector": "asociación del sector",
+      "url": "https://www.instagram.com/asociacionanaes/",
+      "fecha": "2026-11-30"
     }
   ],
   "facebook": [
@@ -281,6 +351,76 @@
       "sector": "confederación de comercio",
       "url": "https://www.facebook.com/CecobiBizkaia/",
       "fecha": "2026-11-29"
+    },
+    {
+      "nombre": "Malaga INK Tattoo Studio",
+      "ciudad": "Málaga",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.facebook.com/MALAGAINKTATTOOSTUDIO/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Lilith Studio",
+      "ciudad": "Málaga",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.facebook.com/Lilith.studio/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Tattoo Stone",
+      "ciudad": "Málaga",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.facebook.com/tattoostonemalaga/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Actitud Body Art",
+      "ciudad": "Málaga",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.facebook.com/actitudbodyart/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Autoescuela San Pablo",
+      "ciudad": "Valladolid",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/autoescuelasanpablo/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Las Moradas Autoescuela",
+      "ciudad": "Valladolid",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/lasmoradas.autoescuelavalladolid/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Autoescuela Villa del Prado",
+      "ciudad": "Valladolid",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/autoescuelavilladelprado/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Autoescuela Santa Cruz",
+      "ciudad": "Valladolid",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/AutoESantaCruz/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Cámara de Comercio de Valladolid",
+      "ciudad": "Valladolid",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/CamaraValladolid/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Avadeco (comercio de Valladolid)",
+      "ciudad": "Valladolid",
+      "sector": "asociación de comercio",
+      "url": "https://www.facebook.com/Avadeco.Valladolid/",
+      "fecha": "2026-11-30"
     }
   ]
 }
