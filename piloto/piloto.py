@@ -11,6 +11,11 @@ y escribe el texto con el banco de piloto/textos.json. No usa IA ni servicios de
 - Horas fijas por día: lun/mar/jue 18:00, mié/vie/sáb 10:00, dom 11:00.
 - Cada entrada lleva "origen": "piloto" para distinguirla en el panel.
 
+- Aprende de las métricas sin IA: elige más a menudo los sectores y ganchos con más alcance
+  (nunca deja de probar los demás). Las publicaciones del blog de los lunes no cuentan como diaria.
+- IA opcional (publisher/ia.py, APAGADA de serie): si se enciende, escribe el texto con la API de Claude
+  respetando las normas; si falla o no hay clave, usa el banco de textos.
+
 Uso: python3 piloto/piloto.py [--dry] [--hoy AAAA-MM-DD]
 """
 import hashlib
@@ -48,8 +53,45 @@ def config():
         return dict(DEFAULT)
 
 
+EXTRA = ("blog", "blog-historia")  # las del blog de los lunes van ADEMÁS de la diaria
+
+
 def ocupado(e):
+    if e.get("origen") in EXTRA or e.get("type") == "STORIES":
+        return False
     return e.get("status") not in ("hold", "missed") and not (e.get("status") == "error" and e.get("tries", 0) >= 3)
+
+
+def alcance(e):
+    """Lo que mejor mide si gustó: visualizaciones o alcance de Instagram + Facebook."""
+    st, fb = e.get("stats") or {}, e.get("fb_stats") or {}
+    return (st.get("views") or st.get("reach") or 0) + (fb.get("views") or 0) + 3 * (st.get("likes", 0) + fb.get("likes", 0))
+
+
+def puntuaciones(cal, sectores, usados):
+    """Aprende de las métricas (sin IA): media de alcance por sector y por gancho de lo ya publicado."""
+    por_sector, por_gancho = {}, {}
+    pub = [e for e in cal if e.get("status") == "published" and (e.get("stats") or e.get("fb_stats"))]
+    for e in pub:
+        sid = e["id"].lower()
+        for s, info in sectores.items():
+            if s in sid or info["clave"].lower() in sid:
+                por_sector.setdefault(s, []).append(alcance(e))
+    by_id = {e["id"]: e for e in pub}
+    for u in usados:
+        e = by_id.get(u["slug"])
+        if e:
+            por_gancho.setdefault(u["frases"][0], []).append(alcance(e))
+    media = lambda d: {k: sum(v) / len(v) for k, v in d.items() if v}
+    return media(por_sector), media(por_gancho)
+
+
+def peso(valor, medias):
+    """1 si no hay datos; hasta 3 si es de lo mejor; nunca menos de 0,5 para no dejar de probar."""
+    if valor is None or not medias:
+        return 1.0
+    top = max(medias.values()) or 1
+    return max(0.5, min(3.0, 0.5 + 2.5 * valor / top))
 
 
 def dias_vacios(cal, hoy, horizonte):
@@ -78,8 +120,8 @@ def cargar_usados():
         return []
 
 
-def elegir_sector(sectores, cal, usados, rng):
-    """El sector que lleve más tiempo sin salir (mirando calendario y piloto)."""
+def elegir_sector(sectores, cal, usados, rng, medias=None):
+    """Entre los 5 sectores que llevan más tiempo sin salir, elige con más probabilidad los que mejor funcionan."""
     ultimo = {}
     for e in cal:
         sid = e.get("id", "").lower()
@@ -88,17 +130,21 @@ def elegir_sector(sectores, cal, usados, rng):
                 ultimo[s] = max(ultimo.get(s, ""), e["when"][:10])
     for u in usados:
         ultimo[u["sector"]] = max(ultimo.get(u["sector"], ""), u["dia"])
-    orden = sorted(sectores, key=lambda s: (ultimo.get(s, ""), rng.random()))
-    return orden[0]
+    orden = sorted(sectores, key=lambda s: (ultimo.get(s, ""), rng.random()))[:5]
+    medias = medias or {}
+    pesos = [peso(medias.get(s), medias) for s in orden]
+    return rng.choices(orden, weights=pesos, k=1)[0]
 
 
-def elegir_frases(sector, info, usados, rng):
+def elegir_frases(sector, info, usados, rng, medias_g=None):
     recientes = usados[-12:]
     g_rec = {u["frases"][0] for u in recientes}
     combos = {tuple(u["frases"]) for u in usados}
     sin = set(info.get("sin", []))
+    medias_g = medias_g or {}
     for _ in range(200):
-        g = rng.choice([x for x in GANCHOS if x not in g_rec] or GANCHOS)
+        libres = [x for x in GANCHOS if x not in g_rec] or GANCHOS
+        g = rng.choices(libres, weights=[peso(medias_g.get(x), medias_g) for x in libres], k=1)[0]
         pide = GANCHO_PIDE.get(g)
         bloques = [b for b in PROBLEMAS if not pide or set(b) & set(pide)] or PROBLEMAS
         prob = rng.choice(bloques)
@@ -137,6 +183,27 @@ def texto(sector, info, frases, bank, rng):
     return "\n\n".join(p for p in partes if p)
 
 
+def texto_ia(sector, info, frases, bank):
+    """Si la IA opcional está encendida (y hay clave y tope), escribe el texto; si no, None."""
+    sys.path.insert(0, str(ROOT / "publisher"))
+    try:
+        import ia
+    except ImportError:
+        return None
+    voz = {i["n"]: i["texto"] for i in json.loads((ROOT / "voz/indice.json").read_text(encoding="utf-8"))}
+    dice = " / ".join(voz.get(n, "") for n in frases)
+    clave = info["clave"]
+    pedido = (f"Escribe el texto para Instagram y Facebook de un vídeo corto para {info['quien']} ({sector}). "
+              f"En el vídeo se oye: «{dice}». Formato: 1 frase gancho con 1 emoji; línea en blanco; 2-3 frases "
+              f"cortas sobre el problema y cómo lo resuelve CitasWeb; línea en blanco; una oferta real; línea en blanco; "
+              f"exactamente estas dos líneas: 💬 Comenta \"{clave}\" y te enseño cómo quedaría la tuya / 👉 https://citasweb.es/ ; "
+              f"línea en blanco; estas 5 etiquetas: {' '.join(info['tags'][:5])}. Máximo 900 caracteres. Solo el texto.")
+    t = ia.pedir(pedido, max_tokens=450)
+    if t and ia.texto_valido(t) and clave in t and "citasweb.es" in t:
+        return t.replace(" / 👉", "\n👉")
+    return None
+
+
 def comprobar_texto(t):
     malo = ["#murcia", "mismo día", "rgpd", "garantiz", "4,9", "4.9"]
     low = t.lower()
@@ -160,15 +227,23 @@ def main(argv):
     vacios = dias_vacios(cal, hoy, int(cfg["horizonte_dias"]))
     print(f"{hoy} · cobertura {cobertura(cal, hoy)} días · vacíos en {cfg['horizonte_dias']} días: {len(vacios)}")
     hechos = []
+    medias_s, medias_g = puntuaciones(cal, sectores, usados)
+    if medias_s:
+        mejor = max(medias_s, key=medias_s.get)
+        print(f"Aprendido de las métricas: el sector que mejor funciona ahora es «{mejor}»")
     for d in vacios[: int(cfg["por_ejecucion"])]:
         rng = random.Random(int(hashlib.sha1(d.isoformat().encode()).hexdigest(), 16))
-        sector = elegir_sector(sectores, cal, usados, rng)
+        sector = elegir_sector(sectores, cal, usados, rng, medias_s)
         info = sectores[sector]
-        frases = elegir_frases(sector, info, usados, rng)
+        frases = elegir_frases(sector, info, usados, rng, medias_g)
         gancho = next(i["texto"] for i in json.loads((ROOT / "voz/indice.json").read_text()) if i["n"] == frases[0])
         slug = f"{d.isoformat()}-piloto-{sector}"
-        cap = texto(sector, info, frases, bank, rng)
-        comprobar_texto(cap)
+        cap = (None if dry else texto_ia(sector, info, frases, bank)) or texto(sector, info, frases, bank, rng)
+        try:
+            comprobar_texto(cap)
+        except AssertionError:
+            cap = texto(sector, info, frases, bank, rng)
+            comprobar_texto(cap)
         print(f"→ {slug}: {frases}")
         if dry:
             print("   " + cap.replace("\n", "\n   "))

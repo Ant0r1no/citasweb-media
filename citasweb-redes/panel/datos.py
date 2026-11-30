@@ -84,7 +84,7 @@ def publicaciones():
             "video": next((m for m in e.get("media", []) if m.endswith(".mp4")), ""), "media": e.get("media", []),
             "estado": st, "error": e.get("error", ""), "permalink": e.get("permalink", ""),
             "fb": e.get("facebook") is not False, "fb_estado": e.get("fb_status", "pending" if e.get("facebook") is not False else ""),
-            "fb_permalink": e.get("fb_permalink", ""), "stats": e.get("stats") or {}, "redes": ["ig"] + (["fb"] if e.get("facebook") is not False else []) + (["tt"] if e.get("tiktok") else []),
+            "fb_permalink": e.get("fb_permalink", ""), "stats": e.get("stats") or {}, "fb_stats": e.get("fb_stats") or {}, "origen_cal": e.get("origen", ""), "redes": ["ig"] + (["fb"] if e.get("facebook") is not False else []) + (["tt"] if e.get("tiktok") else []),
             "origen": "calendario", "tt_estado": e.get("tt_status", "pending") if e.get("tiktok") else "", "tt_error": e.get("tt_error", ""),
             "tt_privacidad": e.get("tt_privacy", ""), "reserva": bool(e.get("reserva")),
         })
@@ -298,8 +298,8 @@ def alertas():
         m = re.match(r"^\s*[-*]\s*\**(\d{4}-\d{2}-\d{2})\**\s*[:·—-]?\s*(.+)", linea)
         if m and m.group(1) >= hace3:
             out.append({"nivel": "azul", "texto": "Claude: " + m.group(2).replace("**", "")[:160], "id": ""})
-    from . import piloto  # 1.2
-    out += piloto.alertas()
+    from . import blog, piloto  # 1.2
+    out += piloto.alertas() + blog.alertas()
     s = ultima_sync()
     if gh.configurado() and s and time.time() - s > 15 * 60:
         out.append({"nivel": "naranja", "texto": "Hace más de 15 minutos que el panel no se sincroniza con GitHub", "id": ""})

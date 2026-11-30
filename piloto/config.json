@@ -4,5 +4,10 @@
  "piloto": false,
  "horizonte_dias": 21,
  "cobertura_minima_dias": 14,
- "por_ejecucion": 3
+ "por_ejecucion": 3,
+ "ia": false,
+ "ia_tope_eur": 5,
+ "ia_modelo": "claude-haiku-5-5",
+ "ia_precio_entrada": 1.0,
+ "ia_precio_salida": 5.0
 }

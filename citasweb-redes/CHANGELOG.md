@@ -1,6 +1,10 @@
 # Cambios
 
 ## 1.2.0 · 2026-11-30
+- **Inteligencia propia opcional (API de Claude), APAGADA de serie.** Con la clave ANTHROPIC_API_KEY (Gestor y secreto de GitHub) y el interruptor «IA» de la sección Piloto: el piloto escribe los textos con IA, las respuestas a comentarios suenan naturales y cada publicación tiene «Proponer otro texto con IA». Tope de gasto mensual (5 € de serie, editable) y gasto estimado a la alta a la vista. Si falla, no hay clave o se llega al tope, todo sigue con las plantillas.
+- **El piloto aprende de las métricas (sin IA):** elige más a menudo los sectores y ganchos con más alcance en Instagram y Facebook, sin dejar de probar los demás.
+- **Blog de los lunes en el servidor:** avisos 3 días antes y el mismo lunes (panel y Telegram); a las 17:15 del lunes pone en espera el vídeo y la historia si el artículo no está en la web, y los reprograma solos cuando aparece. Sustituye a la tarea «CitasWeb · 6» de Claude.
+- Las publicaciones del blog y las historias cuentan aparte de la diaria (no tapan días vacíos). Métricas de Facebook en cada publicación.
 - **Piloto automático sin IA** (sección Piloto): cuando quedan menos de 14 días cubiertos, el servidor lanza el flujo `piloto.yml` de GitHub, que monta vídeos con la voz del dueño (banco de frases) y estilos distintos, escribe el texto con un banco de frases propio y los programa en Instagram y Facebook. Además se lanza solo una vez al día en GitHub, por si el servidor está apagado. Interruptor en el panel (apagado de serie).
 - **Respuestas a comentarios**: quien comenta la palabra del vídeo (PELU, BARBER, MESA…) recibe una respuesta con la demo de su sector, una sola vez, en Instagram y Facebook. Máximo 10 por ejecución. Interruptor en el panel (apagado de serie) y lista de las últimas respuestas.
 - **Avisos por Telegram**: cada aviso nuevo del panel llega una vez al móvil. Variables nuevas (opcionales): TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID. Botón de mensaje de prueba en Conexiones.

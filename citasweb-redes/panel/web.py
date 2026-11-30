@@ -6,7 +6,7 @@ from pathlib import Path
 from flask import Flask, abort, flash, jsonify, redirect, render_template, request, session, url_for
 from werkzeug.utils import secure_filename
 
-from . import __version__, acciones, auth, config, datos, db, gh, graficos, mcp, md, piloto, reserva, telegram, tiktok
+from . import __version__, acciones, auth, config, datos, db, gh, graficos, ia, mcp, md, piloto, reserva, telegram, tiktok
 
 RAIZ = Path(__file__).resolve().parent.parent
 EXT_OK = {".mp3", ".wav", ".m4a", ".ogg", ".aac", ".opus", ".jpg", ".jpeg", ".png", ".webp", ".gif", ".heic",
@@ -117,7 +117,21 @@ def create_app():
         if not p:
             abort(404)
         return render_template("publicacion.html", p=p, horas=config.HORAS_PUBLICACION,
-                               editable=p["origen"] == "calendario" and p["estado"] in acciones.EDITABLE)
+                               editable=p["origen"] == "calendario" and p["estado"] in acciones.EDITABLE,
+                               ia_activa=ia.activa(), sugerido=session.pop("sugerido_" + pid, None))
+
+    @app.route("/publicacion/<pid>/sugerir", methods=["POST"])
+    @auth.requiere
+    def sugerir_texto(pid):
+        p = datos.por_id(pid)
+        if not p:
+            abort(404)
+        try:
+            session["sugerido_" + pid] = ia.sugerir_texto(p)
+            flash("La IA ha propuesto un texto nuevo. Revísalo y guarda si te gusta.", "ok")
+        except ia.IAError as e:
+            flash(str(e), "error")
+        return redirect(url_for("publicacion", pid=pid))
 
     def _accion(fn, ok_msg, destino):
         try:
@@ -231,13 +245,19 @@ def create_app():
     @app.route("/piloto")
     @auth.requiere
     def piloto_ver():
-        return render_template("piloto.html", p=piloto.estado())
+        return render_template("piloto.html", p=piloto.estado(), ia=ia.estado())
+
+    @app.route("/piloto/tope", methods=["POST"])
+    @auth.requiere
+    def piloto_tope():
+        return _accion(lambda: piloto.poner_tope(request.form.get("tope", "5").replace(",", ".")),
+                       "Tope de gasto de la IA guardado.", url_for("piloto_ver"))
 
     @app.route("/piloto/ajuste", methods=["POST"])
     @auth.requiere
     def piloto_ajuste():
         clave, valor = request.form.get("clave", ""), request.form.get("valor") == "1"
-        nombre = "Respuestas a comentarios" if clave == "respuestas" else "Piloto automático"
+        nombre = piloto.NOMBRES.get(clave, "Ajuste")
         return _accion(lambda: piloto.poner(clave, valor), f"{nombre}: {'activado' if valor else 'apagado'}.", url_for("piloto_ver"))
 
     @app.route("/piloto/lanzar", methods=["POST"])

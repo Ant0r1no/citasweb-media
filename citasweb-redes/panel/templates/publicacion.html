@@ -34,14 +34,22 @@
         {% for k, n in [('reach','Alcance'),('views','Reproducciones'),('likes','Me gusta'),('comments','Comentarios'),('saved','Guardados'),('shares','Compartidos')] %}
         {% if p.stats.get(k) is not none %}<div><b>{{ p.stats[k] }}</b><span>{{ n }}</span></div>{% endif %}{% endfor %}
       </div><p class="sub">Métricas de Instagram, actualizadas {{ p.stats.get('ts', '')[:16]|replace('T', ' ') }}</p>{% endif %}
+      {% if p.fb_stats %}<div class="stats-grid">
+        {% for k, n in [('views','Reproducciones'),('likes','Me gusta'),('comments','Comentarios'),('shares','Compartidos')] %}
+        {% if p.fb_stats.get(k) is not none %}<div><b>{{ p.fb_stats[k] }}</b><span>{{ n }}</span></div>{% endif %}{% endfor %}
+      </div><p class="sub">Métricas de Facebook, actualizadas {{ p.fb_stats.get('ts', '')[:16]|replace('T', ' ') }}</p>{% endif %}
     </div>
+    {% if editable and ia_activa %}
+    <form method="post" action="{{ url_for('sugerir_texto', pid=p.id) }}" class="fila-accion"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn pequeno">✨ Proponer otro texto con IA</button></form>
+    {% endif %}
     {% if editable %}
     <form class="tarjeta" method="post" action="{{ url_for('editar', pid=p.id) }}">
       <input type="hidden" name="csrf" value="{{ csrf }}">
       <h2>Editar</h2>
       <div class="fila"><label>Día<input type="date" name="fecha" value="{{ p.when[:10] }}"></label>
       <label>Hora<select name="hora">{% for h in horas %}<option {{ 'selected' if p.when[11:16] == h }}>{{ h }}</option>{% endfor %}</select></label></div>
-      <label>Texto<textarea name="texto" rows="12" maxlength="2200" data-contador>{{ p.caption }}</textarea></label>
+      <label>Texto<textarea name="texto" rows="12" maxlength="2200" data-contador>{{ sugerido or p.caption }}</textarea></label>
+      {% if sugerido %}<p class="aviso">Texto propuesto por la IA: revísalo y pulsa Guardar si te gusta.</p>{% endif %}
       <div class="fila fin"><span class="sub contador"></span><button class="btn primario">Guardar cambios</button></div>
     </form>
     {% else %}

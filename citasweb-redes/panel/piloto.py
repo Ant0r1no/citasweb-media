@@ -10,7 +10,9 @@ import time
 from . import config, datos, db, gh
 
 DEFAULT = {"respuestas": False, "max_respuestas": 10, "piloto": False, "horizonte_dias": 21,
-           "cobertura_minima_dias": 14, "por_ejecucion": 3}
+           "cobertura_minima_dias": 14, "por_ejecucion": 3, "ia": False, "ia_tope_eur": 5,
+           "ia_modelo": "claude-haiku-5-5", "ia_precio_entrada": 1.0, "ia_precio_salida": 5.0}
+NOMBRES = {"respuestas": "Respuestas a comentarios", "piloto": "Piloto automático", "ia": "IA (API de Claude)"}
 ESPERA = 6 * 3600   # como mucho un lanzamiento del piloto cada 6 h
 
 
@@ -19,17 +21,19 @@ def ajustes():
 
 
 def poner(clave, valor):
-    if clave not in ("respuestas", "piloto"):
+    if clave not in NOMBRES:
         raise ValueError("Ajuste desconocido")
 
     def cambio(cfg):
         cfg[clave] = bool(valor)
     gh.modificar_json(config.PILOTO_CONFIG, cambio, f"Panel: {clave} {'activado' if valor else 'desactivado'}")
     gh.leer_archivo(config.PILOTO_CONFIG)
-    db.actividad("piloto", f"{'Respuestas a comentarios' if clave == 'respuestas' else 'Piloto automático'}: {'activado' if valor else 'apagado'}")
+    db.actividad("piloto", f"{NOMBRES[clave]}: {'activado' if valor else 'apagado'}")
 
 
 def _ocupado(e):
+    if e.get("origen") in ("blog", "blog-historia") or e.get("type") == "STORIES":
+        return False  # las del blog de los lunes van además de la diaria
     return e.get("status") not in ("hold", "missed") and not (e.get("status") == "error" and e.get("tries", 0) >= 3)
 
 
@@ -99,3 +103,15 @@ def alertas():
     except Exception:
         pass
     return out
+
+
+def poner_tope(eur):
+    eur = float(eur)
+    if not 0 <= eur <= 100:
+        raise ValueError("El tope debe estar entre 0 y 100 €")
+
+    def cambio(cfg):
+        cfg["ia_tope_eur"] = round(eur, 2)
+    gh.modificar_json(config.PILOTO_CONFIG, cambio, f"Panel: tope de IA {eur} €")
+    gh.leer_archivo(config.PILOTO_CONFIG)
+    db.actividad("piloto", f"Tope de gasto de la IA: {eur} €/mes")

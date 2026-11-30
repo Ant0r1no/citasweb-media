@@ -533,7 +533,7 @@ def main():
         write_status(cal, now, account() + ("  \nFacebook: " + fbline if fbline else ""))
         if vres:
             STATUS.write_text(STATUS.read_text(encoding="utf-8") + "\n## Prueba sin publicar\n\n" + vres + "\n", encoding="utf-8")
-        if not commit_push([str(CAL), str(STATUS), str(VALIDATE), str(ROOT / "calendar" / "respuestas.json")], "Publicador Instagram: estado actualizado"):
+        if not commit_push([str(CAL), str(STATUS), str(VALIDATE), str(ROOT / "calendar" / "respuestas.json"), str(ROOT / "piloto" / "ia_uso.json")], "Publicador Instagram: estado actualizado"):
             problems.append({"id": "repositorio", "when": now.isoformat(timespec="minutes"),
                              "error": "no se pudo guardar el estado en el repositorio"})
     if problems:

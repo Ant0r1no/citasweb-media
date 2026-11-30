@@ -11,6 +11,8 @@ Panel para tu servidor que lo une todo: el calendario de Instagram, Facebook y T
 - **TikTok desde el servidor:** con la app de TikTok conectada (en Conexiones), las publicaciones marcadas con TikTok se suben solas. Funciona en cuanto TikTok apruebe (audite) la app; antes, TikTok no deja publicar por la API en cuentas públicas.
 - **Piloto (1.2):** dos interruptores. *Rellenar días vacíos*: cuando quedan menos de 14 días cubiertos, se crean vídeos con tu voz y estilos distintos y se programan solos (sin IA, sin coste). *Respuestas a comentarios*: quien comenta la palabra del vídeo recibe la demo de su sector, una vez. Los dos vienen apagados.
 - **Avisos por Telegram (1.2, opcional):** cada aviso nuevo del panel te llega al móvil.
+- **Blog de los lunes (1.2):** te recuerda el artículo que toca publicar y, si un lunes a las 17:15 no está en la web, retrasa su vídeo e historia hasta que lo publiques.
+- **IA opcional (1.2, apagada):** con una clave de la API de Claude (`ANTHROPIC_API_KEY`), el panel escribe textos y respuestas por sí solo, con un tope de gasto al mes. Sin clave, todo funciona igual con plantillas.
 - **Recursos:** banco de voz (80 frases con reproductor), fotos y vídeos creados.
 - **Conexiones:** estado de GitHub, Instagram y Facebook, últimas ejecuciones, botón para lanzar el publicador y la dirección del **conector de Claude**.
 - **Trabajo en segundo plano (worker):** cada 2 minutos se sincroniza con GitHub, lanza el publicador en cuanto toca publicar algo y sube el buzón.
@@ -25,6 +27,7 @@ Panel para tu servidor que lo une todo: el calendario de Instagram, Facebook y T
    - `GITHUB_TOKEN`: el token del paso 1.
    - `GITHUB_REPO`, `GITHUB_BRANCH` y `PANEL_ZONA`: deja lo que viene.
    - `PANEL_URL_PUBLICA`: la dirección con https con la que abres el panel (por ejemplo `https://redes.tudominio.es`). Hace falta para el conector de Claude.
+   - `ANTHROPIC_API_KEY` (opcional, de pago por uso): solo si quieres la IA propia del panel. Déjala vacía si no.
    - `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID` (opcionales): para recibir los avisos en Telegram. Claude te guía para crear el bot con @BotFather.
 4. Instala y usa la acción **Acceso** del Gestor para poner tu contraseña (mínimo 8 caracteres).
 5. Entra en el panel. En 1-2 minutos aparecen el calendario y todo lo demás.

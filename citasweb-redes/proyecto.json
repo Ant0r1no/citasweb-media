@@ -108,6 +108,11 @@
             "clave": "TELEGRAM_CHAT_ID",
             "etiqueta": "Telegram: número del chat donde llegan los avisos (opcional)",
             "defecto": ""
+        },
+        {
+            "clave": "ANTHROPIC_API_KEY",
+            "etiqueta": "IA opcional: clave de la API de Claude (déjala vacía para no usarla; tiene coste por uso)",
+            "defecto": ""
         }
     ],
     "datos_bd": [

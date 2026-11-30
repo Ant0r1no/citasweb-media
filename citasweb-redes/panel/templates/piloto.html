@@ -31,4 +31,18 @@
     {% else %}<p class="sub">Todavía ninguna.</p>{% endif %}
   </div>
 </section>
+
+<section class="tarjeta">
+  <h2>✨ Inteligencia propia (API de Claude)</h2>
+  <p><span class="punto {{ 'ok' if ia.activa else 'mal' }}"></span> {{ 'Encendida y lista' if ia.activa else ('Encendida, pero falta la clave en el Gestor o se llegó al tope' if ia.encendida else 'Apagada') }}</p>
+  <p class="sub">Opcional y de pago por uso. Encendida, el piloto escribe los textos con IA, las respuestas a comentarios suenan naturales y cada publicación tiene un botón «Proponer otro texto». Si falla o se acaba el tope, todo sigue funcionando con las plantillas. Modelo: {{ ia.modelo }}.</p>
+  <div class="cifra"><b>{{ '%.2f'|format(ia.gasto) }} €</b><span>gastados este mes (estimado a la alta) · tope {{ '%.2f'|format(ia.tope) }} €</span></div>
+  <div class="acciones">
+    <form method="post" action="{{ url_for('piloto_ajuste') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="clave" value="ia"><input type="hidden" name="valor" value="{{ '0' if ia.encendida else '1' }}">
+      <button class="btn">{{ 'Apagar la IA' if ia.encendida else 'Encender la IA' }}</button></form>
+    <form method="post" action="{{ url_for('piloto_tope') }}" class="fila-accion"><input type="hidden" name="csrf" value="{{ csrf }}">
+      <label>Tope al mes (€) <input type="number" name="tope" min="0" max="100" step="1" value="{{ ia.tope|int }}" style="width:90px"></label> <button class="btn pequeno">Guardar tope</button></form>
+  </div>
+  {% if not ia.clave_panel %}<p class="sub">Para usarla: crea una clave en platform.claude.com y ponla como <b>ANTHROPIC_API_KEY</b> en el Gestor (panel) y como secreto <b>ANTHROPIC_API_KEY</b> en GitHub (piloto y comentarios). Claude te guía.</p>{% endif %}
+</section>
 {% endblock %}

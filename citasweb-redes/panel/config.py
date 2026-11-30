@@ -24,3 +24,5 @@ PILOTO_CONFIG = "piloto/config.json"
 RESPUESTAS = "calendar/respuestas.json"
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()   # opcional: IA (apagada de serie)
+SITEMAP = "https://citasweb.es/sitemap.xml"

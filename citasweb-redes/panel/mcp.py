@@ -35,8 +35,8 @@ HERRAMIENTAS = [
      "inputSchema": {"type": "object", "properties": {"id": {"type": "string"}, "pausar": {"type": "boolean"}}, "required": ["id", "pausar"]}},
     {"name": "ver_piloto", "description": "Estado del piloto automático (rellenar días vacíos con vídeos del banco de voz) y de las respuestas automáticas a comentarios: interruptores, días cubiertos, últimas ejecuciones y últimas respuestas.",
      "inputSchema": {"type": "object", "properties": {}}},
-    {"name": "ajustar_piloto", "description": "Enciende o apaga el piloto automático (clave=piloto) o las respuestas a comentarios (clave=respuestas).",
-     "inputSchema": {"type": "object", "properties": {"clave": {"type": "string", "enum": ["piloto", "respuestas"]}, "activo": {"type": "boolean"}}, "required": ["clave", "activo"]}},
+    {"name": "ajustar_piloto", "description": "Enciende o apaga el piloto automático (clave=piloto), las respuestas a comentarios (clave=respuestas) o la IA opcional por API (clave=ia).",
+     "inputSchema": {"type": "object", "properties": {"clave": {"type": "string", "enum": ["piloto", "respuestas", "ia"]}, "activo": {"type": "boolean"}}, "required": ["clave", "activo"]}},
 ]
 
 
@@ -66,7 +66,8 @@ def _llamar(nombre, a):
         acciones.pausar(a["id"], bool(a.get("pausar", True)))
         return {"ok": True}
     if nombre == "ver_piloto":
-        return piloto.estado()
+        from . import ia
+        return {**piloto.estado(), "ia": ia.estado()}
     if nombre == "ajustar_piloto":
         piloto.poner(a["clave"], bool(a["activo"]))
         return {"ok": True}

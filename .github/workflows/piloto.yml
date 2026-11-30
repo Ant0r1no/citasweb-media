@@ -47,13 +47,17 @@ jobs:
         run: python piloto/piloto.py --dry
       - name: Rellenar días vacíos
         if: steps.on.outputs.si == '1' && !inputs.dry_run
-        run: python piloto/piloto.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # opcional (IA apagada de serie)
+        run: |
+          pip install -q requests
+          python piloto/piloto.py
       - name: Guardar
         if: steps.on.outputs.si == '1' && !inputs.dry_run
         run: |
           git config user.name "citasweb-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A videos calendar/instagram.json piloto/usados.json voz/usadas.json
+          git add -A videos calendar/instagram.json piloto/usados.json piloto/ia_uso.json voz/usadas.json
           git diff --cached --quiet && exit 0
           git commit -q -m "Piloto: días vacíos rellenados"
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done

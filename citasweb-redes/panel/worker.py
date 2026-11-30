@@ -6,7 +6,7 @@ import shutil
 import signal
 import time
 
-from . import config, datos, db, gh, piloto, reserva, telegram, tiktok
+from . import blog, config, datos, db, gh, piloto, reserva, telegram, tiktok
 
 PARAR = False
 INTERVALO = 30          # segundos entre vueltas
@@ -27,7 +27,7 @@ def _parar(*_):
 
 def sincronizar():
     for path, as_json in ((datos.CAL, True), (datos.TIKTOK, True), (datos.VOZ, True), (datos.ESTADO, False), (reserva.INDICE, True), ("informes/avisos.md", False),
-                          (config.PILOTO_CONFIG, True), (config.RESPUESTAS, True)):
+                          (config.PILOTO_CONFIG, True), (config.RESPUESTAS, True), ("piloto/ia_uso.json", True)):
         try:
             gh.leer_archivo(path, as_json=as_json)
         except gh.GitHubError as e:
@@ -207,6 +207,12 @@ def main():
                         gh.leer_archivo(datos.CAL)
                     if piloto.revisar():
                         log("piloto lanzado")
+                    try:
+                        b = blog.revisar()
+                        if b:
+                            log("blog: " + b)
+                    except gh.GitHubError as e:
+                        log(f"blog: {e}")
                     try:
                         telegram.avisar()
                     except telegram.TelegramError as e:

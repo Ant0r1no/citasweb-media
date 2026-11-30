@@ -238,4 +238,7 @@ Rama `v1.2` (sin fusionar con main) y `citasweb-redes-1.2.0.zip` guardado, sin e
 - `publisher/comentarios.py`: respuestas a comentarios con palabra clave (IG y FB), una por comentario, máx. 10 por ejecución, registro en `calendar/respuestas.json`. Interruptor `respuestas` en `piloto/config.json`.
 - `piloto/piloto.py` + `piloto/textos.json` + `.github/workflows/piloto.yml`: rellena días vacíos de los próximos 21 días con vídeos del banco de voz (sin IA). Interruptor `piloto`. Probado: 1 vídeo en ~2 min.
 - Panel 1.2.0: sección Piloto, avisos por Telegram (TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID), herramientas MCP `ver_piloto` y `ajustar_piloto`.
+- IA opcional (API de Claude) incluida y APAGADA: `publisher/ia.py` (piloto y comentarios, secreto ANTHROPIC_API_KEY) y `panel/ia.py` (botón «Proponer otro texto», variable ANTHROPIC_API_KEY del Gestor). Interruptor `ia` y tope `ia_tope_eur` (5 €) en `piloto/config.json`; gasto en `piloto/ia_uso.json`.
+- El piloto aprende de las métricas (sin IA) y no cuenta el blog de los lunes como diaria. El panel hace el aviso del blog del lunes (sustituye a la tarea «CitasWeb · 6»).
+- Con el panel instalado se pueden quitar las tareas 3, 4 y 6 (tras unos días conviviendo); se quedan 1, 2 y 5.
 - Para activar: fusionar `v1.2` en main (los interruptores siguen apagados), comprobar permisos de comentarios de la clave de Meta, encender desde el panel.

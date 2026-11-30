@@ -75,8 +75,27 @@ def palabra(texto):
     return m.group(1).upper() if m else None
 
 
-def respuesta(clave, cid, usuario=None):
+def respuesta_ia(clave, texto, usuario, link):
+    """IA opcional (publisher/ia.py, apagada de serie): respuesta natural al comentario, con el enlace."""
+    try:
+        import ia
+    except ImportError:
+        return None
+    pedido = (f"Un usuario{(' @' + usuario) if usuario else ''} ha comentado «{(texto or '')[:200]}» en un vídeo de CitasWeb "
+              f"(palabra clave {clave}). Contesta en 1-2 frases, cercano, sin inventar nada, e incluye exactamente este enlace: {link} . "
+              f"Máximo 280 caracteres, sin etiquetas. Solo la respuesta.")
+    t = ia.pedir(pedido, max_tokens=150)
+    if t and link in t and len(t) <= 300 and "#" not in t and ia.texto_valido(t):
+        return t
+    return None
+
+
+def respuesta(clave, cid, usuario=None, texto=None):
     demo, quien = CLAVES[clave]
+    link_ia = DEMO.format(s=demo) if demo else WEB
+    t = respuesta_ia(clave, texto, usuario, link_ia)
+    if t:
+        return t
     h = int(hashlib.sha1(str(cid).encode()).hexdigest(), 16)
     if demo:
         tpl, link = PLANTILLAS[h % len(PLANTILLAS)], DEMO.format(s=demo)
@@ -136,7 +155,7 @@ def responder(cal, now, ig_api=None, ig_user=None, fb=None, dry=False, limpio=st
         clave = palabra(texto)
         if not clave:
             return
-        msg = respuesta(clave, cid, usuario)
+        msg = respuesta(clave, cid, usuario, None if dry else texto)
         if not dry:
             try:
                 enviar(msg)
