@@ -225,7 +225,7 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
      - 2027-05-10: fotos-negocio-con-movil
      - 2027-05-17: glosario-reservas-online
      - 2027-05-24: preguntas-frecuentes-citasweb
-   Cuando se acaben, escribir más (2 al mes en el informe del primer lunes) para no dejar ningún lunes sin artículo.
+   Cuando se acaben, la revisión de los lunes escribe uno por lunes con 2 meses de margen (en blog/borradores/ y en un doc), para no dejar ningún lunes sin artículo; el dueño los sube a su panel o pide en el chat que Claude los suba.
    - Aviso: tarea «CitasWeb · 6» (9:17 y 17:17). Si a las 17:17 del lunes el artículo no está en el sitemap, el vídeo y la historia pasan a "hold" y se reprograman en cuanto se publique.
 2. **Instagram + Facebook: una publicación todos los días** (más la del blog los lunes). Nunca un día vacío.
 3. **TikTok (Metricool): siempre 20 al mes**, repartidas por todo el mes: **nunca más de 2 días seguidos sin publicar** y saltando algún día (nada de tandas de 20 días seguidos). Lo que no quepa en un mes se pospone al siguiente (con `updateScheduledPost`, que cambia el id). Los vídeos del blog también van a TikTok unos días después de su lunes.
