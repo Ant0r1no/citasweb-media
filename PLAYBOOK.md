@@ -122,6 +122,7 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
 - Sin repetir: todo lo propuesto se apunta en `seguir/historial.json`.
 
 ## Panel del servidor y buzón
+- ⏸️ **Estado (30/11/2026): el panel está preparado pero NO instalado.** Hasta que el dueño diga «hacemos el cambio», todo sigue gestionándose desde Claude como hasta ahora (tareas programadas, lanzadores del publicador, Metricool). No apagar nada ni pedirle que instale el panel.
 - El dueño tiene un panel propio en su servidor (app «CitasWeb Redes», código en la carpeta `citasweb-redes/` de este repo). Lee este repositorio por la API de GitHub y:
   - lanza el publicador a su hora (así no dependemos del reloj de GitHub);
   - muestra calendario, métricas (`stats` que guarda el publicador en cada entrada), TikTok (`calendar/tiktok.json`) y recursos;
