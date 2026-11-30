@@ -168,7 +168,7 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
 
 ## SEO y Google
 - **Ficha de Google (Perfil de Empresa / Maps): NO.** CitasWeb trabaja solo online y Google no permite fichas a negocios sin atención presencial (riesgo de suspensión). Decisión del dueño (30/11/2026).
-- **Search Console:** con la cuenta info@citasweb.es (nunca la personal ni elgrantorino64@gmail.com). El dueño inicia sesión; Claude da de alta citasweb.es y envía https://citasweb.es/sitemap.xml. Los datos semanales, cuando estén, van en informes/seo/AAAA-MM-DD.json y se resumen en el informe del lunes.
+- **Search Console:** ya existe, con la cuenta de empresa citasweb.es@gmail.com (propiedad https://citasweb.es/, sitemap enviado el 26/11/2026). Primera foto en informes/seo/2026-11-30.json. Nueva foto: leerla en el Chrome del dueño (solo lectura) cuando él lo pida, o con la API si algún día se conecta; se guarda en informes/seo/AAAA-MM-DD.json y se resume en el informe del lunes.
 - **Blog:** el primer lunes de cada mes, 2 artículos nuevos para búsquedas en Google (doc de Claude Docs; el dueño los pega en su panel). Sin prometer funciones que CitasWeb no tenga (no hay clases con plazas ni bonos confirmados). Cada artículo enlaza a otros dos del blog y a la portada.
 - **Pendiente del dueño en la web:** páginas por sector, datos estructurados en la portada, perfil en directorios de software. Lista completa en el doc de artículos.
 - **Métricas de Facebook:** el publicador guarda «fb_stats» (likes, comments, views, shares) cada 6 h desde el 30/11/2026.
