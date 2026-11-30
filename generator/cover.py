@@ -26,13 +26,22 @@ h1 em{font-style:normal;color:var(--ac)}
 .foot{position:absolute;left:80px;right:80px;bottom:50px;display:flex;justify-content:space-between;
  align-items:center;font-size:26px;font-weight:600;color:#ffffffb3}
 .brand{display:flex;align-items:center;gap:12px;color:#fff}.brand svg{color:var(--ac)}
+/* variantes (5º argumento opcional) */
+body.v-puntos .grid{background-image:radial-gradient(#ffffff1a 2px,transparent 2.5px);background-size:40px 40px}
+body.v-rayas .grid{background-image:repeating-linear-gradient(135deg,#ffffff0a 0 26px,transparent 26px 52px)}
+body.v-anillos .grid{background-image:repeating-radial-gradient(circle at 85% 20%,#ffffff10 0 2px,transparent 3px 80px)}
+body.v-claro{background:#f6f4ef;color:#141414}body.v-claro .grid{background-image:radial-gradient(#00000012 2px,transparent 2.5px);background-size:40px 40px}
+body.v-claro .foot{color:#141414b0}body.v-claro .brand{color:#141414}body.v-claro .kicker{color:#fff}
+body.v-centro .wrap{align-items:center;text-align:center}body.v-centro .kicker{align-self:center}
+body.v-barra .wrap{border-left:14px solid var(--ac);padding-left:50px}
+body.v-mancha .glow{left:-260px;right:auto;top:auto;bottom:-360px;opacity:.22}
 """
 
 
-def main(out, sector, kicker, title):
+def main(out, sector, kicker, title, variante=""):
     bg, ac = THEMES.get(sector, THEMES["general"])
     html = f"""<!doctype html><html><head><meta charset="utf-8"><style>:root{{--bg:{bg};--ac:{ac}}}{CSS}</style></head>
-<body><div class="grid"></div><div class="glow"></div><div class="wrap"><div class="kicker">{esc(kicker)}</div>
+<body class="{" ".join("v-" + v for v in variante.split(",") if v)}"><div class="grid"></div><div class="glow"></div><div class="wrap"><div class="kicker">{esc(kicker)}</div>
 <h1>{esc(title)}</h1></div><div class="foot"><div class="brand">{LOGO}<span>CitasWeb</span></div>
 <span>citasweb.es/blog</span></div></body></html>"""
     with sync_playwright() as pw:
@@ -44,4 +53,4 @@ def main(out, sector, kicker, title):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:6])
