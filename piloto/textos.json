@@ -1,0 +1,413 @@
+{
+ "_nota": "Banco de textos del piloto automático (v1.2). Se combinan: apertura del sector + dolor + beneficios + oferta + llamada a comentar + 5 etiquetas. Reglas: sin #murcia, sin 'mismo día', sin promesas legales, sin testimonios ni cifras inventadas.",
+ "sectores": {
+  "peluqueria": {
+   "vm": "peluqueria",
+   "prof": 16,
+   "cierre": 64,
+   "clave": "PELU",
+   "emoji": "💇‍♀️",
+   "quien": "Peluquería",
+   "tags": [
+    "#peluqueria",
+    "#peluqueras",
+    "#salondebelleza",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Peluquería: esto va por ti {e}",
+    "Si tienes un salón y el móvil no para, sigue leyendo {e}",
+    "Mientras tú cortas y das color, tu agenda puede trabajar sola {e}",
+    "Peluqueras y peluqueros, ¿os suena esto? {e}",
+    "Tijeras en una mano y el móvil en la otra… {e}",
+    "Tu salón merece una agenda que no dependa de ti {e}"
+   ]
+  },
+  "barberia": {
+   "vm": "barberia",
+   "prof": 17,
+   "cierre": 65,
+   "clave": "BARBER",
+   "emoji": "💈",
+   "quien": "Barbería",
+   "tags": [
+    "#barberia",
+    "#barbero",
+    "#barbershop",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Barbero, esto va por ti {e}",
+    "Si tienes una barbería, esto te ahorra llamadas {e}",
+    "Tú haces el degradado; la agenda, el resto {e}",
+    "Barberos: menos WhatsApp y más sillón {e}",
+    "¿Cortando y contestando a la vez? {e}",
+    "Tu barbería abierta a reservas las 24 h {e}"
+   ]
+  },
+  "estetica": {
+   "vm": "estetica",
+   "prof": 18,
+   "cierre": 66,
+   "clave": "BEAUTY",
+   "emoji": "💅",
+   "quien": "centro de estética",
+   "tags": [
+    "#estetica",
+    "#unas",
+    "#manicura",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Centro de estética o uñas: esto es para ti {e}",
+    "Con el esmalte en la mano no se contesta el móvil {e}",
+    "Tus clientas quieren reservar ya, no esperar respuesta {e}",
+    "Manicuristas y esteticistas, ¿os pasa esto? {e}",
+    "Tu cabina llena sin perseguir a nadie {e}",
+    "Belleza sin estrés también para ti {e}"
+   ]
+  },
+  "fisio": {
+   "vm": "fisio",
+   "prof": 19,
+   "cierre": 67,
+   "clave": "FISIO",
+   "emoji": "🩺",
+   "quien": "consulta de fisio",
+   "tags": [
+    "#fisioterapia",
+    "#fisioterapeuta",
+    "#fisio",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Fisioterapeuta, esto te va a gustar {e}",
+    "Con las manos ocupadas no se coge el teléfono {e}",
+    "Tu consulta de fisio, con la agenda en orden {e}",
+    "Fisios: menos llamadas entre sesión y sesión {e}",
+    "Tus pacientes reservan; tú tratas {e}",
+    "Cada sesión perdida es una hora que no vuelve {e}"
+   ]
+  },
+  "dental": {
+   "vm": "dental",
+   "prof": 20,
+   "cierre": 68,
+   "clave": "DENTAL",
+   "emoji": "🦷",
+   "quien": "clínica dental",
+   "tags": [
+    "#clinicadental",
+    "#dentista",
+    "#odontologia",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Clínica dental: presta atención {e}",
+    "Recepción saturada y teléfono sonando… {e}",
+    "Tus pacientes pueden pedir cita sin llamar {e}",
+    "Dentistas, ¿cuántas citas se os escapan? {e}",
+    "Menos huecos vacíos en tu clínica {e}",
+    "Tu clínica dental, reservable a cualquier hora {e}"
+   ]
+  },
+  "fitness": {
+   "vm": "fitness",
+   "prof": 23,
+   "cierre": 70,
+   "clave": "ENTRENO",
+   "emoji": "🏋️",
+   "quien": "entrenamientos",
+   "tags": [
+    "#entrenadorpersonal",
+    "#personaltrainer",
+    "#fitness",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Entrenador personal, mira esto {e}",
+    "Tú entrenas; la agenda organiza {e}",
+    "Tus clientes reservan su sesión solos {e}",
+    "Entrenadores: menos mensajes, más entrenos {e}",
+    "Cuadrar horarios no debería ser tu trabajo {e}",
+    "Tus sesiones, siempre en orden {e}"
+   ]
+  },
+  "vet": {
+   "vm": "vet",
+   "prof": 26,
+   "cierre": 73,
+   "clave": "VET",
+   "emoji": "🐾",
+   "quien": "clínica veterinaria",
+   "tags": [
+    "#veterinaria",
+    "#veterinario",
+    "#clinicaveterinaria",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Clínica veterinaria: escucha esto {e}",
+    "Mientras atiendes, tus clientes pueden pedir cita {e}",
+    "Vacunas, revisiones y consultas sin llamar {e}",
+    "Veterinarios: menos teléfono, más pacientes {e}",
+    "Tu clínica, reservable a cualquier hora {e}",
+    "Menos huecos perdidos en tu consulta {e}"
+   ]
+  },
+  "taller": {
+   "vm": "taller",
+   "prof": 27,
+   "cierre": 74,
+   "clave": "TALLER",
+   "emoji": "🔧",
+   "quien": "taller",
+   "tags": [
+    "#tallermecanico",
+    "#mecanico",
+    "#taller",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Si tienes un taller, esto te ahorra llamadas {e}",
+    "Con las manos llenas de grasa no se coge el móvil {e}",
+    "Tus clientes piden cita para el coche sin llamar {e}",
+    "Mecánicos: la agenda también se puede automatizar {e}",
+    "Cambios de aceite y pre-ITV, reservados solos {e}",
+    "Tu taller organizado sin libreta {e}"
+   ]
+  },
+  "limpieza": {
+   "vm": "limpieza",
+   "prof": 28,
+   "cierre": 75,
+   "clave": "LIMPIEZA",
+   "emoji": "🧽",
+   "quien": "empresa de limpieza",
+   "tags": [
+    "#limpieza",
+    "#limpiezaadomicilio",
+    "#serviciodelimpieza",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Empresa de limpieza: mira esto {e}",
+    "Tus clientes reservan la limpieza sin llamar {e}",
+    "Menos mensajes para cuadrar horarios {e}",
+    "Limpieza a domicilio con la agenda en orden {e}",
+    "Tú limpias; la agenda trabaja {e}",
+    "Cada servicio con su hora y su precio {e}"
+   ]
+  },
+  "restaurante": {
+   "vm": "restaurante",
+   "prof": 30,
+   "cierre": 77,
+   "clave": "MESA",
+   "emoji": "🍽️",
+   "quien": "restaurante",
+   "tags": [
+    "#restaurante",
+    "#hosteleria",
+    "#reservas",
+    "#reservasonline",
+    "#bar"
+   ],
+   "sin": [
+    50,
+    51,
+    52
+   ],
+   "aperturas": [
+    "Bar o restaurante: atento a esto {e}",
+    "En pleno servicio no se coge el teléfono {e}",
+    "Tus clientes reservan mesa sin llamar {e}",
+    "Hosteleros, ¿cuántas reservas se pierden por teléfono? {e}",
+    "Tu sala llena sin colgar ni descolgar {e}",
+    "Reservas de mesa a cualquier hora {e}"
+   ]
+  },
+  "nutri": {
+   "vm": "general",
+   "prof": 22,
+   "cierre": 69,
+   "clave": "NUTRI",
+   "emoji": "🥗",
+   "quien": "consulta",
+   "tags": [
+    "#nutricionista",
+    "#nutricion",
+    "#dietista",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Nutricionista, esto te interesa {e}",
+    "Tus pacientes reservan su consulta solos {e}",
+    "Menos mensajes, más consultas {e}",
+    "Tu consulta de nutrición, siempre organizada {e}",
+    "Seguimientos sin perseguir a nadie {e}",
+    "Tu agenda, reservable a cualquier hora {e}"
+   ]
+  },
+  "masajes": {
+   "vm": "general",
+   "prof": 24,
+   "cierre": 71,
+   "clave": "RELAX",
+   "emoji": "💆",
+   "quien": "centro",
+   "tags": [
+    "#masajes",
+    "#masajista",
+    "#quiromasaje",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Si das masajes, esto es para ti {e}",
+    "En mitad de un masaje no se coge el móvil {e}",
+    "Tus clientes reservan su sesión sin llamar {e}",
+    "Masajistas: menos interrupciones {e}",
+    "Relax para tus clientes y también para ti {e}",
+    "Tu cabina siempre con la agenda al día {e}"
+   ]
+  },
+  "tattoo": {
+   "vm": "general",
+   "prof": 25,
+   "cierre": 72,
+   "clave": "TATTOO",
+   "emoji": "🖋️",
+   "quien": "estudio",
+   "tags": [
+    "#tatuajes",
+    "#tatuador",
+    "#tattoo",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Tatuador, esto va por ti {e}",
+    "Con la máquina en la mano no se contesta el móvil {e}",
+    "Tus clientes reservan sesión sin escribirte {e}",
+    "Tatuadores: menos DM para cuadrar citas {e}",
+    "Tu estudio, con la agenda en orden {e}",
+    "Cada sesión con su hora, sin líos {e}"
+   ]
+  },
+  "clases": {
+   "vm": "general",
+   "prof": 32,
+   "cierre": 76,
+   "clave": "CLASE",
+   "emoji": "📚",
+   "quien": "clases",
+   "tags": [
+    "#clasesparticulares",
+    "#profesor",
+    "#formacion",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Si das clases, mira esto {e}",
+    "Tus alumnos reservan su clase solos {e}",
+    "Menos mensajes para cuadrar horarios {e}",
+    "Profes: la agenda también se puede automatizar {e}",
+    "Tus clases siempre organizadas {e}",
+    "Reservas de clases a cualquier hora {e}"
+   ]
+  },
+  "psicologo": {
+   "vm": "general",
+   "prof": 21,
+   "cierre": 79,
+   "clave": "CITA",
+   "emoji": "🧠",
+   "quien": "consulta",
+   "tags": [
+    "#psicologo",
+    "#psicologia",
+    "#terapia",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Psicólogo, esto es para tu consulta {e}",
+    "En sesión no se coge el teléfono {e}",
+    "Tus pacientes piden cita sin llamar {e}",
+    "Tu consulta, con la agenda en orden {e}",
+    "Menos mensajes entre sesión y sesión {e}",
+    "Tu agenda, reservable a cualquier hora {e}"
+   ]
+  },
+  "domicilio": {
+   "vm": "general",
+   "prof": 31,
+   "cierre": 78,
+   "clave": "SERVICIOS",
+   "emoji": "🏠",
+   "quien": "servicios",
+   "tags": [
+    "#autonomos",
+    "#serviciosadomicilio",
+    "#emprendedores",
+    "#reservasonline",
+    "#agendaonline"
+   ],
+   "aperturas": [
+    "Si trabajas a domicilio, esto te interesa {e}",
+    "Conduciendo no se contesta el móvil {e}",
+    "Tus clientes reservan sin llamarte {e}",
+    "Autónomos a domicilio: menos mensajes {e}",
+    "Tu ruta del día, organizada sola {e}",
+    "Cada servicio con su hora y su precio {e}"
+   ]
+  }
+ },
+ "dolor": {
+  "34": "¿Estás trabajando y suena el teléfono? Cuando devuelves la llamada, ese cliente ya ha reservado en otro sitio.",
+  "36": "Te escriben a cualquier hora para preguntar si tienes hueco, y contestar se come tu tiempo libre.",
+  "37": "El clásico «ya te digo algo»… y nunca más se supo.",
+  "38": "Un plantón es una hora de trabajo que no vuelve.",
+  "39": "¿Cuántas veces al día te preguntan el precio?",
+  "40": "Citas en la libreta, en el móvil y en la memoria: tarde o temprano algo se escapa.",
+  "41": "Si no te encuentran en Google, reservan con el de al lado.",
+  "42": "Domingos cuadrando la semana por WhatsApp. ¿Te suena?",
+  "43": "Trabajar con citas no debería significar estar disponible siempre."
+ },
+ "beneficio": {
+  "44": "Con CitasWeb tus clientes reservan solos",
+  "45": "ven tus huecos libres y eligen día y hora",
+  "46": "reservan en menos de un minuto desde el móvil",
+  "47": "a cualquier hora, aunque tengas cerrado",
+  "48": "reciben un recordatorio antes de su cita",
+  "49": "si alguien cancela, el hueco queda libre para otro",
+  "50": "cada servicio con su precio y su duración",
+  "51": "si sois varios, cada profesional tiene su agenda",
+  "52": "tienes la ficha de cada cliente con sus notas",
+  "53": "y además tienes tu propia web para que te encuentren en Google",
+  "54": "y puedes usar tu propio dominio",
+  "55": "tu negocio cierra, tu agenda no",
+  "56": "tú sigues trabajando y la agenda se llena sola",
+  "57": "menos llamadas, menos mensajes y menos plantones",
+  "58": "y por fin desconectas cuando cierras"
+ },
+ "oferta": {
+  "59": "Te la dejamos configurada con tus servicios.",
+  "60": "La tienes lista en 24-48 h.",
+  "61": "Pruébala 15 días gratis, sin tarjeta.",
+  "62": "Sin permanencia.",
+  "63": "Desde 50 €/mes + IVA."
+ }
+}

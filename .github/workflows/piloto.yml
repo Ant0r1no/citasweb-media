@@ -1,0 +1,60 @@
+name: Piloto automático (rellenar días vacíos)
+
+# Versión 1.2. Solo hace algo si piloto/config.json tiene "piloto": true.
+# Lo lanza el panel del servidor cuando quedan menos de 14 días cubiertos, y además una vez
+# al día por si el panel no está: así nunca se queda un día sin publicación.
+on:
+  schedule:
+    - cron: "41 2 * * *"   # 03:41 / 04:41 en Madrid
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simulación (no genera ni guarda nada)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: piloto
+  cancel-in-progress: false
+
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: ¿Está encendido?
+        id: on
+        run: |
+          python3 -c "import json,sys; c=json.load(open('piloto/config.json')); sys.exit(0 if c.get('piloto') else 1)" \
+            && echo "si=1" >> "$GITHUB_OUTPUT" || echo "Piloto apagado: nada que hacer"
+      - uses: actions/setup-python@v5
+        if: steps.on.outputs.si == '1' || inputs.dry_run
+        with:
+          python-version: "3.12"
+      - name: Preparar el renderizado
+        if: steps.on.outputs.si == '1' && !inputs.dry_run
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+          pip install -q numpy scipy pillow playwright
+          python -m playwright install --with-deps chromium
+          mkdir -p ~/.fonts && cp marca/fuentes/*.ttf marca/fuentes/*.otf ~/.fonts/ && fc-cache -f >/dev/null
+      - name: Simulación
+        if: inputs.dry_run
+        run: python piloto/piloto.py --dry
+      - name: Rellenar días vacíos
+        if: steps.on.outputs.si == '1' && !inputs.dry_run
+        run: python piloto/piloto.py
+      - name: Guardar
+        if: steps.on.outputs.si == '1' && !inputs.dry_run
+        run: |
+          git config user.name "citasweb-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A videos calendar/instagram.json piloto/usados.json voz/usadas.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Piloto: días vacíos rellenados"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          exit 1

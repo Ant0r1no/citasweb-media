@@ -349,7 +349,7 @@ def run_facebook(cal, now, problems):
     return f"🟢 Facebook conectado: página {fb.name} · publicadas allí: {n}"
 
 
-FB_CONN = None  # página de Facebook conectada en esta ejecución (métricas y, en la 1.2, comentarios)
+FB_CONN = None  # página de Facebook conectada en esta ejecución (métricas y respuestas a comentarios)
 VALIDATE = ROOT / "calendar" / "validar.txt"
 
 
@@ -504,9 +504,9 @@ def main():
             print(f"   ERROR: {ex}")
     fbline = run_facebook(cal, now, problems) if not DRY or TOKEN else ""
     if TOKEN and not DRY and not ONLY:
+        uid_c = None
         try:
-            if not due:
-                connect()
+            uid_c = uid if due else connect()[0]
             refresh_stats(cal, now)
         except Exception as ex:  # las métricas nunca deben impedir publicar
             print(f"Métricas: {ex}")
@@ -514,6 +514,16 @@ def main():
             refresh_fb_stats(cal, now)
         except Exception as ex:  # las métricas nunca deben impedir publicar
             print(f"Métricas: {ex}")
+        try:  # 1.2: respuestas a comentarios con palabra clave (solo si piloto/config.json lo activa)
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import comentarios
+            rline = comentarios.responder(cal, now, ig_api=api if uid_c else None, ig_user=uid_c,
+                                          fb=FB_CONN, limpio=limpio)
+            if rline:
+                print(rline)
+                fbline = (fbline + "  \n" if fbline else "") + rline
+        except Exception as ex:  # nunca deben impedir publicar
+            print(f"Comentarios: {limpio(ex)}")
     for e in cal:
         if e.get("status") == "missed" and not e.get("notified"):
             problems.append(e)
@@ -523,7 +533,7 @@ def main():
         write_status(cal, now, account() + ("  \nFacebook: " + fbline if fbline else ""))
         if vres:
             STATUS.write_text(STATUS.read_text(encoding="utf-8") + "\n## Prueba sin publicar\n\n" + vres + "\n", encoding="utf-8")
-        if not commit_push([str(CAL), str(STATUS), str(VALIDATE)], "Publicador Instagram: estado actualizado"):
+        if not commit_push([str(CAL), str(STATUS), str(VALIDATE), str(ROOT / "calendar" / "respuestas.json")], "Publicador Instagram: estado actualizado"):
             problems.append({"id": "repositorio", "when": now.isoformat(timespec="minutes"),
                              "error": "no se pudo guardar el estado en el repositorio"})
     if problems:

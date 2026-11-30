@@ -19,7 +19,7 @@ ENTRADAS = ["rebote", "desliza", "enfoque"]
 DECOS = ["emoji", "nada"]  # "numero" solo para series con capítulos
 
 EMOJIS = {
-    "general": "📅⏰📲✅💬", "barberia": "💈✂️🪒🧔💺", "peluqueria": "✂️💇‍♀️💆‍♀️🪮💜",
+    "general": "🔔⏰📲✅💬", "barberia": "💈✂️🪒🧔💺", "peluqueria": "✂️💇‍♀️💆‍♀️🪮💜",
     "estetica": "💅✨💄🌸🪞", "restaurante": "🍽️🍷🍝🥂🧑‍🍳", "taller": "🔧🚗⚙️🛞🔩",
     "fisio": "💪🦴🩺🧘🤸", "dental": "🦷🪥😁✨🩺", "limpieza": "🧽🫧🧹✨🧼",
     "vet": "🐾🐶🐱🦴❤️", "fitness": "🏋️💪⏱️🥗🔥",
@@ -151,7 +151,7 @@ def build(look, theme, sector, n):
         html = f'<img id="photo" src="data:image/jpeg;base64,{b64}"><div id="pov"></div>'
     deco = look.get("deco", "numero")
     if deco == "emoji":
-        num = (_split_emojis(EMOJIS.get(sector, EMOJIS["general"])) or ["📅"])[rnd.randrange(5)], "emo"
+        num = (_split_emojis(EMOJIS.get(sector, EMOJIS["general"])) or ["🔔"])[rnd.randrange(5)], "emo"
     elif deco == "nada":
         num = "", "none"
     else:

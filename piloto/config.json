@@ -1,0 +1,8 @@
+{
+ "respuestas": false,
+ "max_respuestas": 10,
+ "piloto": false,
+ "horizonte_dias": 21,
+ "cobertura_minima_dias": 14,
+ "por_ejecucion": 3
+}
