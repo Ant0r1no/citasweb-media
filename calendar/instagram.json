@@ -266,7 +266,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "reducir-clientes-que-no-se-presentan"
+  "blog_slug": "reducir-clientes-que-no-se-presentan",
+  "blog_titulo": "Cómo reducir los clientes que no se presentan a su cita (y cuánto te están costando)"
  },
  {
   "id": "2026-12-07-historia-reducir-clientes-que-no-se-presentan",
@@ -280,7 +281,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "reducir-clientes-que-no-se-presentan"
+  "blog_slug": "reducir-clientes-que-no-se-presentan",
+  "blog_titulo": "Cómo reducir los clientes que no se presentan a su cita (y cuánto te están costando)"
  },
  {
   "id": "2026-12-08-lucia-09",
@@ -386,7 +388,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "boton-reservar-instagram-facebook-whatsapp"
+  "blog_slug": "boton-reservar-instagram-facebook-whatsapp",
+  "blog_titulo": "Cómo poner un botón de reservar en Instagram, Facebook y WhatsApp (paso a paso)"
  },
  {
   "id": "2026-12-14-historia-boton-reservar-instagram-facebook-whatsapp",
@@ -400,7 +403,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "boton-reservar-instagram-facebook-whatsapp"
+  "blog_slug": "boton-reservar-instagram-facebook-whatsapp",
+  "blog_titulo": "Cómo poner un botón de reservar en Instagram, Facebook y WhatsApp (paso a paso)"
  },
  {
   "id": "2026-12-15-lucia-16",
@@ -506,7 +510,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "reservas-de-mesa-online-bares-restaurantes"
+  "blog_slug": "reservas-de-mesa-online-bares-restaurantes",
+  "blog_titulo": "Reservas de mesa online para bares y restaurantes: adiós a la libreta"
  },
  {
   "id": "2026-12-21-historia-reservas-de-mesa-online-bares-restaurantes",
@@ -520,7 +525,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "reservas-de-mesa-online-bares-restaurantes"
+  "blog_slug": "reservas-de-mesa-online-bares-restaurantes",
+  "blog_titulo": "Reservas de mesa online para bares y restaurantes: adiós a la libreta"
  },
  {
   "id": "2026-12-22-mc399799803",
@@ -626,7 +632,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "cita-previa-online-talleres-mecanicos"
+  "blog_slug": "cita-previa-online-talleres-mecanicos",
+  "blog_titulo": "Cita previa online para talleres mecánicos: menos llamadas, más coches en el elevador"
  },
  {
   "id": "2026-12-28-historia-cita-previa-online-talleres-mecanicos",
@@ -640,7 +647,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "cita-previa-online-talleres-mecanicos"
+  "blog_slug": "cita-previa-online-talleres-mecanicos",
+  "blog_titulo": "Cita previa online para talleres mecánicos: menos llamadas, más coches en el elevador"
  },
  {
   "id": "2026-12-29-mc399799897",
@@ -745,7 +753,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "primeros-30-dias-reservas-online"
+  "blog_slug": "primeros-30-dias-reservas-online",
+  "blog_titulo": "Tus primeros 30 días con reservas online: plan semana a semana"
  },
  {
   "id": "2027-01-04-historia-primeros-30-dias-reservas-online",
@@ -759,7 +768,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "primeros-30-dias-reservas-online"
+  "blog_slug": "primeros-30-dias-reservas-online",
+  "blog_titulo": "Tus primeros 30 días con reservas online: plan semana a semana"
  },
  {
   "id": "2027-01-05-tipos-1-llama-en-mitad-del-corte",
@@ -860,7 +870,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "como-salir-en-google-maps-negocio-local"
+  "blog_slug": "como-salir-en-google-maps-negocio-local",
+  "blog_titulo": "Cómo salir en Google Maps si tienes un negocio local: guía paso a paso"
  },
  {
   "id": "2027-01-11-historia-como-salir-en-google-maps-negocio-local",
@@ -874,7 +885,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "como-salir-en-google-maps-negocio-local"
+  "blog_slug": "como-salir-en-google-maps-negocio-local",
+  "blog_titulo": "Cómo salir en Google Maps si tienes un negocio local: guía paso a paso"
  },
  {
   "id": "2027-01-12-restaurante",
@@ -975,7 +987,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "agenda-online-clinicas-consultas"
+  "blog_slug": "agenda-online-clinicas-consultas",
+  "blog_titulo": "Agenda online para clínicas y consultas: fisios, dentistas y psicólogos"
  },
  {
   "id": "2027-01-18-historia-agenda-online-clinicas-consultas",
@@ -989,7 +1002,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "agenda-online-clinicas-consultas"
+  "blog_slug": "agenda-online-clinicas-consultas",
+  "blog_titulo": "Agenda online para clínicas y consultas: fisios, dentistas y psicólogos"
  },
  {
   "id": "2027-01-19-taller-elevador",
@@ -1090,7 +1104,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "whatsapp-o-agenda-online-citas"
+  "blog_slug": "whatsapp-o-agenda-online-citas",
+  "blog_titulo": "WhatsApp o agenda online: cuál es mejor para dar citas en tu negocio"
  },
  {
   "id": "2027-01-25-historia-whatsapp-o-agenda-online-citas",
@@ -1104,7 +1119,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "whatsapp-o-agenda-online-citas"
+  "blog_slug": "whatsapp-o-agenda-online-citas",
+  "blog_titulo": "WhatsApp o agenda online: cuál es mejor para dar citas en tu negocio"
  },
  {
   "id": "2027-01-26-limpieza-ya",
@@ -1205,7 +1221,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "reservas-online-centros-estetica-unas"
+  "blog_slug": "reservas-online-centros-estetica-unas",
+  "blog_titulo": "Reservas online para centros de estética y uñas: adiós a los WhatsApp a medianoche"
  },
  {
   "id": "2027-02-01-historia-reservas-online-centros-estetica-unas",
@@ -1219,7 +1236,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "reservas-online-centros-estetica-unas"
+  "blog_slug": "reservas-online-centros-estetica-unas",
+  "blog_titulo": "Reservas online para centros de estética y uñas: adiós a los WhatsApp a medianoche"
  },
  {
   "id": "2027-02-02-mc443009874",
@@ -1295,7 +1313,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "web-propia-o-plataforma-de-reservas"
+  "blog_slug": "web-propia-o-plataforma-de-reservas",
+  "blog_titulo": "Web propia o plataforma de reservas: qué le conviene más a tu negocio"
  },
  {
   "id": "2027-02-08-historia-web-propia-o-plataforma-de-reservas",
@@ -1309,7 +1328,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "web-propia-o-plataforma-de-reservas"
+  "blog_slug": "web-propia-o-plataforma-de-reservas",
+  "blog_titulo": "Web propia o plataforma de reservas: qué le conviene más a tu negocio"
  },
  {
   "id": "2027-02-09-mc443249939",
@@ -1388,7 +1408,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "checklist-web-de-reservas"
+  "blog_slug": "checklist-web-de-reservas",
+  "blog_titulo": "Checklist: 10 cosas que debe tener tu web de reservas"
  },
  {
   "id": "2027-02-15-historia-checklist-web-de-reservas",
@@ -1402,7 +1423,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "checklist-web-de-reservas"
+  "blog_slug": "checklist-web-de-reservas",
+  "blog_titulo": "Checklist: 10 cosas que debe tener tu web de reservas"
  },
  {
   "id": "2027-02-17-mc399800240",
@@ -1467,7 +1489,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "plantillas-whatsapp-citas"
+  "blog_slug": "plantillas-whatsapp-citas",
+  "blog_titulo": "12 mensajes de WhatsApp para confirmar, recordar y cambiar citas (listos para copiar)"
  },
  {
   "id": "2027-02-22-historia-plantillas-whatsapp-citas",
@@ -1481,7 +1504,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "plantillas-whatsapp-citas"
+  "blog_slug": "plantillas-whatsapp-citas",
+  "blog_titulo": "12 mensajes de WhatsApp para confirmar, recordar y cambiar citas (listos para copiar)"
  },
  {
   "id": "2027-02-25-mitos-4-caro-y-complicado",
@@ -1533,7 +1557,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "agenda-online-psicologos"
+  "blog_slug": "agenda-online-psicologos",
+  "blog_titulo": "Agenda online para psicólogos: cómo organizar tu consulta con calma"
  },
  {
   "id": "2027-03-01-historia-agenda-online-psicologos",
@@ -1547,7 +1572,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "agenda-online-psicologos"
+  "blog_slug": "agenda-online-psicologos",
+  "blog_titulo": "Agenda online para psicólogos: cómo organizar tu consulta con calma"
  },
  {
   "id": "2027-03-02-mc443250011",
@@ -1612,7 +1638,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "como-pedir-resenas-google"
+  "blog_slug": "como-pedir-resenas-google",
+  "blog_titulo": "Cómo pedir reseñas en Google a tus clientes (sin resultar pesado)"
  },
  {
   "id": "2027-03-08-historia-como-pedir-resenas-google",
@@ -1626,7 +1653,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "como-pedir-resenas-google"
+  "blog_slug": "como-pedir-resenas-google",
+  "blog_titulo": "Cómo pedir reseñas en Google a tus clientes (sin resultar pesado)"
  },
  {
   "id": "2027-03-10-mc443250056",
@@ -1691,7 +1719,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "agenda-temporada-bodas-comuniones"
+  "blog_slug": "agenda-temporada-bodas-comuniones",
+  "blog_titulo": "Temporada de bodas y comuniones: cómo organizar la agenda sin colapsar"
  },
  {
   "id": "2027-03-15-historia-agenda-temporada-bodas-comuniones",
@@ -1705,7 +1734,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "agenda-temporada-bodas-comuniones"
+  "blog_slug": "agenda-temporada-bodas-comuniones",
+  "blog_titulo": "Temporada de bodas y comuniones: cómo organizar la agenda sin colapsar"
  },
  {
   "id": "2027-03-17-fecha-dia-del-padre",
@@ -1771,7 +1801,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "citas-online-clinica-veterinaria"
+  "blog_slug": "citas-online-clinica-veterinaria",
+  "blog_titulo": "Citas online para clínicas veterinarias: vacunas, revisiones y menos teléfono"
  },
  {
   "id": "2027-03-22-historia-citas-online-clinica-veterinaria",
@@ -1785,7 +1816,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "citas-online-clinica-veterinaria"
+  "blog_slug": "citas-online-clinica-veterinaria",
+  "blog_titulo": "Citas online para clínicas veterinarias: vacunas, revisiones y menos teléfono"
  },
  {
   "id": "2027-03-23-mc443250976",
@@ -1852,7 +1884,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "mitos-reservas-online"
+  "blog_slug": "mitos-reservas-online",
+  "blog_titulo": "7 mitos sobre las reservas online que frenan a muchos negocios"
  },
  {
   "id": "2027-03-29-historia-mitos-reservas-online",
@@ -1866,7 +1899,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "mitos-reservas-online"
+  "blog_slug": "mitos-reservas-online",
+  "blog_titulo": "7 mitos sobre las reservas online que frenan a muchos negocios"
  },
  {
   "id": "2027-04-05-blog-reservas-online-entrenador-personal-pilates-yoga",
@@ -1881,7 +1915,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "reservas-online-entrenador-personal-pilates-yoga"
+  "blog_slug": "reservas-online-entrenador-personal-pilates-yoga",
+  "blog_titulo": "App de reservas para entrenador personal, pilates y yoga: guía práctica"
  },
  {
   "id": "2027-04-05-historia-reservas-online-entrenador-personal-pilates-yoga",
@@ -1895,7 +1930,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "reservas-online-entrenador-personal-pilates-yoga"
+  "blog_slug": "reservas-online-entrenador-personal-pilates-yoga",
+  "blog_titulo": "App de reservas para entrenador personal, pilates y yoga: guía práctica"
  },
  {
   "id": "2027-04-12-blog-agenda-estudio-tatuajes",
@@ -1910,7 +1946,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "agenda-estudio-tatuajes"
+  "blog_slug": "agenda-estudio-tatuajes",
+  "blog_titulo": "Agenda para estudios de tatuaje: consultas de diseño, sesiones largas y menos DM"
  },
  {
   "id": "2027-04-12-historia-agenda-estudio-tatuajes",
@@ -1924,7 +1961,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "agenda-estudio-tatuajes"
+  "blog_slug": "agenda-estudio-tatuajes",
+  "blog_titulo": "Agenda para estudios de tatuaje: consultas de diseño, sesiones largas y menos DM"
  },
  {
   "id": "2027-04-19-blog-cita-online-autoescuelas",
@@ -1939,7 +1977,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "cita-online-autoescuelas"
+  "blog_slug": "cita-online-autoescuelas",
+  "blog_titulo": "Cita online para autoescuelas: clases prácticas sin cuadrar horarios por teléfono"
  },
  {
   "id": "2027-04-19-historia-cita-online-autoescuelas",
@@ -1953,7 +1992,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "cita-online-autoescuelas"
+  "blog_slug": "cita-online-autoescuelas",
+  "blog_titulo": "Cita online para autoescuelas: clases prácticas sin cuadrar horarios por teléfono"
  },
  {
   "id": "2027-04-26-blog-plantilla-politica-cancelacion-citas",
@@ -1968,7 +2008,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "plantilla-politica-cancelacion-citas"
+  "blog_slug": "plantilla-politica-cancelacion-citas",
+  "blog_titulo": "Política de cancelación para tu negocio: plantilla lista para adaptar"
  },
  {
   "id": "2027-04-26-historia-plantilla-politica-cancelacion-citas",
@@ -1982,7 +2023,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "plantilla-politica-cancelacion-citas"
+  "blog_slug": "plantilla-politica-cancelacion-citas",
+  "blog_titulo": "Política de cancelación para tu negocio: plantilla lista para adaptar"
  },
  {
   "id": "2027-05-03-blog-agenda-servicios-a-domicilio",
@@ -1997,7 +2039,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "agenda-servicios-a-domicilio"
+  "blog_slug": "agenda-servicios-a-domicilio",
+  "blog_titulo": "Si trabajas a domicilio: cómo organizar citas y rutas sin volverte loco"
  },
  {
   "id": "2027-05-03-historia-agenda-servicios-a-domicilio",
@@ -2011,7 +2054,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "agenda-servicios-a-domicilio"
+  "blog_slug": "agenda-servicios-a-domicilio",
+  "blog_titulo": "Si trabajas a domicilio: cómo organizar citas y rutas sin volverte loco"
  },
  {
   "id": "2027-05-10-blog-fotos-negocio-con-movil",
@@ -2026,7 +2070,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "fotos-negocio-con-movil"
+  "blog_slug": "fotos-negocio-con-movil",
+  "blog_titulo": "Fotos de tu negocio con el móvil: guía rápida para tu web y tus redes"
  },
  {
   "id": "2027-05-10-historia-fotos-negocio-con-movil",
@@ -2040,7 +2085,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "fotos-negocio-con-movil"
+  "blog_slug": "fotos-negocio-con-movil",
+  "blog_titulo": "Fotos de tu negocio con el móvil: guía rápida para tu web y tus redes"
  },
  {
   "id": "2027-05-17-blog-glosario-reservas-online",
@@ -2055,7 +2101,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "glosario-reservas-online"
+  "blog_slug": "glosario-reservas-online",
+  "blog_titulo": "Glosario de las reservas online: 15 palabras que conviene entender"
  },
  {
   "id": "2027-05-17-historia-glosario-reservas-online",
@@ -2069,7 +2116,8 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "glosario-reservas-online"
+  "blog_slug": "glosario-reservas-online",
+  "blog_titulo": "Glosario de las reservas online: 15 palabras que conviene entender"
  },
  {
   "id": "2027-05-24-blog-preguntas-frecuentes-citasweb",
@@ -2084,7 +2132,8 @@
   "status": "pending",
   "facebook": true,
   "origen": "blog",
-  "blog_slug": "preguntas-frecuentes-citasweb"
+  "blog_slug": "preguntas-frecuentes-citasweb",
+  "blog_titulo": "Preguntas frecuentes sobre CitasWeb: precios, prueba gratis y cómo empezar"
  },
  {
   "id": "2027-05-24-historia-preguntas-frecuentes-citasweb",
@@ -2098,6 +2147,7 @@
   "status": "pending",
   "facebook": false,
   "origen": "blog-historia",
-  "blog_slug": "preguntas-frecuentes-citasweb"
+  "blog_slug": "preguntas-frecuentes-citasweb",
+  "blog_titulo": "Preguntas frecuentes sobre CitasWeb: precios, prueba gratis y cómo empezar"
  }
 ]
