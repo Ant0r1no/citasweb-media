@@ -193,3 +193,42 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
 - Cada uno tiene ya su vídeo-carrusel en `posts/AAAA-MM-DD-blog-<slug>/`, programado en Instagram/Facebook en un hueco libre de febrero-marzo, con el enlace directo al artículo. Están en `blog/promocionados.txt` como «programado», así que la promoción automática no los repite.
 - **Control obligatorio:** 3 días antes de cada fecha de redes, comprobar en https://citasweb.es/sitemap.xml que el artículo está publicado. Si no lo está, avisarlo en el informe del lunes como lo primero que hay que hacer («publica X antes del día Y»). Si llega el día y sigue sin publicar, poner la entrada en "hold" y moverla al siguiente hueco libre después de publicarse.
 - **Aviso diario (tarea «CitasWeb · 6», 9:17):** 3 días antes de cada vídeo de blog, si el artículo no está publicado, deja el aviso en informes/avisos.md (lo muestra el panel del servidor) y en la app de Claude; el día del vídeo lo pasa a hold y lo reprograma cuando el artículo ya esté publicado.
+
+## ⭐ PLANIFICACIÓN FIJA (decisión del dueño, 30/11/2026) — manda sobre lo anterior
+1. **Blog cada lunes.** El dueño publica un artículo en la web cada lunes (por la mañana). Ese lunes salen en Instagram/Facebook, **además** de la publicación diaria:
+   - 18:00 → vídeo-carrusel del artículo (Reel en IG + Facebook), con enlace directo `citasweb.es/blog/<slug>`.
+   - 18:30 → historia de Instagram (`type: STORIES`, `facebook: false`) con la imagen `posts/<lunes>-blog-<slug>/story.jpg` (generator/story.py).
+   - La publicación diaria del lunes va a las 10:00 (o 13:30 si es de una serie).
+   - Calendario de artículos (25 lunes; los textos están en el panel como borradores y en `blog/borradores/`):
+     - 2026-12-07: reducir-clientes-que-no-se-presentan
+     - 2026-12-14: boton-reservar-instagram-facebook-whatsapp
+     - 2026-12-21: reservas-de-mesa-online-bares-restaurantes
+     - 2026-12-28: cita-previa-online-talleres-mecanicos
+     - 2027-01-04: primeros-30-dias-reservas-online
+     - 2027-01-11: como-salir-en-google-maps-negocio-local
+     - 2027-01-18: agenda-online-clinicas-consultas
+     - 2027-01-25: whatsapp-o-agenda-online-citas
+     - 2027-02-01: reservas-online-centros-estetica-unas
+     - 2027-02-08: web-propia-o-plataforma-de-reservas
+     - 2027-02-15: checklist-web-de-reservas
+     - 2027-02-22: plantillas-whatsapp-citas
+     - 2027-03-01: agenda-online-psicologos
+     - 2027-03-08: como-pedir-resenas-google
+     - 2027-03-15: agenda-temporada-bodas-comuniones
+     - 2027-03-22: citas-online-clinica-veterinaria
+     - 2027-03-29: mitos-reservas-online
+     - 2027-04-05: reservas-online-entrenador-personal-pilates-yoga
+     - 2027-04-12: agenda-estudio-tatuajes
+     - 2027-04-19: cita-online-autoescuelas
+     - 2027-04-26: plantilla-politica-cancelacion-citas
+     - 2027-05-03: agenda-servicios-a-domicilio
+     - 2027-05-10: fotos-negocio-con-movil
+     - 2027-05-17: glosario-reservas-online
+     - 2027-05-24: preguntas-frecuentes-citasweb
+   Cuando se acaben, escribir más (2 al mes en el informe del primer lunes) para no dejar ningún lunes sin artículo.
+   - Aviso: tarea «CitasWeb · 6» (9:17 y 17:17). Si a las 17:17 del lunes el artículo no está en el sitemap, el vídeo y la historia pasan a "hold" y se reprograman en cuanto se publique.
+2. **Instagram + Facebook: una publicación todos los días** (más la del blog los lunes). Nunca un día vacío.
+3. **TikTok (Metricool): siempre 20 al mes**, repartidas por todo el mes: **nunca más de 2 días seguidos sin publicar** y saltando algún día (nada de tandas de 20 días seguidos). Lo que no quepa en un mes se pospone al siguiente (con `updateScheduledPost`, que cambia el id). Los vídeos del blog también van a TikTok unos días después de su lunes.
+4. **Series (p. ej. «La agenda de Lucía», 21 días):** en TikTok van seguidas, saltando algún día para cuadrar las 20 del mes; si no caben, siguen en el mes siguiente. En marzo-abril de 2027 Lucía debe ir del 17/3 al 11/4 aprox. con saltos (ahora está del 31/3 al 20/4 seguido): reorganizarlo antes del 1 de marzo.
+5. **Fechas especiales:** una publicación propia (IG/FB y, si cabe, TikTok) unos días antes de cada fecha: Reyes (6/1), rebajas (7/1), San Valentín (14/2), Día del Padre (19/3), Semana Santa, Día de la Madre (1.er domingo de mayo), verano/vacaciones (julio), vuelta al cole (septiembre), Black Friday (último viernes de noviembre), Navidad (diciembre). Ya hechas: San Valentín (10/2/2027), Día del Padre (17/3/2027), Semana Santa (24/3/2027).
+6. **Repetir lo que funciona:** el primer lunes de cada mes, coger el vídeo con más alcance/visualizaciones del mes anterior (campo `stats` y `fb_stats`, y métricas de TikTok) y volver a programarlo en un hueco libre de ese mes con **otro texto** distinto (otro gancho y otra llamada a comentar). Marcarlo con `"origen": "repeticion"` y `"repite": "<id original>"`. Nunca repetir el mismo vídeo dos meses seguidos.

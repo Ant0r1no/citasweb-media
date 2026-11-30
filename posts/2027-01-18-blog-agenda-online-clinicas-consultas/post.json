@@ -1,0 +1,35 @@
+{
+ "sector": "fisio",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CLÍNICAS Y CONSULTAS",
+   "title": "Una recepción *que respira*",
+   "sub": "Fisios, dentistas y psicólogos."
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "Por tratamiento y *por profesional*",
+   "body": "Cada uno con su agenda."
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "Recordatorios *automáticos*",
+   "body": "Menos pacientes que se olvidan."
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "Ficha *del paciente*",
+   "body": "Con sus notas, siempre a mano."
+  },
+  {
+   "type": "cta",
+   "title": "La guía completa, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "FISIO"
+  }
+ ]
+}

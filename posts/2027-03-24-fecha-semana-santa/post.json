@@ -1,0 +1,35 @@
+{
+ "sector": "general",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "SEMANA SANTA",
+   "title": "Tú cierras. *Tu agenda no.*",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "🌙",
+   "title": "Reservas *mientras descansas*",
+   "body": "Tus clientes dejan su cita para la vuelta."
+  },
+  {
+   "type": "item",
+   "n": "📵",
+   "title": "Sin mirar *el WhatsApp*",
+   "body": "El enlace contesta por ti."
+  },
+  {
+   "type": "item",
+   "n": "📅",
+   "title": "Vuelves con *la semana llena*",
+   "body": "Y con su recordatorio enviado."
+  },
+  {
+   "type": "cta",
+   "title": "Desconecta *de verdad*",
+   "body": "citasweb.es · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}

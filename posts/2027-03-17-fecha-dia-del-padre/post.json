@@ -1,0 +1,35 @@
+{
+ "sector": "barberia",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "DÍA DEL PADRE · VIERNES 19",
+   "title": "La semana del Día del Padre, *tu sillón no para*",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "💈",
+   "title": "Corte y barba, *reservados solos*",
+   "body": "Sin contestar el móvil con la máquina en la mano."
+  },
+  {
+   "type": "item",
+   "n": "👥",
+   "title": "Cada barbero, *su agenda*",
+   "body": "Y el cliente elige con quién."
+  },
+  {
+   "type": "item",
+   "n": "🔔",
+   "title": "Recordatorio *automático*",
+   "body": "En las semanas fuertes, ni un hueco vacío."
+  },
+  {
+   "type": "cta",
+   "title": "¿Tu barbería *preparada*?",
+   "body": "citasweb.es · enlace en la bio",
+   "word": "BARBER"
+  }
+ ]
+}

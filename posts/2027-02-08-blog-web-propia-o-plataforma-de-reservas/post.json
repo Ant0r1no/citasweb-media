@@ -1,0 +1,35 @@
+{
+ "sector": "barberia",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "WEB PROPIA VS PLATAFORMA",
+   "title": "¿Tu web *o una plataforma* de reservas?",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "🏪",
+   "title": "Plataforma: *escaparate compartido*",
+   "body": "Tu negocio, al lado de la competencia."
+  },
+  {
+   "type": "item",
+   "n": "💸",
+   "title": "Ojo con *las comisiones*",
+   "body": "Por cliente nuevo o por reserva."
+  },
+  {
+   "type": "item",
+   "n": "⭐",
+   "title": "Web propia: *solo te ven a ti*",
+   "body": "Tu marca, tus precios y tus clientes."
+  },
+  {
+   "type": "cta",
+   "title": "La comparativa, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "BARBER"
+  }
+ ]
+}

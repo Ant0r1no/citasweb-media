@@ -1,0 +1,35 @@
+{
+ "sector": "general",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AUSENCIAS",
+   "title": "Clientes que reservan *y no vienen*",
+   "sub": "Cuánto te cuestan y cómo reducirlos."
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "Recordatorio *automático*",
+   "body": "Antes de cada cita, sin que tengas que enviarlo tú."
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "Cancelar, *fácil*",
+   "body": "Si avisar es fácil, la gente avisa."
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "El hueco, *libre al momento*",
+   "body": "Para que lo aproveche otro cliente."
+  },
+  {
+   "type": "cta",
+   "title": "Las 6 medidas, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}

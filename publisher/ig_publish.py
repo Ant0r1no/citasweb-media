@@ -11,7 +11,7 @@ Variables de entorno:
   ONLY_ID=<id>     publica solo esa entrada aunque no sea su hora (prueba manual)
 
 Formato de cada entrada del calendario:
-  {"id": "...", "when": "2026-12-02T10:00", "type": "REELS" | "CAROUSEL" | "IMAGE",
+  {"id": "...", "when": "2026-12-02T10:00", "type": "REELS" | "CAROUSEL" | "IMAGE" | "STORIES",
    "media": ["https://..."], "cover": "https://...jpg" | null, "caption": "...",
    "ai": false, "status": "pending"}
 "when" es hora de Madrid. Tras publicar: status "published", ig_media_id, permalink, published_at.
@@ -138,6 +138,14 @@ def publish(entry, uid, validate=False):
             kids.append(k)
         cid = api("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(kids), caption=cap, is_ai_generated=ai)["id"]
         wait_ready(cid, 120)
+    elif t == "STORIES":
+        # historia de Instagram (sin texto; en Facebook no se publica: la entrada lleva "facebook": false)
+        if media[0].lower().split("?")[0].endswith((".mp4", ".mov")):
+            cid = api("POST", f"{uid}/media", media_type="STORIES", video_url=media[0])["id"]
+            wait_ready(cid)
+        else:
+            cid = api("POST", f"{uid}/media", media_type="STORIES", image_url=to_jpeg_url(media[0]))["id"]
+            wait_ready(cid, 120)
     else:
         raise IGError(f"tipo desconocido: {t}")
     if validate:

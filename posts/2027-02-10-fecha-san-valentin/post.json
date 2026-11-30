@@ -1,0 +1,35 @@
+{
+ "sector": "restaurante",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "SAN VALENTÍN · DOMINGO 14",
+   "title": "Este domingo, *mesas llenas* sin coger el teléfono",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "❤️",
+   "title": "Que reserven *ya*",
+   "body": "La semana de San Valentín se llena antes."
+  },
+  {
+   "type": "item",
+   "n": "📲",
+   "title": "A cualquier hora, *desde el móvil*",
+   "body": "Con número de personas y ocasión especial."
+  },
+  {
+   "type": "item",
+   "n": "🔔",
+   "title": "Con *recordatorio*",
+   "body": "Para que nadie deje la mesa vacía."
+  },
+  {
+   "type": "cta",
+   "title": "¿Tu restaurante *aún por teléfono*?",
+   "body": "citasweb.es · enlace en la bio",
+   "word": "MESA"
+  }
+ ]
+}

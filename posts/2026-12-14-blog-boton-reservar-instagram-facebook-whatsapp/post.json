@@ -1,0 +1,35 @@
+{
+ "sector": "dental",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "GUÍA PASO A PASO",
+   "title": "Un botón de *reservar* en tus redes",
+   "sub": "Instagram, Facebook y WhatsApp."
+  },
+  {
+   "type": "item",
+   "n": "📸",
+   "title": "Instagram: *enlace en la bio*",
+   "body": "Y el sticker de enlace en tus historias."
+  },
+  {
+   "type": "item",
+   "n": "👍",
+   "title": "Facebook: *botón Reservar*",
+   "body": "Que lleve directo a tu agenda."
+  },
+  {
+   "type": "item",
+   "n": "💬",
+   "title": "WhatsApp: *mensaje de ausencia*",
+   "body": "Con tu enlace, para no perder citas cerrado."
+  },
+  {
+   "type": "cta",
+   "title": "Paso a paso, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}

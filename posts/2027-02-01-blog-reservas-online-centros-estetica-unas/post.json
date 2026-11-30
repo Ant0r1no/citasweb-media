@@ -1,0 +1,35 @@
+{
+ "sector": "estetica",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ESTÉTICA Y UÑAS",
+   "title": "Adiós a los WhatsApp *a medianoche*",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "💅",
+   "title": "Cada servicio, *su duración real*",
+   "body": "Manicura, semipermanente, tratamientos…"
+  },
+  {
+   "type": "item",
+   "n": "👩",
+   "title": "Que elijan *profesional*",
+   "body": "Cada una con su agenda."
+  },
+  {
+   "type": "item",
+   "n": "🌙",
+   "title": "Desconecta *al cerrar*",
+   "body": "Tus clientas reservan solas."
+  },
+  {
+   "type": "cta",
+   "title": "La guía completa, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "BEAUTY"
+  }
+ ]
+}

@@ -286,5 +286,109 @@
   "barra": "line",
   "musica": "chill",
   "semilla": 256
+ },
+ "2026-12-07-blog-reducir-clientes-que-no-se-presentan": {
+  "transicion": "zoom",
+  "texto": "left",
+  "fondo": "plain",
+  "barra": "seg",
+  "musica": "pop",
+  "semilla": 263
+ },
+ "2026-12-14-blog-boton-reservar-instagram-facebook-whatsapp": {
+  "transicion": "rise",
+  "texto": "up",
+  "fondo": "grid",
+  "barra": "dots",
+  "musica": "house",
+  "semilla": 270
+ },
+ "2026-12-21-blog-reservas-de-mesa-online-bares-restaurantes": {
+  "transicion": "flip",
+  "texto": "blur",
+  "fondo": "stripes",
+  "barra": "line",
+  "musica": "funk",
+  "semilla": 277
+ },
+ "2026-12-28-blog-cita-previa-online-talleres-mecanicos": {
+  "transicion": "wipe",
+  "texto": "scale",
+  "fondo": "rings",
+  "barra": "seg",
+  "musica": "lofi",
+  "semilla": 284
+ },
+ "2027-01-11-blog-como-salir-en-google-maps-negocio-local": {
+  "transicion": "slide",
+  "texto": "left",
+  "fondo": "dots",
+  "barra": "dots",
+  "musica": "disco",
+  "semilla": 291
+ },
+ "2027-01-18-blog-agenda-online-clinicas-consultas": {
+  "transicion": "zoom",
+  "texto": "up",
+  "fondo": "plain",
+  "barra": "line",
+  "musica": "chill",
+  "semilla": 298
+ },
+ "2027-01-25-blog-whatsapp-o-agenda-online-citas": {
+  "transicion": "rise",
+  "texto": "blur",
+  "fondo": "grid",
+  "barra": "seg",
+  "musica": "pop",
+  "semilla": 305
+ },
+ "2027-02-01-blog-reservas-online-centros-estetica-unas": {
+  "transicion": "flip",
+  "texto": "scale",
+  "fondo": "stripes",
+  "barra": "dots",
+  "musica": "house",
+  "semilla": 312
+ },
+ "2027-02-08-blog-web-propia-o-plataforma-de-reservas": {
+  "transicion": "wipe",
+  "texto": "left",
+  "fondo": "rings",
+  "barra": "line",
+  "musica": "funk",
+  "semilla": 319
+ },
+ "2027-04-05-blog-reservas-online-entrenador-personal-pilates-yoga": {
+  "transicion": "slide",
+  "texto": "up",
+  "fondo": "dots",
+  "barra": "seg",
+  "musica": "lofi",
+  "semilla": 326
+ },
+ "2027-02-10-fecha-san-valentin": {
+  "transicion": "zoom",
+  "texto": "blur",
+  "fondo": "plain",
+  "barra": "dots",
+  "musica": "disco",
+  "semilla": 333
+ },
+ "2027-03-17-fecha-dia-del-padre": {
+  "transicion": "rise",
+  "texto": "scale",
+  "fondo": "grid",
+  "barra": "line",
+  "musica": "chill",
+  "semilla": 340
+ },
+ "2027-03-24-fecha-semana-santa": {
+  "transicion": "flip",
+  "texto": "left",
+  "fondo": "stripes",
+  "barra": "seg",
+  "musica": "pop",
+  "semilla": 347
  }
 }

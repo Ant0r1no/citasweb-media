@@ -1,0 +1,35 @@
+{
+ "sector": "peluqueria",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "COMPARATIVA",
+   "title": "Teléfono, WhatsApp *o agenda online*",
+   "sub": "¿Cuál te conviene para dar citas?"
+  },
+  {
+   "type": "item",
+   "n": "📞",
+   "title": "Teléfono",
+   "body": "Inmediato, pero te interrumpe mientras trabajas."
+  },
+  {
+   "type": "item",
+   "n": "💬",
+   "title": "WhatsApp",
+   "body": "Cómodo, pero cada cita son varios mensajes a cualquier hora."
+  },
+  {
+   "type": "item",
+   "n": "📅",
+   "title": "Agenda *online*",
+   "body": "El cliente ve tus huecos y reserva solo."
+  },
+  {
+   "type": "cta",
+   "title": "La comparativa, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "PELU"
+  }
+ ]
+}

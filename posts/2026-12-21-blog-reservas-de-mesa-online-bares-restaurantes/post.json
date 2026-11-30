@@ -1,0 +1,35 @@
+{
+ "sector": "restaurante",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "BARES Y RESTAURANTES",
+   "title": "Reservas de mesa: *adiós a la libreta*",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "📵",
+   "title": "Sin coger el teléfono *en pleno servicio*",
+   "body": "El cliente reserva solo, a cualquier hora."
+  },
+  {
+   "type": "item",
+   "n": "📝",
+   "title": "Pide *los datos justos*",
+   "body": "Nombre, teléfono, personas y hora."
+  },
+  {
+   "type": "item",
+   "n": "🍽️",
+   "title": "Tu carta, *en el mismo sitio*",
+   "body": "Reserva y carta en tu propia web."
+  },
+  {
+   "type": "cta",
+   "title": "La guía completa, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "MESA"
+  }
+ ]
+}

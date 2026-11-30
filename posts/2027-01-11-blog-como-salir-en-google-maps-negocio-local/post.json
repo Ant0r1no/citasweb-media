@@ -1,0 +1,35 @@
+{
+ "sector": "general",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "GOOGLE MAPS",
+   "title": "Cómo salir en *Google Maps* si tienes un negocio",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "Crea o *reclama* tu ficha",
+   "body": "Es gratis."
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "Fotos *reales*",
+   "body": "Del local, del equipo y de tu trabajo."
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "Reseñas, *y respóndelas*",
+   "body": "Todas, también las buenas."
+  },
+  {
+   "type": "cta",
+   "title": "Los 7 pasos, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}
