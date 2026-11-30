@@ -1,0 +1,113 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/reserva-estetica-whatsapp/voz.wav",
+ "sector": "estetica",
+ "series": "CITASWEB",
+ "word": "BEAUTY",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "reserva-estetica-whatsapp",
+   "n": 1,
+   "hook": "Menos WhatsApp, más clientas",
+   "start": 0,
+   "end": 20.746,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "malla",
+    "paleta": "oscura",
+    "maqueta": "arriba",
+    "trans": "lado",
+    "entrada": "enfoque",
+    "deco": "nada",
+    "semilla": 59
+   },
+   "music_style": "lofi",
+   "music_seed": 50,
+   "phrases": [
+    [
+     0.0,
+     "Esto le pasa a casi todos los autónomos."
+    ],
+    [
+     2.959,
+     "Si tienes un centro de estética o haces uñas, mira esto."
+    ],
+    [
+     6.875,
+     "Te escriben a cualquier hora preguntando si tienes hueco.",
+     {
+      "type": "notif",
+      "clock": "23:47",
+      "items": [
+       [
+        "WhatsApp",
+        "Ana",
+        "¿Tienes hueco mañana para uñas de gel?"
+       ],
+       [
+        "WhatsApp",
+        "Javi",
+        "¿Y el sábado por la mañana?"
+       ],
+       [
+        "Instagram",
+        "laura_92",
+        "Hola!! precio??"
+       ]
+      ]
+     }
+    ],
+    [
+     10.667,
+     "Reservan en menos de un minuto, desde el móvil.",
+     {
+      "type": "web",
+      "biz": "Studio Nails",
+      "url": "studionails.citasweb.es",
+      "services": [
+       [
+        "Manicura semi",
+        "22 €",
+        "45 min"
+       ],
+       [
+        "Uñas gel",
+        "35 €",
+        "75 min"
+       ],
+       [
+        "Pedicura",
+        "28 €",
+        "50 min"
+       ]
+      ]
+     }
+    ],
+    [
+     13.961,
+     "La pruebas quince días gratis, sin tarjeta."
+    ],
+    [
+     17.168,
+     "Comenta BEAUTY y te enseño cómo quedaría la tuya."
+    ],
+    [
+     20.746,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

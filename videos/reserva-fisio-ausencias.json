@@ -1,0 +1,110 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/reserva-fisio-ausencias/voz.wav",
+ "sector": "fisio",
+ "series": "CITASWEB",
+ "word": "FISIO",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "reserva-fisio-ausencias",
+   "n": 1,
+   "hook": "Lo que nadie te cuenta de las ausencias",
+   "start": 0,
+   "end": 19.413,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "manchas",
+    "paleta": "viva",
+    "maqueta": "abajo",
+    "trans": "zoom",
+    "entrada": "desliza",
+    "deco": "nada",
+    "semilla": 33
+   },
+   "music_style": "lofi",
+   "music_seed": 16,
+   "phrases": [
+    [
+     0.0,
+     "Te lo explico en treinta segundos."
+    ],
+    [
+     2.368,
+     "Fisioterapeuta, esto te va a gustar."
+    ],
+    [
+     5.634,
+     "El cliente que dice «ya te digo algo»… y desaparece.",
+     {
+      "type": "chat",
+      "name": "Marta",
+      "msgs": [
+       [
+        "out",
+        "¿Te apunto el jueves a las 17:00?",
+        "12:10"
+       ],
+       [
+        "in",
+        "Ya te digo algo 👍",
+        "12:31"
+       ]
+      ],
+      "seen": true
+     }
+    ],
+    [
+     9.771,
+     "A cualquier hora, aunque tengas cerrado.",
+     {
+      "type": "web",
+      "biz": "FisioCentro",
+      "url": "fisiocentro.citasweb.es",
+      "services": [
+       [
+        "Sesión fisio",
+        "40 €",
+        "50 min"
+       ],
+       [
+        "Masaje descarga",
+        "35 €",
+        "45 min"
+       ],
+       [
+        "Valoración",
+        "30 €",
+        "30 min"
+       ]
+      ],
+      "time": "02:14"
+     }
+    ],
+    [
+     12.599,
+     "La pruebas quince días gratis, sin tarjeta."
+    ],
+    [
+     15.806,
+     "Comenta FISIO y te enseño cómo quedaría la tuya."
+    ],
+    [
+     19.413,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

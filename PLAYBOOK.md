@@ -137,3 +137,8 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
      - **Fotos:** revisarlas y moverlas a `marca/fotos/<sector>/` (o usarlas en el vídeo que pida la nota). Nunca publicar fotos de clientes o menores sin que la nota diga que hay permiso.
      - **Vídeo grabado por él:** recortarlo si hace falta, ponerle texto y música y programarlo (Instagram/Facebook en el calendario; TikTok en Metricool si quedan huecos del mes).
   3. Commit y push de todo (incluido el `nota.json`).
+
+## Informes, reserva y TikTok directo (panel 1.1)
+- **Informe semanal:** además de mandarlo, guardarlo en `informes/AAAA-MM-DD.md` (fecha del lunes) en Markdown sencillo (títulos, listas, tablas) y hacer commit. El panel lo enseña en «Informes».
+- **Vídeos de reserva** (`reserva/`): vídeos atemporales (sin fechas ni festivos) que el panel mete solo en el calendario si uno de los 3 próximos días se queda sin publicación. En cada ejecución semanal: si quedan menos de 6 sin usar (`usado_en` vacío en `reserva/indice.json`), crear los que falten (vozmix.py o slideshow.py, sectores distintos) y añadirlos al índice: `{"id", "video": "reserva/<id>/video.mp4", "cover": "reserva/<id>/cover.jpg", "caption"}`.
+- **TikTok directo desde el servidor** (solo cuando el dueño haga el cambio y TikTok esté conectado en el panel): marcar en `calendar/instagram.json` las publicaciones que también van a TikTok con `"tiktok": true` (y, si se quiere otro texto, `"tt_caption"`). Máximo 20 al mes. Hasta entonces, TikTok sigue con Metricool.

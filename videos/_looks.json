@@ -16,5 +16,32 @@
   "entrada": "enfoque",
   "deco": "emoji",
   "semilla": 20
+ },
+ "reserva-fisio-ausencias": {
+  "fondo": "manchas",
+  "paleta": "viva",
+  "maqueta": "abajo",
+  "trans": "zoom",
+  "entrada": "desliza",
+  "deco": "nada",
+  "semilla": 33
+ },
+ "reserva-dental-recepcion": {
+  "fondo": "puntos",
+  "paleta": "clara",
+  "maqueta": "centro",
+  "trans": "sube",
+  "entrada": "rebote",
+  "deco": "emoji",
+  "semilla": 46
+ },
+ "reserva-estetica-whatsapp": {
+  "fondo": "malla",
+  "paleta": "oscura",
+  "maqueta": "arriba",
+  "trans": "lado",
+  "entrada": "enfoque",
+  "deco": "nada",
+  "semilla": 59
  }
 }

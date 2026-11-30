@@ -1,0 +1,89 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/reserva-dental-recepcion/voz.wav",
+ "sector": "dental",
+ "series": "CITASWEB",
+ "word": "DENTAL",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "reserva-dental-recepcion",
+   "n": 1,
+   "hook": "Tu recepción no da abasto",
+   "start": 0,
+   "end": 18.915,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "puntos",
+    "paleta": "clara",
+    "maqueta": "centro",
+    "trans": "sube",
+    "entrada": "rebote",
+    "deco": "emoji",
+    "semilla": 46
+   },
+   "music_style": "lofi",
+   "music_seed": 9,
+   "phrases": [
+    [
+     0.0,
+     "¿Sabes cuántas citas pierdes al mes?"
+    ],
+    [
+     2.311,
+     "Si tienes una clínica dental, presta atención."
+    ],
+    [
+     5.541,
+     "Un plantón es una hora de trabajo que no vuelve.",
+     {
+      "type": "money",
+      "lines": [
+       "Ejemplo: 1 plantón = 25 €",
+       "3 a la semana = 75 €"
+      ],
+      "total": 300
+     }
+    ],
+    [
+     9.014,
+     "Reciben un recordatorio antes de su cita.",
+     {
+      "type": "notif",
+      "clock": "09:00",
+      "items": [
+       [
+        "Clínica Sonrisa",
+        "Recordatorio de tu cita",
+        "Mañana a las 10:00 · ¡Te esperamos!"
+       ]
+      ]
+     }
+    ],
+    [
+     12.024,
+     "Lista en veinticuatro, cuarenta y ocho horas."
+    ],
+    [
+     15.255,
+     "Comenta DENTAL y te enseño cómo quedaría la tuya."
+    ],
+    [
+     18.915,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

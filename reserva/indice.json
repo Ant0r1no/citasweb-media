@@ -1,0 +1,47 @@
+[
+ {
+  "id": "fisio-ausencias",
+  "sector": "fisio",
+  "frases": [
+   13,
+   19,
+   37,
+   47,
+   61,
+   67
+  ],
+  "video": "reserva/fisio-ausencias/video.mp4",
+  "cover": "reserva/fisio-ausencias/cover.jpg",
+  "caption": "Fisio: el paciente que dice «ya te digo algo»… y desaparece 🩺\n\nCon tu agenda online tus pacientes reservan solos, a cualquier hora y aunque tengas cerrado. Y el recordatorio automático hace que vengan.\n\nPruébala 15 días gratis, sin tarjeta.\n\n💬 Comenta \"FISIO\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#fisioterapia #fisioterapeuta #fisio #reservasonline #agendaonline"
+ },
+ {
+  "id": "dental-recepcion",
+  "sector": "dental",
+  "frases": [
+   14,
+   20,
+   38,
+   48,
+   60,
+   68
+  ],
+  "video": "reserva/dental-recepcion/video.mp4",
+  "cover": "reserva/dental-recepcion/cover.jpg",
+  "caption": "¿Sabes cuántas citas pierde tu clínica dental al mes por olvidos? 🦷\n\nCon recordatorios automáticos tus pacientes no se olvidan y tu recepción deja de perseguirlos por teléfono. La tenemos lista en 24-48 h.\n\n💬 Comenta \"DENTAL\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#clinicadental #dentista #odontologia #citaprevia #agendaonline"
+ },
+ {
+  "id": "estetica-whatsapp",
+  "sector": "estetica",
+  "frases": [
+   4,
+   18,
+   36,
+   46,
+   61,
+   66
+  ],
+  "video": "reserva/estetica-whatsapp/video.mp4",
+  "cover": "reserva/estetica-whatsapp/cover.jpg",
+  "caption": "Te escriben a cualquier hora preguntando si tienes hueco… 💅\n\nCon tu web de reservas tus clientas ven tus huecos libres, eligen servicio y reservan solas. Tú trabajas y desconectas.\n\nPruébala 15 días gratis, sin tarjeta.\n\n💬 Comenta \"BEAUTY\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#estetica #uñas #manicura #esteticista #reservasonline"
+ }
+]
