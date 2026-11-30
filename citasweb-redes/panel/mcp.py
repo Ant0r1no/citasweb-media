@@ -6,7 +6,7 @@ import json
 
 from flask import Blueprint, Response, jsonify, request
 
-from . import __version__, acciones, config, datos
+from . import __version__, acciones, config, datos, piloto
 
 bp = Blueprint("mcp", __name__)
 PROTOCOLOS = ("2025-06-18", "2025-03-26", "2024-11-05")
@@ -33,6 +33,10 @@ HERRAMIENTAS = [
      "inputSchema": {"type": "object", "properties": {"id": {"type": "string"}}, "required": ["id"]}},
     {"name": "pausar_publicacion", "description": "Pausa (pausar=true) o reactiva (pausar=false) una publicación pendiente del calendario.",
      "inputSchema": {"type": "object", "properties": {"id": {"type": "string"}, "pausar": {"type": "boolean"}}, "required": ["id", "pausar"]}},
+    {"name": "ver_piloto", "description": "Estado del piloto automático (rellenar días vacíos con vídeos del banco de voz) y de las respuestas automáticas a comentarios: interruptores, días cubiertos, últimas ejecuciones y últimas respuestas.",
+     "inputSchema": {"type": "object", "properties": {}}},
+    {"name": "ajustar_piloto", "description": "Enciende o apaga el piloto automático (clave=piloto) o las respuestas a comentarios (clave=respuestas).",
+     "inputSchema": {"type": "object", "properties": {"clave": {"type": "string", "enum": ["piloto", "respuestas"]}, "activo": {"type": "boolean"}}, "required": ["clave", "activo"]}},
 ]
 
 
@@ -60,6 +64,11 @@ def _llamar(nombre, a):
         return {"ok": True, "aviso": "Publicador lanzado; tarda 1-2 minutos."}
     if nombre == "pausar_publicacion":
         acciones.pausar(a["id"], bool(a.get("pausar", True)))
+        return {"ok": True}
+    if nombre == "ver_piloto":
+        return piloto.estado()
+    if nombre == "ajustar_piloto":
+        piloto.poner(a["clave"], bool(a["activo"]))
         return {"ok": True}
     raise KeyError(nombre)
 

@@ -18,3 +18,9 @@ WORKFLOW = "instagram.yml"
 HORAS_PUBLICACION = ("10:00", "11:00", "13:30", "18:00")
 TIKTOK_CLIENT_KEY = os.environ.get("TIKTOK_CLIENT_KEY", "").strip()
 TIKTOK_CLIENT_SECRET = os.environ.get("TIKTOK_CLIENT_SECRET", "").strip()
+# 1.2: piloto automático, respuestas a comentarios y avisos por Telegram
+WORKFLOW_PILOTO = "piloto.yml"
+PILOTO_CONFIG = "piloto/config.json"
+RESPUESTAS = "calendar/respuestas.json"
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()

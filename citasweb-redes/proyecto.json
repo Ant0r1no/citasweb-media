@@ -2,28 +2,60 @@
     "esquema": 1,
     "app": "citasweb-redes",
     "nombre": "CitasWeb Redes",
-    "version": "1.1.0",
-    "descripcion": "Panel de control de las redes de CitasWeb: calendario, publicador, buzón de ideas y archivos, y conector con Claude.",
+    "version": "1.2.0",
+    "descripcion": "Panel de control de las redes de CitasWeb: calendario, publicador, buzón, piloto automático, respuestas a comentarios, avisos por Telegram y conector con Claude.",
     "icono": "calendar-clock",
     "runtime": "python",
-    "requisitos": { "python": "3.10" },
-    "construir": { "requisitos": "requirements.txt" },
+    "requisitos": {
+        "python": "3.10"
+    },
+    "construir": {
+        "requisitos": "requirements.txt"
+    },
     "procesos": [
         {
             "nombre": "web",
             "web": true,
-            "orden": ["{venv}/bin/gunicorn", "-w", "2", "--threads", "8", "-t", "180",
-                      "-b", "127.0.0.1:{puerto}", "--access-logfile", "-", "--access-logformat", "%(h)s %(t)s \"%(m)s %(U)s\" %(s)s %(b)s", "app:app"]
+            "orden": [
+                "{venv}/bin/gunicorn",
+                "-w",
+                "2",
+                "--threads",
+                "8",
+                "-t",
+                "180",
+                "-b",
+                "127.0.0.1:{puerto}",
+                "--access-logfile",
+                "-",
+                "--access-logformat",
+                "%(h)s %(t)s \"%(m)s %(U)s\" %(s)s %(b)s",
+                "app:app"
+            ]
         },
         {
             "nombre": "worker",
-            "orden": ["{venv}/bin/python", "-u", "worker.py"]
+            "orden": [
+                "{venv}/bin/python",
+                "-u",
+                "worker.py"
+            ]
         }
     ],
-    "salud": { "ruta": "/healthz", "espera": 90 },
-    "humo": ["/login", "/static/style.css"],
+    "salud": {
+        "ruta": "/healthz",
+        "espera": 90
+    },
+    "humo": [
+        "/login",
+        "/static/style.css"
+    ],
     "verificar": [
-        ["{venv}/bin/python", "-c", "import app, worker; print('ok')"]
+        [
+            "{venv}/bin/python",
+            "-c",
+            "import app, worker; print('ok')"
+        ]
     ],
     "entorno": {
         "PANEL_DB_PATH": "{datos}/panel.db",
@@ -32,17 +64,65 @@
         "PANEL_MCP_TOKEN": "{secreto:64}"
     },
     "variables": [
-        { "clave": "GITHUB_TOKEN", "etiqueta": "Token de GitHub (fine-grained) con permiso Contents y Actions de lectura y escritura sobre el repositorio", "defecto": "" },
-        { "clave": "GITHUB_REPO", "etiqueta": "Repositorio de GitHub (usuario/repositorio)", "defecto": "Ant0r1no/citasweb-media" },
-        { "clave": "GITHUB_BRANCH", "etiqueta": "Rama del repositorio", "defecto": "main" },
-        { "clave": "PANEL_ZONA", "etiqueta": "Zona horaria de las publicaciones", "defecto": "Europe/Madrid" },
-        { "clave": "PANEL_URL_PUBLICA", "etiqueta": "Dirección pública del panel con https (para el conector de Claude y TikTok)", "defecto": "" },
-        { "clave": "TIKTOK_CLIENT_KEY", "etiqueta": "TikTok: Client key de la app (developers.tiktok.com)", "defecto": "" },
-        { "clave": "TIKTOK_CLIENT_SECRET", "etiqueta": "TikTok: Client secret de la app", "defecto": "" }
+        {
+            "clave": "GITHUB_TOKEN",
+            "etiqueta": "Token de GitHub (fine-grained) con permiso Contents y Actions de lectura y escritura sobre el repositorio",
+            "defecto": ""
+        },
+        {
+            "clave": "GITHUB_REPO",
+            "etiqueta": "Repositorio de GitHub (usuario/repositorio)",
+            "defecto": "Ant0r1no/citasweb-media"
+        },
+        {
+            "clave": "GITHUB_BRANCH",
+            "etiqueta": "Rama del repositorio",
+            "defecto": "main"
+        },
+        {
+            "clave": "PANEL_ZONA",
+            "etiqueta": "Zona horaria de las publicaciones",
+            "defecto": "Europe/Madrid"
+        },
+        {
+            "clave": "PANEL_URL_PUBLICA",
+            "etiqueta": "Dirección pública del panel con https (para el conector de Claude y TikTok)",
+            "defecto": ""
+        },
+        {
+            "clave": "TIKTOK_CLIENT_KEY",
+            "etiqueta": "TikTok: Client key de la app (developers.tiktok.com)",
+            "defecto": ""
+        },
+        {
+            "clave": "TIKTOK_CLIENT_SECRET",
+            "etiqueta": "TikTok: Client secret de la app",
+            "defecto": ""
+        },
+        {
+            "clave": "TELEGRAM_BOT_TOKEN",
+            "etiqueta": "Telegram: clave del bot para los avisos (opcional; se crea con @BotFather)",
+            "defecto": ""
+        },
+        {
+            "clave": "TELEGRAM_CHAT_ID",
+            "etiqueta": "Telegram: número del chat donde llegan los avisos (opcional)",
+            "defecto": ""
+        }
     ],
-    "datos_bd": ["panel.db"],
+    "datos_bd": [
+        "panel.db"
+    ],
     "escalable": false,
-    "recursos": { "memoria": 300, "tareas": 128 },
+    "recursos": {
+        "memoria": 300,
+        "tareas": 128
+    },
     "subida_max_mb": 50,
-    "acceso": ["{venv}/bin/python", "-m", "panel.cli", "acceso"]
+    "acceso": [
+        "{venv}/bin/python",
+        "-m",
+        "panel.cli",
+        "acceso"
+    ]
 }

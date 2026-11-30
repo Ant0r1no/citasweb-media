@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% from "base.html" import icon %}
+{% block titulo %}Piloto{% endblock %}
+{% block contenido %}
+{% set a = p.ajustes %}
+<header class="cab"><div><h1>Piloto automático</h1><p class="sub">Lo que el sistema hace solo, aunque nadie entre: rellenar días vacíos y contestar comentarios.</p></div>
+<div class="acciones">
+  <form method="post" action="{{ url_for('piloto_lanzar') }}" data-confirma="¿Lanzar ahora el piloto? Generará vídeos para los días vacíos de las próximas 3 semanas."><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn primario" {{ 'disabled' if not a.piloto }}>{{ icon('play') }} Rellenar ahora</button></form>
+</div></header>
+
+<section class="rejilla2">
+  <div class="tarjeta"><h2>{{ icon('cal') }} Rellenar días vacíos</h2>
+    <p><span class="punto {{ 'ok' if a.piloto else 'mal' }}"></span> {{ 'Encendido' if a.piloto else 'Apagado' }}</p>
+    <p class="sub">Cuando quedan menos de {{ a.cobertura_minima_dias }} días cubiertos, crea vídeos con tu voz (banco de frases), con estilos distintos, y los programa en Instagram y Facebook. Sin IA y sin coste. Como mucho {{ a.por_ejecucion }} vídeos por vez.</p>
+    <div class="cifra"><b>{{ p.cobertura }}</b><span>días cubiertos desde mañana</span></div>
+    <form method="post" action="{{ url_for('piloto_ajuste') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="clave" value="piloto"><input type="hidden" name="valor" value="{{ '0' if a.piloto else '1' }}">
+      <button class="btn {{ '' if a.piloto else 'primario' }}">{{ 'Apagar' if a.piloto else 'Encender' }}</button></form>
+    <h3>Últimas ejecuciones</h3>
+    {% if p.runs %}<table class="tabla"><tr><th>Cuándo</th><th>Resultado</th></tr>
+      {% for r in p.runs %}<tr><td>{{ r.inicio|iso_hace }}</td><td><a href="{{ r.url }}" target="_blank" rel="noopener">{{ '✅ bien' if r.resultado == 'success' else ('⏳ en marcha' if not r.resultado else '❌ ' ~ r.resultado) }}</a></td></tr>{% endfor %}
+    </table>{% else %}<p class="sub">Todavía ninguna.</p>{% endif %}
+  </div>
+  <div class="tarjeta"><h2>{{ icon('send') }} Respuestas a comentarios</h2>
+    <p><span class="punto {{ 'ok' if a.respuestas else 'mal' }}"></span> {{ 'Encendido' if a.respuestas else 'Apagado' }}</p>
+    <p class="sub">Si alguien comenta la palabra del vídeo (PELU, BARBER, MESA…), se le contesta una vez con la demo de su sector. Como mucho {{ a.max_respuestas }} por ejecución, solo comentarios de los últimos 7 días.</p>
+    <form method="post" action="{{ url_for('piloto_ajuste') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="clave" value="respuestas"><input type="hidden" name="valor" value="{{ '0' if a.respuestas else '1' }}">
+      <button class="btn {{ '' if a.respuestas else 'primario' }}">{{ 'Apagar' if a.respuestas else 'Encender' }}</button></form>
+    {% for red, b in p.respuestas.bloqueo.items() %}<p class="aviso aviso-error">{{ 'Instagram' if red == 'ig' else 'Facebook' }}: {{ b.motivo }}</p>{% endfor %}
+    <h3>Últimas respuestas ({{ p.respuestas.total }})</h3>
+    {% if p.respuestas.lista %}<ul class="actividad">{% for r in p.respuestas.lista %}<li><span>{{ r.ts[5:16].replace('T', ' ') }}</span>{{ '❌' if r.error else '✅' }} <b>{{ r.red|capitalize }}</b> · {{ r.clave }}{% if r.usuario %} · @{{ r.usuario }}{% endif %} — «{{ r.comentario or '' }}»</li>{% endfor %}</ul>
+    {% else %}<p class="sub">Todavía ninguna.</p>{% endif %}
+  </div>
+</section>
+{% endblock %}

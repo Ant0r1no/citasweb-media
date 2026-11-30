@@ -6,7 +6,7 @@ import shutil
 import signal
 import time
 
-from . import config, datos, db, gh, reserva, tiktok
+from . import config, datos, db, gh, piloto, reserva, telegram, tiktok
 
 PARAR = False
 INTERVALO = 30          # segundos entre vueltas
@@ -26,7 +26,8 @@ def _parar(*_):
 
 
 def sincronizar():
-    for path, as_json in ((datos.CAL, True), (datos.TIKTOK, True), (datos.VOZ, True), (datos.ESTADO, False), (reserva.INDICE, True), ("informes/avisos.md", False)):
+    for path, as_json in ((datos.CAL, True), (datos.TIKTOK, True), (datos.VOZ, True), (datos.ESTADO, False), (reserva.INDICE, True), ("informes/avisos.md", False),
+                          (config.PILOTO_CONFIG, True), (config.RESPUESTAS, True)):
         try:
             gh.leer_archivo(path, as_json=as_json)
         except gh.GitHubError as e:
@@ -49,6 +50,10 @@ def sincronizar():
         db.cache_put("runs", gh.ejecuciones(10))
     except gh.GitHubError as e:
         log(f"sync runs: {e}")
+    try:
+        db.cache_put("runs_piloto", gh.ejecuciones(5, config.WORKFLOW_PILOTO))
+    except gh.GitHubError as e:
+        log(f"sync runs piloto: {e}")
     for p in sorted([p for p in paths if re.match(r"(informes|seguir)/\d{4}-\d{2}-\d{2}[^/]*\.md$", p)], reverse=True)[:12]:
         try:
             gh.leer_archivo(p, as_json=False)
@@ -200,6 +205,12 @@ def main():
                     ultima = time.time()
                     if reserva.rellenar_huecos():
                         gh.leer_archivo(datos.CAL)
+                    if piloto.revisar():
+                        log("piloto lanzado")
+                    try:
+                        telegram.avisar()
+                    except telegram.TelegramError as e:
+                        log(f"telegram: {e}")
                 revisar_publicaciones()
                 publicar_tiktok()
                 subir_buzon()

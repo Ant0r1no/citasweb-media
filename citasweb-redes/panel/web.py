@@ -6,7 +6,7 @@ from pathlib import Path
 from flask import Flask, abort, flash, jsonify, redirect, render_template, request, session, url_for
 from werkzeug.utils import secure_filename
 
-from . import __version__, acciones, auth, config, datos, db, gh, graficos, mcp, md, reserva, tiktok
+from . import __version__, acciones, auth, config, datos, db, gh, graficos, mcp, md, piloto, reserva, telegram, tiktok
 
 RAIZ = Path(__file__).resolve().parent.parent
 EXT_OK = {".mp3", ".wav", ".m4a", ".ogg", ".aac", ".opus", ".jpg", ".jpeg", ".png", ".webp", ".gif", ".heic",
@@ -215,7 +215,36 @@ def create_app():
         return render_template("conexiones.html", gh_estado=(ok, msg), conex=datos.estado_conexiones(), mcp_url=mcp_url,
                                runs=db.cache_get("runs")[0] or [], lanz=lanz, horas=config.HORAS_PUBLICACION,
                                tt={"configurado": tiktok.configurado(), "conectado": tiktok.conectado(), "usuario": tt_user,
-                                   "redirect": tiktok.redirect_uri()}, res=reserva.estado())
+                                   "redirect": tiktok.redirect_uri()}, res=reserva.estado(),
+                               tg={"configurado": telegram.configurado()})
+
+    @app.route("/conexiones/telegram", methods=["POST"])
+    @auth.requiere
+    def telegram_probar():
+        def f():
+            try:
+                telegram.enviar("✅ CitasWeb Redes: los avisos del panel llegarán a este chat.")
+            except telegram.TelegramError as e:
+                raise ValueError(str(e))
+        return _accion(f, "Mensaje de prueba enviado a Telegram.", url_for("conexiones"))
+
+    @app.route("/piloto")
+    @auth.requiere
+    def piloto_ver():
+        return render_template("piloto.html", p=piloto.estado())
+
+    @app.route("/piloto/ajuste", methods=["POST"])
+    @auth.requiere
+    def piloto_ajuste():
+        clave, valor = request.form.get("clave", ""), request.form.get("valor") == "1"
+        nombre = "Respuestas a comentarios" if clave == "respuestas" else "Piloto automático"
+        return _accion(lambda: piloto.poner(clave, valor), f"{nombre}: {'activado' if valor else 'apagado'}.", url_for("piloto_ver"))
+
+    @app.route("/piloto/lanzar", methods=["POST"])
+    @auth.requiere
+    def piloto_lanzar():
+        return _accion(lambda: piloto.lanzar("lanzado a mano desde el panel"),
+                       "Piloto lanzado: en unos minutos aparecerán los vídeos nuevos en el calendario.", url_for("piloto_ver"))
 
     @app.route("/conexiones/sincronizar", methods=["POST"])
     @auth.requiere

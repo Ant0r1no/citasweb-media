@@ -41,6 +41,10 @@
     <h2>Vídeos de reserva</h2>
     <p>{{ res.libres }} de {{ res.total }} disponibles. Si algún día se queda sin publicación, el servidor pone uno solo.</p>
     <p class="sub">Revisión del publicador: {{ conex.revision or '—' }}. Las claves de Instagram y Facebook están guardadas como secretos en GitHub, no en este servidor.</p>
+    <h2>Avisos al móvil (Telegram)</h2>
+    {% if tg.configurado %}<p><span class="punto ok"></span> Activo: cada aviso nuevo del panel te llega una vez al móvil.</p>
+      <form method="post" action="{{ url_for('telegram_probar') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn pequeno">{{ icon('send') }} Mandar mensaje de prueba</button></form>
+    {% else %}<p class="sub">Sin configurar. Claude lo deja listo contigo: se crea un bot gratis con @BotFather y se ponen <b>TELEGRAM_BOT_TOKEN</b> y <b>TELEGRAM_CHAT_ID</b> en el Gestor.</p>{% endif %}
     <h2>Conector de Claude</h2>
     <p>Con este conector, Claude puede ver y gestionar este panel desde cualquier chat (calendario, buzón, publicar, pausar).</p>
     {% if mcp_url %}<div class="copiar"><input readonly value="{{ mcp_url }}" data-secreto><button class="btn pequeno" data-copiar>Copiar</button></div>

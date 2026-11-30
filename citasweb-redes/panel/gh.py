@@ -105,17 +105,23 @@ def arbol():
     return paths
 
 
-def lanzar_publicador(only_id=""):
+def lanzar_workflow(workflow, inputs=None):
     body = {"ref": config.GITHUB_BRANCH}
-    if only_id:
-        body["inputs"] = {"only_id": only_id}
-    r = requests.post(_url(f"actions/workflows/{config.WORKFLOW}/dispatches"), headers=_h(), json=body, timeout=30)
+    if inputs:
+        body["inputs"] = inputs
+    r = requests.post(_url(f"actions/workflows/{workflow}/dispatches"), headers=_h(), json=body, timeout=30)
     if r.status_code != 204:
-        raise GitHubError(f"No se pudo lanzar el publicador: HTTP {r.status_code} {r.text[:200]}")
+        raise GitHubError(f"No se pudo lanzar {workflow}: HTTP {r.status_code} {r.text[:200]}")
 
 
-def ejecuciones(n=10):
-    r = requests.get(_url(f"actions/workflows/{config.WORKFLOW}/runs"), headers=_h(), params={"per_page": n}, timeout=30)
+def lanzar_publicador(only_id=""):
+    lanzar_workflow(config.WORKFLOW, {"only_id": only_id} if only_id else None)
+
+
+def ejecuciones(n=10, workflow=None):
+    r = requests.get(_url(f"actions/workflows/{workflow or config.WORKFLOW}/runs"), headers=_h(), params={"per_page": n}, timeout=30)
+    if r.status_code == 404 and workflow:
+        return []  # el flujo aún no existe en la rama (piloto sin activar)
     if r.status_code != 200:
         raise GitHubError(f"ejecuciones: HTTP {r.status_code}")
     return [{"id": x["id"], "estado": x["status"], "resultado": x.get("conclusion"), "evento": x["event"],
