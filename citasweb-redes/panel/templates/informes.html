@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block titulo %}Informes{% endblock %}
+{% block contenido %}
+<header class="cab"><div><h1>Informes</h1><p class="sub">El informe semanal de Claude: métricas, lo mejor y lo peor de la semana y lo que ha programado.</p></div></header>
+{% if lista %}
+<div class="informes">
+  <nav class="tarjeta inf-lista">{% for i in lista %}<a href="{{ url_for('informes', fecha=i.fecha) }}" class="{{ 'on' if actual and i.fecha == actual.fecha }}">{{ fmt(i.fecha ~ 'T00:00')[:-8] }}</a>{% endfor %}</nav>
+  <article class="tarjeta md">{{ html }}</article>
+</div>
+{% else %}<div class="tarjeta vacio"><p>Todavía no hay informes. El primero llega el lunes.</p></div>{% endif %}
+{% endblock %}

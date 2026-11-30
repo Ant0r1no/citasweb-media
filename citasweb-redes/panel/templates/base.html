@@ -13,6 +13,8 @@
 {%- elif n == 'up' %}<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
 {%- elif n == 'warn' %}<path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01"/>
 {%- elif n == 'list' %}<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>
+{%- elif n == 'doc' %}<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>
+{%- elif n == 'users' %}<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
 {%- elif n == 'ext' %}<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/>
 {%- endif %}</svg>
 {%- endmacro %}
@@ -37,6 +39,8 @@
       <a href="{{ url_for('inicio') }}" class="{{ 'on' if seccion == 'inicio' }}">{{ icon('home') }}<span>Inicio</span></a>
       <a href="{{ url_for('calendario') }}" class="{{ 'on' if seccion in ('calendario', 'publicacion') }}">{{ icon('cal') }}<span>Calendario</span></a>
       <a href="{{ url_for('buzon') }}" class="{{ 'on' if seccion == 'buzon' }}">{{ icon('inbox') }}<span>Buzón</span></a>
+      <a href="{{ url_for('informes') }}" class="{{ 'on' if seccion == 'informes' }}">{{ icon('doc') }}<span>Informes</span></a>
+      <a href="{{ url_for('seguir') }}" class="{{ 'on' if seccion == 'seguir' }}">{{ icon('users') }}<span>Seguir</span></a>
       <a href="{{ url_for('recursos') }}" class="{{ 'on' if seccion == 'recursos' }}">{{ icon('box') }}<span>Recursos</span></a>
       <a href="{{ url_for('conexiones') }}" class="{{ 'on' if seccion == 'conexiones' }}">{{ icon('plug') }}<span>Conexiones</span></a>
     </nav>

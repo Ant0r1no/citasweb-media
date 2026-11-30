@@ -1,5 +1,12 @@
 # Cambios
 
+## 1.1.0 · 2026-11-30
+- **TikTok desde el servidor**: conexión oficial (Content Posting API) desde Conexiones y subida automática de las publicaciones del calendario marcadas con TikTok, con seguimiento del estado. Variables nuevas: TIKTOK_CLIENT_KEY y TIKTOK_CLIENT_SECRET.
+- **Vídeos de reserva**: si en los próximos 3 días queda un día sin publicación en Instagram/Facebook, el servidor mete un vídeo de `reserva/` en el calendario él solo.
+- **Informes**: el informe semanal de Claude se lee en el panel (sección Informes).
+- **Seguir**: la lista diaria de cuentas a seguir, con casillas para marcar las que ya sigues.
+- Migración nueva (solo añade la tabla `seguidos`): la 1.0.0 sigue abriendo los datos.
+
 ## 1.0.0 · 2026-11-30
 - Primera versión del panel CitasWeb Redes.
 - Inicio con próxima publicación, métricas del mes, cobertura de 60 días y gráfico por mes y red (Instagram, Facebook y TikTok).

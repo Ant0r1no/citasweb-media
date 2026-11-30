@@ -73,8 +73,9 @@ def publicaciones():
             "video": next((m for m in e.get("media", []) if m.endswith(".mp4")), ""), "media": e.get("media", []),
             "estado": st, "error": e.get("error", ""), "permalink": e.get("permalink", ""),
             "fb": e.get("facebook") is not False, "fb_estado": e.get("fb_status", "pending" if e.get("facebook") is not False else ""),
-            "fb_permalink": e.get("fb_permalink", ""), "stats": e.get("stats") or {}, "redes": ["ig"] + (["fb"] if e.get("facebook") is not False else []),
-            "origen": "calendario",
+            "fb_permalink": e.get("fb_permalink", ""), "stats": e.get("stats") or {}, "redes": ["ig"] + (["fb"] if e.get("facebook") is not False else []) + (["tt"] if e.get("tiktok") else []),
+            "origen": "calendario", "tt_estado": e.get("tt_status", "pending") if e.get("tiktok") else "", "tt_error": e.get("tt_error", ""),
+            "tt_privacidad": e.get("tt_privacy", ""), "reserva": bool(e.get("reserva")),
         })
     for t in tiktok():
         out.append({
@@ -222,3 +223,29 @@ def estado_conexiones():
 def fmt_fecha(s):
     d = _dt(s)
     return f"{DIAS[d.weekday()]} {d.day} {MESES[d.month - 1][:3]} · {d.strftime('%H:%M')}"
+
+
+def _md_archivos(carpeta):
+    return sorted([p for p in arbol() if re.match(carpeta + r"/\d{4}-\d{2}-\d{2}[^/]*\.md$", p)], reverse=True)
+
+
+def informes():
+    out = []
+    for p in _md_archivos("informes")[:12]:
+        out.append({"path": p, "fecha": p.split("/")[-1][:10], "texto": _leer(p, as_json=False) or ""})
+    return out
+
+
+def seguir():
+    ps = _md_archivos("seguir")
+    if not ps:
+        return None
+    p = ps[0]
+    return {"path": p, "fecha": p.split("/")[-1][:10], "texto": _leer(p, as_json=False) or "", "anteriores": [x.split("/")[-1][:10] for x in ps[1:8]]}
+
+
+def seguir_fecha(fecha):
+    p = f"seguir/{fecha}.md"
+    if p not in arbol():
+        return None
+    return {"path": p, "fecha": fecha, "texto": _leer(p, as_json=False) or "", "anteriores": []}

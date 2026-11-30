@@ -2,7 +2,7 @@
     "esquema": 1,
     "app": "citasweb-redes",
     "nombre": "CitasWeb Redes",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "descripcion": "Panel de control de las redes de CitasWeb: calendario, publicador, buzón de ideas y archivos, y conector con Claude.",
     "icono": "calendar-clock",
     "runtime": "python",
@@ -36,7 +36,9 @@
         { "clave": "GITHUB_REPO", "etiqueta": "Repositorio de GitHub (usuario/repositorio)", "defecto": "Ant0r1no/citasweb-media" },
         { "clave": "GITHUB_BRANCH", "etiqueta": "Rama del repositorio", "defecto": "main" },
         { "clave": "PANEL_ZONA", "etiqueta": "Zona horaria de las publicaciones", "defecto": "Europe/Madrid" },
-        { "clave": "PANEL_URL_PUBLICA", "etiqueta": "Dirección pública del panel con https (para el conector de Claude)", "defecto": "" }
+        { "clave": "PANEL_URL_PUBLICA", "etiqueta": "Dirección pública del panel con https (para el conector de Claude y TikTok)", "defecto": "" },
+        { "clave": "TIKTOK_CLIENT_KEY", "etiqueta": "TikTok: Client key de la app (developers.tiktok.com)", "defecto": "" },
+        { "clave": "TIKTOK_CLIENT_SECRET", "etiqueta": "TikTok: Client secret de la app", "defecto": "" }
     ],
     "datos_bd": ["panel.db"],
     "escalable": false,

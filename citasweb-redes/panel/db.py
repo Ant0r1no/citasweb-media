@@ -21,6 +21,10 @@ MIGRACIONES = [
     CREATE TABLE IF NOT EXISTS lanzamientos (id INTEGER PRIMARY KEY AUTOINCREMENT, ts REAL NOT NULL,
         motivo TEXT NOT NULL, ok INTEGER NOT NULL, detalle TEXT);
     """,
+    # 2 (1.1.0): cuentas ya seguidas desde la lista diaria
+    """
+    CREATE TABLE IF NOT EXISTS seguidos (url TEXT PRIMARY KEY, ts REAL NOT NULL);
+    """,
 ]
 
 

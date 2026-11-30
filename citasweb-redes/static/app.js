@@ -58,4 +58,13 @@
       (navigator.clipboard ? navigator.clipboard.writeText(i.value) : Promise.resolve(document.execCommand("copy"))).then(function () { b.textContent = "Copiada"; });
     });
   });
+  // lista de cuentas a seguir: marcar como seguidas
+  var csrf = (document.querySelector("input[name=csrf]") || {}).value || "";
+  document.querySelectorAll("[data-seguir]").forEach(function (c) {
+    c.addEventListener("change", function () {
+      var fd = new FormData(); fd.append("url", c.dataset.seguir); fd.append("hecho", c.checked ? "1" : "0"); fd.append("csrf", csrf);
+      fetch("/seguir/marcar", { method: "POST", body: fd, credentials: "same-origin" });
+      c.closest("li").classList.toggle("hecho", c.checked);
+    });
+  });
 })();

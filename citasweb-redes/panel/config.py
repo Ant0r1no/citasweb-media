@@ -16,3 +16,5 @@ RAW = f"https://raw.githubusercontent.com/{GITHUB_REPO}/{GITHUB_BRANCH}/"
 WORKFLOW = "instagram.yml"
 # horas a las que el publicador tiene publicaciones (las fija el PLAYBOOK del repositorio)
 HORAS_PUBLICACION = ("10:00", "11:00", "13:30", "18:00")
+TIKTOK_CLIENT_KEY = os.environ.get("TIKTOK_CLIENT_KEY", "").strip()
+TIKTOK_CLIENT_SECRET = os.environ.get("TIKTOK_CLIENT_SECRET", "").strip()

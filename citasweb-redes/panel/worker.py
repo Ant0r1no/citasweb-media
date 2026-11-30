@@ -6,7 +6,7 @@ import shutil
 import signal
 import time
 
-from . import config, datos, db, gh
+from . import config, datos, db, gh, reserva, tiktok
 
 PARAR = False
 INTERVALO = 30          # segundos entre vueltas
@@ -26,7 +26,7 @@ def _parar(*_):
 
 
 def sincronizar():
-    for path, as_json in ((datos.CAL, True), (datos.TIKTOK, True), (datos.VOZ, True), (datos.ESTADO, False)):
+    for path, as_json in ((datos.CAL, True), (datos.TIKTOK, True), (datos.VOZ, True), (datos.ESTADO, False), (reserva.INDICE, True)):
         try:
             gh.leer_archivo(path, as_json=as_json)
         except gh.GitHubError as e:
@@ -49,6 +49,11 @@ def sincronizar():
         db.cache_put("runs", gh.ejecuciones(10))
     except gh.GitHubError as e:
         log(f"sync runs: {e}")
+    for p in sorted([p for p in paths if re.match(r"(informes|seguir)/\d{4}-\d{2}-\d{2}[^/]*\.md$", p)], reverse=True)[:12]:
+        try:
+            gh.leer_archivo(p, as_json=False)
+        except gh.GitHubError as e:
+            log(f"sync {p}: {e}")
     db.poner_ajuste("ultima_sync", str(time.time()))
 
 
@@ -98,6 +103,59 @@ def revisar_publicaciones():
     lanzar("toca publicar " + ", ".join(due[:3]) + ("…" if len(due) > 3 else ""))
 
 
+def publicar_tiktok():
+    """TikTok directo desde el servidor: entradas del calendario con "tiktok": true."""
+    if not tiktok.configurado() or not tiktok.conectado():
+        return
+    now = datos.ahora()
+    for e in datos.calendario():
+        if not e.get("tiktok"):
+            continue
+        st = e.get("tt_status", "pending")
+        try:
+            when = dt.datetime.fromisoformat(e["when"][:16]).replace(tzinfo=datos.TZ)
+        except (KeyError, ValueError):
+            continue
+        if st == "processing" and e.get("tt_publish_id"):
+            try:
+                estado, fallo, ids = tiktok.estado_publicacion(e["tt_publish_id"])
+            except tiktok.TikTokError as ex:
+                log(f"tiktok estado {e['id']}: {ex}")
+                continue
+            if estado == "PUBLISH_COMPLETE":
+                _tt_actualizar(e["id"], tt_status="published", tt_post_id=(ids or [""])[0],
+                               tt_published_at=now.isoformat(timespec="minutes"))
+                db.actividad("tiktok", f"Publicado en TikTok: {e['id']}")
+            elif estado == "FAILED":
+                _tt_actualizar(e["id"], tt_status="error", tt_error=fallo or "TikTok rechazó el vídeo", tt_tries=e.get("tt_tries", 0) + 1)
+                db.actividad("tiktok", f"TikTok rechazó {e['id']}: {fallo}")
+            continue
+        if st not in ("pending", "error") or e.get("tt_tries", 0) >= 3 or e.get("status") == "hold":
+            continue
+        if when > now or now - when > MAX_TARDE:
+            continue
+        video = next((m for m in e.get("media", []) if m.endswith(".mp4")), "")
+        if not video:
+            continue
+        try:
+            pid, priv = tiktok.publicar(video, e.get("tt_caption") or e.get("caption", ""))
+            _tt_actualizar(e["id"], tt_status="processing", tt_publish_id=pid, tt_privacy=priv)
+            db.actividad("tiktok", f"Subido a TikTok: {e['id']}" + (" (privado: la app de TikTok aún no está aprobada)" if priv == "SELF_ONLY" else ""))
+            log(f"tiktok {e['id']}: subido ({priv})")
+        except Exception as ex:
+            _tt_actualizar(e["id"], tt_status="error", tt_error=str(ex)[:300], tt_tries=e.get("tt_tries", 0) + 1)
+            log(f"tiktok {e['id']}: {ex}")
+        break  # una subida por vuelta
+
+
+def _tt_actualizar(pid, **campos):
+    def cambio(cal):
+        for x in cal:
+            if x.get("id") == pid:
+                x.update(campos)
+    gh.modificar_json(datos.CAL, cambio, f"Panel: TikTok {pid} → {campos.get('tt_status')}")
+
+
 def subir_buzon():
     with db.conn() as c:
         filas = [dict(r) for r in c.execute("SELECT * FROM subidas WHERE estado = 'en cola' ORDER BY id LIMIT 3")]
@@ -135,7 +193,10 @@ def main():
                 if time.time() - ultima >= SYNC_CADA:
                     sincronizar()
                     ultima = time.time()
+                    if reserva.rellenar_huecos():
+                        gh.leer_archivo(datos.CAL)
                 revisar_publicaciones()
+                publicar_tiktok()
                 subir_buzon()
             except Exception as e:  # nunca tirar el worker por un fallo puntual de red
                 log(f"error en la vuelta: {e.__class__.__name__}: {e}")

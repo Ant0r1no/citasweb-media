@@ -30,8 +30,16 @@
     <ul class="conex">
       <li><span class="red red-ig">IG</span> {{ conex.instagram }}</li>
       <li><span class="red red-fb">FB</span> {{ conex.facebook }}</li>
-      <li><span class="red red-tt">TT</span> Metricool (plan gratuito, máx. 20 al mes). Lo programa Claude.</li>
+      <li><span class="red red-tt">TT</span> {% if tt.conectado %}Publicación directa desde este servidor{% if tt.usuario.display_name %} como <b>{{ tt.usuario.display_name }}</b>{% endif %}{% else %}Metricool (plan gratuito, máx. 20 al mes). Lo programa Claude.{% endif %}</li>
     </ul>
+    <h2>TikTok desde el servidor</h2>
+    {% if not tt.configurado %}<p class="sub">Falta la app de TikTok (variables TIKTOK_CLIENT_KEY y TIKTOK_CLIENT_SECRET). Claude la prepara contigo en developers.tiktok.com. En la app, la «Redirect URI» debe ser: <code>{{ tt.redirect }}</code></p>
+    {% elif not tt.conectado %}<form method="post" action="{{ url_for('tiktok_conectar') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn primario">Conectar TikTok</button></form>
+    {% else %}<p><span class="punto ok"></span> Conectado. Las publicaciones del calendario marcadas con TikTok se suben solas a su hora.</p>
+      <p class="sub">Mientras TikTok no apruebe la app, los vídeos se suben en privado («Solo yo»).</p>
+      <form method="post" action="{{ url_for('tiktok_desconectar') }}" data-confirma="¿Desconectar TikTok?"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn pequeno">Desconectar</button></form>{% endif %}
+    <h2>Vídeos de reserva</h2>
+    <p>{{ res.libres }} de {{ res.total }} disponibles. Si algún día se queda sin publicación, el servidor pone uno solo.</p>
     <p class="sub">Revisión del publicador: {{ conex.revision or '—' }}. Las claves de Instagram y Facebook están guardadas como secretos en GitHub, no en este servidor.</p>
     <h2>Conector de Claude</h2>
     <p>Con este conector, Claude puede ver y gestionar este panel desde cualquier chat (calendario, buzón, publicar, pausar).</p>

@@ -6,7 +6,7 @@ from pathlib import Path
 from flask import Flask, abort, flash, jsonify, redirect, render_template, request, session, url_for
 from werkzeug.utils import secure_filename
 
-from . import __version__, acciones, auth, config, datos, db, gh, graficos, mcp
+from . import __version__, acciones, auth, config, datos, db, gh, graficos, mcp, md, reserva, tiktok
 
 RAIZ = Path(__file__).resolve().parent.parent
 EXT_OK = {".mp3", ".wav", ".m4a", ".ogg", ".aac", ".opus", ".jpg", ".jpeg", ".png", ".webp", ".gif", ".heic",
@@ -86,7 +86,7 @@ def create_app():
     def inicio():
         r = datos.resumen()
         hoy_ig = sum(1 for c in r["cobertura"] if c["ig"])
-        return render_template("inicio.html", r=r, chart=graficos.barras_meses(r["meses"]),
+        return render_template("inicio.html", r=r, res=reserva.estado(), ultimo_informe=(datos.informes() or [None])[0], chart=graficos.barras_meses(r["meses"]),
                                ring=graficos.anillo(hoy_ig, 60, f"{hoy_ig}/60"), conex=datos.estado_conexiones(),
                                actividad=db.ultimas_actividades(8), runs=(db.cache_get("runs")[0] or [])[:5])
 
@@ -190,8 +190,15 @@ def create_app():
         mcp_url = (config.URL_PUBLICA or request.host_url.rstrip("/")) + "/mcp/" + config.MCP_TOKEN if config.MCP_TOKEN else ""
         with db.conn() as c:
             lanz = [dict(r) for r in c.execute("SELECT * FROM lanzamientos ORDER BY id DESC LIMIT 8")]
+        tt_user = {}
+        try:
+            tt_user = json.loads(db.ajuste("tiktok_usuario") or "{}")
+        except ValueError:
+            pass
         return render_template("conexiones.html", gh_estado=(ok, msg), conex=datos.estado_conexiones(), mcp_url=mcp_url,
-                               runs=db.cache_get("runs")[0] or [], lanz=lanz, horas=config.HORAS_PUBLICACION)
+                               runs=db.cache_get("runs")[0] or [], lanz=lanz, horas=config.HORAS_PUBLICACION,
+                               tt={"configurado": tiktok.configurado(), "conectado": tiktok.conectado(), "usuario": tt_user,
+                                   "redirect": tiktok.redirect_uri()}, res=reserva.estado())
 
     @app.route("/conexiones/sincronizar", methods=["POST"])
     @auth.requiere
@@ -208,6 +215,79 @@ def create_app():
             if not ok:
                 raise gh.GitHubError(det)
         return _accion(f, "Publicador lanzado.", url_for("conexiones"))
+
+    @app.route("/informes")
+    @auth.requiere
+    def informes():
+        lista = datos.informes()
+        sel = request.args.get("fecha") or (lista[0]["fecha"] if lista else "")
+        actual = next((i for i in lista if i["fecha"] == sel), None)
+        return render_template("informes.html", lista=lista, actual=actual, html=md.render(actual["texto"]) if actual else "")
+
+    @app.route("/seguir")
+    @auth.requiere
+    def seguir():
+        f = request.args.get("fecha")
+        s_ = datos.seguir_fecha(f) if f else datos.seguir()
+        hechos = set()
+        with db.conn() as c:
+            hechos = {r["url"] for r in c.execute("SELECT url FROM seguidos")}
+        cuentas = []
+        if s_:
+            red = ""
+            for linea in s_["texto"].splitlines():
+                l = linea.lower()
+                if l.startswith("#") and "instagram" in l:
+                    red = "ig"
+                elif l.startswith("#") and "facebook" in l:
+                    red = "fb"
+                for u in md.enlaces(linea):
+                    nombre = linea.split("http")[0].strip(" -*0123456789.|:–—").replace("**", "").strip() or u
+                    cuentas.append({"url": u.rstrip(".,;"), "nombre": nombre[:90], "red": red or ("ig" if "instagram.com" in u else "fb"),
+                                    "hecho": u.rstrip(".,;") in hechos})
+        return render_template("seguir.html", s=s_, cuentas=cuentas)
+
+    @app.route("/seguir/marcar", methods=["POST"])
+    @auth.requiere
+    def seguir_marcar():
+        url = request.form.get("url", "")[:500]
+        with db.conn() as c:
+            if request.form.get("hecho") == "1":
+                c.execute("INSERT OR REPLACE INTO seguidos (url, ts) VALUES (?, ?)", (url, time.time()))
+            else:
+                c.execute("DELETE FROM seguidos WHERE url = ?", (url,))
+        return jsonify(ok=True)
+
+    @app.route("/tiktok/conectar", methods=["POST"])
+    @auth.requiere
+    def tiktok_conectar():
+        if not tiktok.configurado():
+            flash("Faltan las variables TIKTOK_CLIENT_KEY y TIKTOK_CLIENT_SECRET en el Gestor.", "error")
+            return redirect(url_for("conexiones"))
+        if not config.URL_PUBLICA.startswith("https://"):
+            flash("Para conectar TikTok hace falta la variable PANEL_URL_PUBLICA con https.", "error")
+            return redirect(url_for("conexiones"))
+        return redirect(tiktok.url_conectar())
+
+    @app.route("/tiktok/callback")
+    @auth.requiere
+    def tiktok_callback():
+        if request.args.get("error"):
+            flash("TikTok no dio permiso: " + request.args.get("error_description", request.args["error"]), "error")
+        else:
+            try:
+                tiktok.intercambiar_codigo(request.args.get("code", ""), request.args.get("state", ""))
+                flash("TikTok conectado. Las publicaciones con TikTok se subirán desde el servidor.", "ok")
+            except (tiktok.TikTokError, Exception) as e:
+                flash(f"No se pudo conectar TikTok: {e}", "error")
+        return redirect(url_for("conexiones"))
+
+    @app.route("/tiktok/desconectar", methods=["POST"])
+    @auth.requiere
+    def tiktok_desconectar():
+        tiktok.desconectar()
+        flash("TikTok desconectado.", "ok")
+        return redirect(url_for("conexiones"))
 
     @app.errorhandler(404)
     def no(e):

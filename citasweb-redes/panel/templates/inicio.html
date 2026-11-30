@@ -71,7 +71,9 @@
     </ul>
   </div>
   <div class="tarjeta">
-    <div class="t-cab"><h2>Actividad del panel</h2></div>
+    {% if ultimo_informe %}<div class="t-cab"><h2>Último informe</h2><a href="{{ url_for('informes') }}">Leer →</a></div>
+    <p class="sub">Semana del {{ fmt(ultimo_informe.fecha ~ 'T00:00')[:-8] }} · {{ res.libres }} vídeos de reserva listos</p>{% endif %}
+    <div class="t-cab" style="margin-top:14px"><h2>Actividad del panel</h2></div>
     {% if actividad %}<ul class="actividad">{% for a in actividad %}<li><span>{{ a.ts|hace }}</span>{{ a.texto }}</li>{% endfor %}</ul>
     {% else %}<p class="sub">Aquí verás lo que vaya pasando.</p>{% endif %}
   </div>

@@ -117,3 +117,11 @@ code{background:var(--fondo);padding:2px 7px;border-radius:6px;font-size:12px}
 .dia{display:flex;align-items:center;justify-content:center}
 .tarjeta>h2:not(:first-child){margin-top:24px}
 .conex li{flex-wrap:nowrap;align-items:flex-start}.conex li .red{margin-top:2px}
+.informes{display:grid;grid-template-columns:220px 1fr;gap:16px;align-items:start}
+.inf-lista{display:flex;flex-direction:column;padding:10px}.inf-lista a{padding:9px 12px;border-radius:9px;color:var(--txt);font-weight:600}.inf-lista a.on{background:var(--navy);color:#fff}.inf-lista a:hover{text-decoration:none;background:var(--fondo)}
+.md h2{font-size:22px;margin:4px 0 12px}.md h3{font-size:17px;color:var(--txt);margin:20px 0 8px}.md p,.md li{line-height:1.6}.md table{margin:10px 0}
+.seguir{list-style:none;margin:0;padding:0}.seguir li{display:flex;gap:12px;align-items:center;padding:10px 4px;border-top:1px solid var(--linea)}.seguir li:first-child{border:0}
+.seguir li.hecho a{color:var(--sub);text-decoration:line-through}
+.check{margin:0;flex:none}.check input{display:none}.check span{display:block;width:24px;height:24px;border-radius:7px;border:2px solid #c9d0df;cursor:pointer}
+.check input:checked+span{background:var(--verde);border-color:var(--verde);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1B3F' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-11'/%3E%3C/svg%3E")}
+@media (max-width:720px){.informes{grid-template-columns:1fr}.inf-lista{flex-direction:row;overflow-x:auto}.nav nav a span{font-size:9px}}
