@@ -25,6 +25,7 @@ se intenta con IG_ACCESS_TOKEN. Sin clave válida, Facebook se salta sin dar err
 import hashlib
 import io
 import json
+import re
 import os
 import sys
 import time
@@ -58,6 +59,15 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "Ant0r1no/citasweb-media")
 
 class IGError(Exception):
     pass
+
+
+def limpio(msg):
+    """Quita cualquier clave de acceso de un mensaje antes de guardarlo (el repositorio es público)."""
+    msg = re.sub(r"(access_token=)[^&\s'\"]+", r"\1***", str(msg))
+    for t in (TOKEN, FB_TOKEN):
+        if t:
+            msg = msg.replace(t, "***")
+    return msg
 
 
 def api(method, path, **params):
@@ -133,22 +143,27 @@ def publish(entry, uid, validate=False):
     if validate:
         return cid, "validado (contenedor listo, sin publicar)"
     mid = api("POST", f"{uid}/media_publish", creation_id=cid)["id"]
-    link = api("GET", mid, fields="permalink").get("permalink", "")
+    try:  # ya está publicada: un fallo aquí no debe provocar un reintento (saldría dos veces)
+        link = api("GET", mid, fields="permalink").get("permalink", "")
+    except (IGError, requests.RequestException):
+        link = ""
     return mid, link
 
 
 def commit_push(paths, msg):
     if not os.environ.get("GITHUB_ACTIONS"):
-        return
+        return True
     os.system('git config user.name "citasweb-bot" && git config user.email "bot@users.noreply.github.com"')
     # "git add -A" sobre la carpeta: así también se guardan archivos borrados (validar.txt)
     # sin que un archivo inexistente haga fallar todo el add (y se pierda el estado publicado).
     os.system("git add -A " + " ".join(f'"{Path(p).parent}"' for p in paths))
     os.system(f'git commit -q -m "{msg}" || true')
-    for _ in range(3):
+    for _ in range(4):
         if os.system("git pull -q --rebase origin main && git push -q origin main") == 0:
-            return
+            return True
+        os.system("git rebase --abort 2>/dev/null")
         time.sleep(5)
+    return False
 
 
 def connect():
@@ -176,7 +191,7 @@ def account():
         _, user = connect()
         return f"🟢 Conectado como @{user} ({API.split('/')[2]})"
     except (IGError, requests.RequestException) as ex:
-        return f"🔴 La clave no funciona: {str(ex)[:150]}"
+        return f"🔴 La clave no funciona: {limpio(ex)[:150]}"
 
 
 def write_status(cal, now, acc=""):
@@ -251,7 +266,7 @@ class FB:
             self.page, self.name, self.token = pages[0]["id"], pages[0]["name"], pages[0]["access_token"]
             return True
         except (IGError, requests.RequestException) as ex:
-            self.why = str(ex)[:150]
+            self.why = limpio(ex)[:150]
             return False
 
     def publish(self, entry):
@@ -280,7 +295,7 @@ def fb_due(cal, now):
         if e.get("facebook") is False or (e["when"][:10] < FB_FROM and e.get("facebook") is not True):
             continue
         if ONLY:
-            if e["id"] == ONLY:
+            if e["id"] == ONLY and e.get("status") != "hold" and e.get("fb_status") != "published":
                 out.append(e)
             continue
         if e.get("status") == "hold":
@@ -303,7 +318,7 @@ def run_facebook(cal, now, problems):
     fb = FB()
     if not fb.connect():
         return f"⚪ Facebook sin conectar: {fb.why}"
-    due = fb_due(cal, now)
+    due = fb_due(cal, now)[:1]  # como mucho una por ejecución: nunca ráfagas tras un retraso
     print(f"Facebook ({fb.name}) · {len(due)} publicación(es) por hacer")
     for e in due:
         print(f"→ FB {e['id']}")
@@ -317,7 +332,7 @@ def run_facebook(cal, now, problems):
         except (IGError, requests.RequestException) as ex:
             e["fb_tries"] = e.get("fb_tries", 0) + 1
             e["fb_status"] = "error"
-            e["fb_error"] = str(ex)[:300]
+            e["fb_error"] = limpio(ex)[:300]
             problems.append({"id": "FB " + e["id"], "when": e["when"], "error": e["fb_error"]})
             print(f"   ERROR FB: {ex}")
     n = sum(1 for e in cal if e.get("fb_status") == "published")
@@ -372,7 +387,7 @@ def refresh_stats(cal, now, limite=15):
             except IGError:
                 pass
         except (IGError, requests.RequestException) as ex:
-            print(f"   métricas {e['id']}: {ex}")
+            print(f"   métricas {e['id']}: {limpio(ex)}")
             continue
         st["ts"] = now.isoformat(timespec="minutes")
         e["stats"] = st
@@ -388,7 +403,7 @@ def main():
     due = []
     for e in cal:
         if ONLY:
-            if e["id"] == ONLY:
+            if e["id"] == ONLY and e.get("status") not in ("published", "hold"):
                 due.append(e)
             continue
         st = e.get("status", "pending")
@@ -402,6 +417,7 @@ def main():
             e["error"] = "no se publicó a tiempo (más de 12 h de retraso)"
             continue
         due.append(e)
+    due = due[:1]  # como mucho una por ejecución: nunca ráfagas tras un retraso
     print(f"{now:%Y-%m-%d %H:%M} · {len(due)} publicación(es) por hacer")
     problems = []
     if due and not DRY:
@@ -417,16 +433,22 @@ def main():
             e.update(status="published", ig_media_id=mid, permalink=link,
                      published_at=datetime.now(TZ).isoformat(timespec="minutes"))
             e.pop("error", None)
-            print(f"   publicada: {link}")
+            print(f"   publicada: {link or mid}")
+            # guardar ya: si algo falla después, no se vuelve a publicar
+            CAL.write_text(json.dumps(cal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            if not commit_push([str(CAL)], f"Publicador: {e['id']} publicada en Instagram"):
+                problems.append({"id": e["id"], "when": e["when"], "error": "publicada, pero no se pudo guardar el estado en el repositorio: revisar para que no se repita"})
         except (IGError, requests.RequestException) as ex:
             e["tries"] = e.get("tries", 0) + 1
             e["status"] = "error"
-            e["error"] = str(ex)[:300]
+            e["error"] = limpio(ex)[:300]
             problems.append(e)
             print(f"   ERROR: {ex}")
     fbline = run_facebook(cal, now, problems) if not DRY or TOKEN else ""
     if TOKEN and not DRY and not ONLY:
         try:
+            if not due:
+                connect()
             refresh_stats(cal, now)
         except Exception as ex:  # las métricas nunca deben impedir publicar
             print(f"Métricas: {ex}")
@@ -439,10 +461,12 @@ def main():
         write_status(cal, now, account() + ("  \nFacebook: " + fbline if fbline else ""))
         if vres:
             STATUS.write_text(STATUS.read_text(encoding="utf-8") + "\n## Prueba sin publicar\n\n" + vres + "\n", encoding="utf-8")
-        commit_push([str(CAL), str(STATUS), str(VALIDATE)], "Publicador Instagram: estado actualizado")
+        if not commit_push([str(CAL), str(STATUS), str(VALIDATE)], "Publicador Instagram: estado actualizado"):
+            problems.append({"id": "repositorio", "when": now.isoformat(timespec="minutes"),
+                             "error": "no se pudo guardar el estado en el repositorio"})
     if problems:
         Path(os.environ.get("RUNNER_TEMP", "/tmp"), "ig_problems.md").write_text(
-            "\n".join(f"- **{e['id']}** ({e['when']}): {e.get('error', e['status'])}" for e in problems), encoding="utf-8")
+            "\n".join(f"- **{e['id']}** ({e['when']}): {e.get('error') or e.get('status', '')}" for e in problems), encoding="utf-8")
 
 
 if __name__ == "__main__":
