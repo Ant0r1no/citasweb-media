@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 30/11/2026 18:03 (hora de Madrid)
+Última revisión: 30/11/2026 18:36 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
 Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 4
 
 En espera de activar: **3**
 
-- Pendientes: **108** · Publicadas: **4** · Con problemas: **0**
+- Pendientes: **146** · Publicadas: **4** · Con problemas: **0**
 
 ## Próximas
 
@@ -20,14 +20,14 @@ En espera de activar: **3**
 | 2026-12-05 13:30 | REELS | 2026-12-05-lucia-06 |
 | 2026-12-06 13:30 | REELS | 2026-12-06-lucia-07 |
 | 2026-12-07 13:30 | REELS | 2026-12-07-lucia-08 |
+| 2026-12-07 18:00 | REELS | 2026-12-07-blog-reducir-clientes-que-no-se-presentan |
+| 2026-12-07 18:30 | STORIES | 2026-12-07-historia-reducir-clientes-que-no-se-presentan |
 | 2026-12-08 13:30 | REELS | 2026-12-08-lucia-09 |
 | 2026-12-09 13:30 | REELS | 2026-12-09-lucia-10 |
 | 2026-12-10 13:30 | REELS | 2026-12-10-lucia-11 |
 | 2026-12-11 13:30 | REELS | 2026-12-11-lucia-12 |
 | 2026-12-12 13:30 | REELS | 2026-12-12-lucia-13 |
 | 2026-12-13 13:30 | REELS | 2026-12-13-lucia-14 |
-| 2026-12-14 13:30 | REELS | 2026-12-14-lucia-15 |
-| 2026-12-15 13:30 | REELS | 2026-12-15-lucia-16 |
 
 ## Últimas publicadas
 
