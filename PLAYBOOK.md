@@ -101,6 +101,8 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
    7. Estética y uñas (/blog/reservas-online-centros-estetica-unas)
    8. WhatsApp o agenda online (/blog/whatsapp-o-agenda-online-citas)
    9. Web propia o plataforma (/blog/web-propia-o-plataforma-de-reservas)
+   10. Botón de reservar en Instagram, Facebook y WhatsApp (/blog/boton-reservar-instagram-facebook-whatsapp) · texto en el doc «CitasWeb · Artículos del blog (diciembre)» https://claude.ai/artifact/XZ2ipH816qMn6qi3FZjHMD
+   11. Reservas online para entrenadores, pilates y yoga (/blog/reservas-online-entrenador-personal-pilates-yoga) · mismo doc
 2. **Detectar artículos publicados:** leer https://citasweb.es/sitemap.xml (con WebFetch) y compararlo con `blog/promocionados.txt`.
 3. **Promoción:** por cada artículo publicado que no esté promocionado, crear un carrusel (5-6 diapositivas) con lo mejor del artículo, terminando en "en el blog · citasweb.es/blog · enlace en la bio". Programarlo en la **primera mejor hora libre**, aunque sea en un mes posterior, sin pasar nunca de 20 al mes. Los carruseles del blog tienen **prioridad** sobre los carruseles genéricos. Después, añadir la línea correspondiente a `blog/promocionados.txt` y hacer commit.
 4. Si se acaban los borradores, avisar en el informe y proponer al dueño 3 temas nuevos.
@@ -163,3 +165,10 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
 - TikTok del 19, 22 y 29 de diciembre: se quedan con el estilo largo (decisión del dueño); no reescribirlas.
 - Informe semanal: uno solo (tarea «CitasWeb · 1», lunes 10:37), aviso solo en la app, sin correo.
 - Pendiente del dueño (no lo hacemos nosotros): borrar a mano en Metricool los borradores «Día X» ya pasados; arreglos en la web (enlaces a Instagram y TikTok, quitar «No rellenar» del formulario, unificar el correo info@citasweb.es, explicar qué pasa al acabar la prueba y qué es «Reserva una demo»).
+
+## SEO y Google
+- **Ficha de Google (Perfil de Empresa / Maps): NO.** CitasWeb trabaja solo online y Google no permite fichas a negocios sin atención presencial (riesgo de suspensión). Decisión del dueño (30/11/2026).
+- **Search Console:** con la cuenta info@citasweb.es (nunca la personal ni elgrantorino64@gmail.com). El dueño inicia sesión; Claude da de alta citasweb.es y envía https://citasweb.es/sitemap.xml. Los datos semanales, cuando estén, van en informes/seo/AAAA-MM-DD.json y se resumen en el informe del lunes.
+- **Blog:** el primer lunes de cada mes, 2 artículos nuevos para búsquedas en Google (doc de Claude Docs; el dueño los pega en su panel). Sin prometer funciones que CitasWeb no tenga (no hay clases con plazas ni bonos confirmados). Cada artículo enlaza a otros dos del blog y a la portada.
+- **Pendiente del dueño en la web:** páginas por sector, datos estructurados en la portada, perfil en directorios de software. Lista completa en el doc de artículos.
+- **Métricas de Facebook:** el publicador guarda «fb_stats» (likes, comments, views, shares) cada 6 h desde el 30/11/2026.
