@@ -140,10 +140,13 @@ def publicar_tiktok():
         try:
             pid, priv = tiktok.publicar(video, e.get("tt_caption") or e.get("caption", ""))
             _tt_actualizar(e["id"], tt_status="processing", tt_publish_id=pid, tt_privacy=priv)
-            db.actividad("tiktok", f"Subido a TikTok: {e['id']}" + (" (privado: la app de TikTok aún no está aprobada)" if priv == "SELF_ONLY" else ""))
+            db.actividad("tiktok", f"Subido a TikTok: {e['id']}" + (" (privado)" if priv == "SELF_ONLY" else ""))
             log(f"tiktok {e['id']}: subido ({priv})")
         except Exception as ex:
-            _tt_actualizar(e["id"], tt_status="error", tt_error=str(ex)[:300], tt_tries=e.get("tt_tries", 0) + 1)
+            msg = str(ex)
+            if "unaudited_client" in msg:
+                msg = "TikTok aún no ha aprobado la app: hasta entonces no deja publicar en una cuenta pública"
+            _tt_actualizar(e["id"], tt_status="error", tt_error=msg[:300], tt_tries=e.get("tt_tries", 0) + 1)
             log(f"tiktok {e['id']}: {ex}")
         break  # una subida por vuelta
 

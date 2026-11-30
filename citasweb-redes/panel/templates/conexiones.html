@@ -36,7 +36,7 @@
     {% if not tt.configurado %}<p class="sub">Falta la app de TikTok (variables TIKTOK_CLIENT_KEY y TIKTOK_CLIENT_SECRET). Claude la prepara contigo en developers.tiktok.com. En la app, la «Redirect URI» debe ser: <code>{{ tt.redirect }}</code></p>
     {% elif not tt.conectado %}<form method="post" action="{{ url_for('tiktok_conectar') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn primario">Conectar TikTok</button></form>
     {% else %}<p><span class="punto ok"></span> Conectado. Las publicaciones del calendario marcadas con TikTok se suben solas a su hora.</p>
-      <p class="sub">Mientras TikTok no apruebe la app, los vídeos se suben en privado («Solo yo»).</p>
+      <p class="sub">Importante: hasta que TikTok apruebe (audite) la app, TikTok no deja publicar por la API en cuentas públicas; los intentos aparecerán como error en Avisos.</p>
       <form method="post" action="{{ url_for('tiktok_desconectar') }}" data-confirma="¿Desconectar TikTok?"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn pequeno">Desconectar</button></form>{% endif %}
     <h2>Vídeos de reserva</h2>
     <p>{{ res.libres }} de {{ res.total }} disponibles. Si algún día se queda sin publicación, el servidor pone uno solo.</p>
