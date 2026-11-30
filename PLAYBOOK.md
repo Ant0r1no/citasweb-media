@@ -101,8 +101,23 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
    7. Estética y uñas (/blog/reservas-online-centros-estetica-unas)
    8. WhatsApp o agenda online (/blog/whatsapp-o-agenda-online-citas)
    9. Web propia o plataforma (/blog/web-propia-o-plataforma-de-reservas)
-   10. Botón de reservar en Instagram, Facebook y WhatsApp (/blog/boton-reservar-instagram-facebook-whatsapp) · texto en el doc «CitasWeb · Artículos del blog (diciembre)» https://claude.ai/artifact/XZ2ipH816qMn6qi3FZjHMD
-   11. Reservas online para entrenadores, pilates y yoga (/blog/reservas-online-entrenador-personal-pilates-yoga) · mismo doc
+   10. Botón de reservar en Instagram, Facebook y WhatsApp (/blog/boton-reservar-instagram-facebook-whatsapp) · ya en el panel como borrador (texto también en el doc https://claude.ai/artifact/XZ2ipH816qMn6qi3FZjHMD)
+   11. Reservas online para entrenadores, pilates y yoga (/blog/reservas-online-entrenador-personal-pilates-yoga) · ya en el panel como borrador
+   12. Checklist web de reservas (/blog/checklist-web-de-reservas) · ya en el panel como borrador · sale en redes el 2027-02-06
+   13. 12 mensajes de WhatsApp para citas (/blog/plantillas-whatsapp-citas) · ya en el panel como borrador · sale en redes el 2027-02-10
+   14. Agenda online para psicólogos (/blog/agenda-online-psicologos) · ya en el panel como borrador · sale en redes el 2027-02-12
+   15. Primeros 30 días con reservas online (/blog/primeros-30-dias-reservas-online) · ya en el panel como borrador · sale en redes el 2027-02-16
+   16. Clínicas veterinarias (/blog/citas-online-clinica-veterinaria) · ya en el panel como borrador · sale en redes el 2027-02-19
+   17. Cómo pedir reseñas en Google (/blog/como-pedir-resenas-google) · ya en el panel como borrador · sale en redes el 2027-02-23
+   18. Estudios de tatuaje (/blog/agenda-estudio-tatuajes) · ya en el panel como borrador · sale en redes el 2027-02-27
+   19. 7 mitos de las reservas online (/blog/mitos-reservas-online) · ya en el panel como borrador · sale en redes el 2027-03-03
+   20. Autoescuelas (/blog/cita-online-autoescuelas) · ya en el panel como borrador · sale en redes el 2027-03-05
+   21. Plantilla de política de cancelación (/blog/plantilla-politica-cancelacion-citas) · ya en el panel como borrador · sale en redes el 2027-03-09
+   22. Servicios a domicilio (/blog/agenda-servicios-a-domicilio) · ya en el panel como borrador · sale en redes el 2027-03-12
+   23. Fotos del negocio con el móvil (/blog/fotos-negocio-con-movil) · ya en el panel como borrador · sale en redes el 2027-03-16
+   24. Temporada de bodas y comuniones (/blog/agenda-temporada-bodas-comuniones) · ya en el panel como borrador · sale en redes el 2027-03-20
+   25. Glosario de las reservas online (/blog/glosario-reservas-online) · ya en el panel como borrador · sale en redes el 2027-03-24
+   26. Preguntas frecuentes sobre CitasWeb (/blog/preguntas-frecuentes-citasweb) · ya en el panel como borrador · sale en redes el 2027-03-28
 2. **Detectar artículos publicados:** leer https://citasweb.es/sitemap.xml (con WebFetch) y compararlo con `blog/promocionados.txt`.
 3. **Promoción:** por cada artículo publicado que no esté promocionado, crear un carrusel (5-6 diapositivas) con lo mejor del artículo, terminando en "en el blog · citasweb.es/blog · enlace en la bio". Programarlo en la **primera mejor hora libre**, aunque sea en un mes posterior, sin pasar nunca de 20 al mes. Los carruseles del blog tienen **prioridad** sobre los carruseles genéricos. Después, añadir la línea correspondiente a `blog/promocionados.txt` y hacer commit.
 4. Si se acaban los borradores, avisar en el informe y proponer al dueño 3 temas nuevos.
@@ -172,3 +187,8 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
 - **Blog:** el primer lunes de cada mes, 2 artículos nuevos para búsquedas en Google (doc de Claude Docs; el dueño los pega en su panel). Sin prometer funciones que CitasWeb no tenga (no hay clases con plazas ni bonos confirmados). Cada artículo enlaza a otros dos del blog y a la portada.
 - **Pendiente del dueño en la web:** páginas por sector, datos estructurados en la portada, perfil en directorios de software. Lista completa en el doc de artículos.
 - **Métricas de Facebook:** el publicador guarda «fb_stats» (likes, comments, views, shares) cada 6 h desde el 30/11/2026.
+
+## Artículos 12-26 coordinados con redes (30/11/2026)
+- Los 15 artículos están en el panel de citasweb.es como **borradores** (con portada) y su texto en `blog/borradores/`. Los publica el dueño. Ritmo propuesto: 2 por semana; cualquiera puede publicarse antes de su fecha.
+- Cada uno tiene ya su vídeo-carrusel en `posts/AAAA-MM-DD-blog-<slug>/`, programado en Instagram/Facebook en un hueco libre de febrero-marzo, con el enlace directo al artículo. Están en `blog/promocionados.txt` como «programado», así que la promoción automática no los repite.
+- **Control obligatorio:** 3 días antes de cada fecha de redes, comprobar en https://citasweb.es/sitemap.xml que el artículo está publicado. Si no lo está, avisarlo en el informe del lunes como lo primero que hay que hacer («publica X antes del día Y»). Si llega el día y sigue sin publicar, poner la entrada en "hold" y moverla al siguiente hueco libre después de publicarse.

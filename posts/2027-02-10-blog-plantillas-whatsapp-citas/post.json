@@ -1,0 +1,35 @@
+{
+ "sector": "peluqueria",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PLANTILLAS",
+   "title": "*12 mensajes* de WhatsApp para tus citas",
+   "sub": "Cópialos y guárdalos como respuestas rápidas."
+  },
+  {
+   "type": "chat",
+   "title": "Para *confirmar*",
+   "msg": "¡Hola, Ana! Te confirmo tu cita el jueves a las 17:00. ¡Te esperamos!",
+   "time": "Ejemplo"
+  },
+  {
+   "type": "chat",
+   "title": "Para *recordar*",
+   "msg": "Te recuerdo tu cita de mañana a las 10:00. Si no puedes venir, avísame y le doy el hueco a otra persona.",
+   "time": "Ejemplo"
+  },
+  {
+   "type": "chat",
+   "title": "Para *llenar un hueco*",
+   "msg": "¡Se me ha quedado libre hoy a las 18:00! Si te viene bien, es tuyo.",
+   "time": "Ejemplo"
+  },
+  {
+   "type": "cta",
+   "title": "Los 12, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "PELU"
+  }
+ ]
+}

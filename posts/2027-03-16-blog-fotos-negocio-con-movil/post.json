@@ -1,0 +1,35 @@
+{
+ "sector": "restaurante",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "GUÍA RÁPIDA",
+   "title": "Fotos de tu negocio *con el móvil*",
+   "sub": "Sin fotógrafo."
+  },
+  {
+   "type": "item",
+   "n": "☀️",
+   "title": "Luz *natural*",
+   "body": "Junto a una ventana y sin flash."
+  },
+  {
+   "type": "item",
+   "n": "🧹",
+   "title": "Ordena *antes*",
+   "body": "Lo que en persona no ves, en una foto salta a la vista."
+  },
+  {
+   "type": "item",
+   "n": "📐",
+   "title": "Cuadrícula y *móvil recto*",
+   "body": "Y acércate tú en vez de usar el zoom."
+  },
+  {
+   "type": "cta",
+   "title": "Qué fotografiar, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}

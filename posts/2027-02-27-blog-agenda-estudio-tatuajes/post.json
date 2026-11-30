@@ -1,0 +1,35 @@
+{
+ "sector": "barberia",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ESTUDIOS DE TATUAJE",
+   "title": "Consultas, sesiones largas y *menos DM*",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "Cada cita, *su servicio*",
+   "body": "Consulta de diseño, sesión corta, sesión larga, retoque."
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "Primero *la consulta*",
+   "body": "Luego tú das la sesión. Nadie bloquea un día sin hablar antes."
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "Enlace en *la bio*",
+   "body": "«Consultas y citas aquí». Menos mensajes, más dibujo."
+  },
+  {
+   "type": "cta",
+   "title": "La guía completa, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "TATTOO"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "sector": "general",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PREGUNTAS FRECUENTES",
+   "title": "CitasWeb: *precios, prueba y cómo empezar*",
+   "sub": ""
+  },
+  {
+   "type": "stat",
+   "big": "15 días",
+   "title": "De prueba *gratis*",
+   "body": "Sin tarjeta."
+  },
+  {
+   "type": "stat",
+   "big": "24-48 h",
+   "title": "Y la tienes *lista*",
+   "body": "Configurada con tus servicios."
+  },
+  {
+   "type": "item",
+   "n": "€",
+   "title": "Desde *50 €/mes + IVA*",
+   "body": "Sin comisiones y sin permanencia."
+  },
+  {
+   "type": "cta",
+   "title": "Todas las respuestas, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}

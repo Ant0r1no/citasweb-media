@@ -1,0 +1,35 @@
+{
+ "sector": "peluqueria",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TEMPORADA ALTA",
+   "title": "Bodas y comuniones: *la agenda bajo control*",
+   "sub": "Mejor organizarse en marzo."
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "Servicios *de evento*",
+   "body": "Prueba, peinado del día, acompañantes, arreglo infantil."
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "Pruebas, *cuanto antes*",
+   "body": "Son las que más se acumulan."
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "Sábados *con límite*",
+   "body": "Mejor hacer bien seis que mal diez."
+  },
+  {
+   "type": "cta",
+   "title": "Las 7 claves, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "PELU"
+  }
+ ]
+}

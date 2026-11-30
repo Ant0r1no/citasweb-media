@@ -1,0 +1,41 @@
+{
+ "sector": "general",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CHECKLIST",
+   "title": "*10 cosas* que debe tener tu web de reservas",
+   "sub": "Guárdalo antes de elegir una."
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "Se reserva en *menos de un minuto*",
+   "body": "Desde el móvil, sin crear cuentas ni descargar apps."
+  },
+  {
+   "type": "item",
+   "n": "4",
+   "title": "Recordatorios *automáticos*",
+   "body": "Menos olvidos y huecos libres a tiempo."
+  },
+  {
+   "type": "item",
+   "n": "8",
+   "title": "Tu web, *con tu nombre*",
+   "body": "Que el cliente te vea solo a ti."
+  },
+  {
+   "type": "item",
+   "n": "9",
+   "title": "Sin *comisiones* por reserva",
+   "body": "Una cuota fija sale más barata a final de año."
+  },
+  {
+   "type": "cta",
+   "title": "Los 10 puntos, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}

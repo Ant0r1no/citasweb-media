@@ -1,0 +1,35 @@
+{
+ "sector": "estetica",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PLANTILLA",
+   "title": "Tu *política de cancelación*, lista para copiar",
+   "sub": ""
+  },
+  {
+   "type": "stat",
+   "big": "24 h",
+   "title": "El plazo *más habitual*",
+   "body": "Para cancelar o cambiar sin coste."
+  },
+  {
+   "type": "item",
+   "n": "✍️",
+   "title": "Con *buen tono*",
+   "body": "«Para poder atender a todos» funciona mejor que «se penalizará»."
+  },
+  {
+   "type": "item",
+   "n": "🔁",
+   "title": "Cancelar, *fácil*",
+   "body": "Si avisar es fácil, la gente avisa."
+  },
+  {
+   "type": "cta",
+   "title": "La plantilla, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "BEAUTY"
+  }
+ ]
+}

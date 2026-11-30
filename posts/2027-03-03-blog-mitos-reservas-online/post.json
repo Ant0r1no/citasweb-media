@@ -1,0 +1,35 @@
+{
+ "sector": "dental",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "MITOS Y REALIDADES",
+   "title": "*7 mitos* que frenan las reservas online",
+   "sub": ""
+  },
+  {
+   "type": "chat",
+   "title": "Mito *n.º 1*",
+   "msg": "«Mis clientes son mayores, no van a reservar online»",
+   "time": "Realidad: quien prefiera llamar, seguirá llamando"
+  },
+  {
+   "type": "chat",
+   "title": "Mito *n.º 2*",
+   "msg": "«Es caro»",
+   "time": "Realidad: con evitar dos o tres huecos vacíos al mes, se paga"
+  },
+  {
+   "type": "chat",
+   "title": "Mito *n.º 3*",
+   "msg": "«Perderé el trato personal»",
+   "time": "Realidad: ganas tiempo para el cliente que tienes delante"
+  },
+  {
+   "type": "cta",
+   "title": "Los 7, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}

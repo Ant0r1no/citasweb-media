@@ -1,0 +1,35 @@
+{
+ "sector": "limpieza",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "A DOMICILIO",
+   "title": "Citas y rutas *sin volverte loco*",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "Suma *el desplazamiento*",
+   "body": "45 min de servicio + 15 de coche = cita de una hora."
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "Días *por zonas*",
+   "body": "Lunes norte, martes centro… y el cliente elige su día."
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "Nada de *coger el móvil conduciendo*",
+   "body": "El enlace contesta por ti."
+  },
+  {
+   "type": "cta",
+   "title": "La guía completa, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "SERVICIOS"
+  }
+ ]
+}

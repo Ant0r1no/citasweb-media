@@ -166,5 +166,125 @@
   "barra": "line",
   "musica": "funk",
   "semilla": 151
+ },
+ "2027-02-06-blog-checklist-web-de-reservas": {
+  "transicion": "zoom",
+  "texto": "up",
+  "fondo": "plain",
+  "barra": "seg",
+  "musica": "lofi",
+  "semilla": 158
+ },
+ "2027-02-10-blog-plantillas-whatsapp-citas": {
+  "transicion": "rise",
+  "texto": "blur",
+  "fondo": "grid",
+  "barra": "dots",
+  "musica": "disco",
+  "semilla": 165
+ },
+ "2027-02-12-blog-agenda-online-psicologos": {
+  "transicion": "flip",
+  "texto": "scale",
+  "fondo": "stripes",
+  "barra": "line",
+  "musica": "chill",
+  "semilla": 172
+ },
+ "2027-02-16-blog-primeros-30-dias-reservas-online": {
+  "transicion": "wipe",
+  "texto": "left",
+  "fondo": "rings",
+  "barra": "seg",
+  "musica": "pop",
+  "semilla": 179
+ },
+ "2027-02-19-blog-citas-online-clinica-veterinaria": {
+  "transicion": "slide",
+  "texto": "up",
+  "fondo": "dots",
+  "barra": "dots",
+  "musica": "house",
+  "semilla": 186
+ },
+ "2027-02-23-blog-como-pedir-resenas-google": {
+  "transicion": "zoom",
+  "texto": "blur",
+  "fondo": "plain",
+  "barra": "line",
+  "musica": "funk",
+  "semilla": 193
+ },
+ "2027-02-27-blog-agenda-estudio-tatuajes": {
+  "transicion": "rise",
+  "texto": "scale",
+  "fondo": "grid",
+  "barra": "seg",
+  "musica": "lofi",
+  "semilla": 200
+ },
+ "2027-03-03-blog-mitos-reservas-online": {
+  "transicion": "flip",
+  "texto": "left",
+  "fondo": "stripes",
+  "barra": "dots",
+  "musica": "disco",
+  "semilla": 207
+ },
+ "2027-03-05-blog-cita-online-autoescuelas": {
+  "transicion": "wipe",
+  "texto": "up",
+  "fondo": "rings",
+  "barra": "line",
+  "musica": "chill",
+  "semilla": 214
+ },
+ "2027-03-09-blog-plantilla-politica-cancelacion-citas": {
+  "transicion": "slide",
+  "texto": "blur",
+  "fondo": "dots",
+  "barra": "seg",
+  "musica": "pop",
+  "semilla": 221
+ },
+ "2027-03-12-blog-agenda-servicios-a-domicilio": {
+  "transicion": "zoom",
+  "texto": "scale",
+  "fondo": "plain",
+  "barra": "dots",
+  "musica": "house",
+  "semilla": 228
+ },
+ "2027-03-16-blog-fotos-negocio-con-movil": {
+  "transicion": "rise",
+  "texto": "left",
+  "fondo": "grid",
+  "barra": "line",
+  "musica": "funk",
+  "semilla": 235
+ },
+ "2027-03-20-blog-agenda-temporada-bodas-comuniones": {
+  "transicion": "flip",
+  "texto": "up",
+  "fondo": "stripes",
+  "barra": "seg",
+  "musica": "lofi",
+  "semilla": 242
+ },
+ "2027-03-24-blog-glosario-reservas-online": {
+  "transicion": "wipe",
+  "texto": "blur",
+  "fondo": "rings",
+  "barra": "dots",
+  "musica": "disco",
+  "semilla": 249
+ },
+ "2027-03-28-blog-preguntas-frecuentes-citasweb": {
+  "transicion": "slide",
+  "texto": "scale",
+  "fondo": "dots",
+  "barra": "line",
+  "musica": "chill",
+  "semilla": 256
  }
 }

@@ -1,0 +1,35 @@
+{
+ "sector": "general",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PSICÓLOGOS",
+   "title": "Tu consulta, *con calma* y sin teléfono",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "Tus pacientes *eligen hueco* sin llamar",
+   "body": "Desde el móvil, a cualquier hora."
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "Recordatorios *discretos*",
+   "body": "Solo día, hora y lugar."
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "Pide *solo lo necesario*",
+   "body": "Nombre, teléfono y correo. El resto, en sesión."
+  },
+  {
+   "type": "cta",
+   "title": "La guía completa, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}

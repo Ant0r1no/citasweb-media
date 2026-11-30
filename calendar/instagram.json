@@ -1010,6 +1010,21 @@
   "status": "pending"
  },
  {
+  "id": "2027-02-06-blog-checklist-web-de-reservas",
+  "when": "2027-02-06T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-06-blog-checklist-web-de-reservas/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-06-blog-checklist-web-de-reservas/cover.jpg",
+  "caption": "¿Vas a elegir web de reservas? Antes, pasa esta checklist ✅\n\nTe dejamos 4 de los 10 puntos. La lista completa, para comparar opciones en diez minutos, está en nuestro blog.\n\n💬 Comenta \"CITA\" y te enseño cómo funciona\n👉 https://citasweb.es/blog/checklist-web-de-reservas\n\n#reservasonline #agendaonline #negociolocal #autonomos #emprendedores",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "checklist-web-de-reservas"
+ },
+ {
   "id": "2027-02-08-tipos-3-planton-profesional",
   "when": "2027-02-08T18:00",
   "type": "REELS",
@@ -1035,6 +1050,21 @@
   "status": "pending"
  },
  {
+  "id": "2027-02-10-blog-plantillas-whatsapp-citas",
+  "when": "2027-02-10T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-10-blog-plantillas-whatsapp-citas/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-10-blog-plantillas-whatsapp-citas/cover.jpg",
+  "caption": "¿Escribes el mismo WhatsApp veinte veces al día? 💬\n\nEn el blog tienes 12 mensajes listos para copiar: confirmar, recordar, cambiar citas y responder fuera de horario.\n\n💬 Comenta \"PELU\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/blog/plantillas-whatsapp-citas\n\n#peluqueria #whatsappbusiness #salondebelleza #reservasonline #autonomos",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "plantillas-whatsapp-citas"
+ },
+ {
   "id": "2027-02-11-tipos-4-el-de-las-2347",
   "when": "2027-02-11T18:00",
   "type": "REELS",
@@ -1045,6 +1075,21 @@
   "caption": "Tipos de clientes #4: el de las 23:47 🌙📱\n\n«Holaa, ¿tienes hueco mañana?» ¿A qué hora te llegó el último? 👇\n\n💬 Comenta \"CITA\" y te enseño cómo desconectar de verdad\n👉 https://citasweb.es/\n\n#estetica #uñas #barberia #peluqueria #reservasonline",
   "ai": false,
   "status": "pending"
+ },
+ {
+  "id": "2027-02-12-blog-agenda-online-psicologos",
+  "when": "2027-02-12T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-12-blog-agenda-online-psicologos/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-12-blog-agenda-online-psicologos/cover.jpg",
+  "caption": "En sesión no se coge el teléfono 🧠\n\nCómo organizar las citas de tu consulta de psicología con calma y discreción: lo tienes en nuestro blog.\n\n💬 Comenta \"CITA\" y te enseño cómo funciona\n👉 https://citasweb.es/blog/agenda-online-psicologos\n\n#psicologo #psicologia #consultadepsicologia #agendaonline #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "agenda-online-psicologos"
  },
  {
   "id": "2027-02-13-mc399800105",
@@ -1072,6 +1117,21 @@
   "status": "pending"
  },
  {
+  "id": "2027-02-16-blog-primeros-30-dias-reservas-online",
+  "when": "2027-02-16T18:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-16-blog-primeros-30-dias-reservas-online/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-16-blog-primeros-30-dias-reservas-online/cover.jpg",
+  "caption": "¿Te da vértigo pasar a las reservas online? 📅\n\nHazlo en cuatro semanas, sin prisa. El plan completo, semana a semana, está en nuestro blog.\n\n💬 Comenta \"CITA\" y te enseño cómo funciona\n👉 https://citasweb.es/blog/primeros-30-dias-reservas-online\n\n#reservasonline #agendaonline #pequeñonegocio #autonomos #emprendedores",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "primeros-30-dias-reservas-online"
+ },
+ {
   "id": "2027-02-17-mc399800240",
   "when": "2027-02-17T18:00",
   "type": "REELS",
@@ -1095,6 +1155,21 @@
   "caption": "Mito #2: «Eso es para negocios grandes» 🏢\n\nSi trabajas solo, lo necesitas más que nadie: es como tener recepción 24 h, sin sueldo. ¿Trabajas solo o con equipo? 👇\n\n💬 Comenta \"CITA\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#autonomos #emprendedores #barberia #estetica #agendaonline",
   "ai": false,
   "status": "pending"
+ },
+ {
+  "id": "2027-02-19-blog-citas-online-clinica-veterinaria",
+  "when": "2027-02-19T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-19-blog-citas-online-clinica-veterinaria/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-19-blog-citas-online-clinica-veterinaria/cover.jpg",
+  "caption": "El teléfono suena justo cuando hay un perro nervioso en la mesa 🐶\n\nCómo organizar vacunas, revisiones y consultas con cita previa online: te lo contamos en el blog.\n\n💬 Comenta \"VET\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/blog/citas-online-clinica-veterinaria\n\n#veterinaria #clinicaveterinaria #veterinario #agendaonline #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "citas-online-clinica-veterinaria"
  },
  {
   "id": "2027-02-21-mc443249961",
@@ -1122,6 +1197,21 @@
   "status": "pending"
  },
  {
+  "id": "2027-02-23-blog-como-pedir-resenas-google",
+  "when": "2027-02-23T18:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-23-blog-como-pedir-resenas-google/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-23-blog-como-pedir-resenas-google/cover.jpg",
+  "caption": "Las reseñas de Google son lo primero que mira quien no te conoce ⭐\n\nCuándo pedirlas, qué decir, cómo responderlas y lo que nunca debes hacer: en nuestro blog.\n\n💬 Comenta \"BEAUTY\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/blog/como-pedir-resenas-google\n\n#reseñasgoogle #negociolocal #centrodeestetica #marketinglocal #autonomos",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "como-pedir-resenas-google"
+ },
+ {
   "id": "2027-02-25-mitos-4-caro-y-complicado",
   "when": "2027-02-25T18:00",
   "type": "REELS",
@@ -1145,6 +1235,21 @@
   "ai": true,
   "metricool_id": 443249989,
   "status": "pending"
+ },
+ {
+  "id": "2027-02-27-blog-agenda-estudio-tatuajes",
+  "when": "2027-02-27T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-27-blog-agenda-estudio-tatuajes/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-27-blog-agenda-estudio-tatuajes/cover.jpg",
+  "caption": "¿Más tiempo contestando DM que dibujando? 🖋️\n\nCómo organizar consultas de diseño, sesiones largas y retoques en tu estudio: lo tienes en el blog.\n\n💬 Comenta \"TATTOO\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/blog/agenda-estudio-tatuajes\n\n#tatuajes #tatuador #estudiodetatuajes #tattoo #agendaonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "agenda-estudio-tatuajes"
  },
  {
   "id": "2027-03-01-errores-1-contestar-tarde",
@@ -1172,6 +1277,21 @@
   "status": "pending"
  },
  {
+  "id": "2027-03-03-blog-mitos-reservas-online",
+  "when": "2027-03-03T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-03-blog-mitos-reservas-online/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-03-blog-mitos-reservas-online/cover.jpg",
+  "caption": "«Mis clientes son mayores», «es caro», «perderé el trato personal»… 🤔\n\nRepasamos los 7 mitos que más frenan a los negocios y lo que pasa de verdad. En el blog.\n\n💬 Comenta \"CITA\" y te enseño cómo funciona\n👉 https://citasweb.es/blog/mitos-reservas-online\n\n#reservasonline #agendaonline #negociolocal #autonomos #pymes",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "mitos-reservas-online"
+ },
+ {
   "id": "2027-03-04-errores-2-sin-recordatorios",
   "when": "2027-03-04T18:00",
   "type": "REELS",
@@ -1182,6 +1302,21 @@
   "caption": "Error #2 que te cuesta clientes: no mandar recordatorios 🔔\n\nNo es mala fe, es que se les olvida. ¿Cuántos olvidos tuviste este mes? 👇\n\n💬 Comenta \"CITA\" y te enseño los recordatorios automáticos\n👉 https://citasweb.es/\n\n#peluqueria #estetica #fisioterapia #autonomos #agendaonline",
   "ai": false,
   "status": "pending"
+ },
+ {
+  "id": "2027-03-05-blog-cita-online-autoescuelas",
+  "when": "2027-03-05T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-05-blog-cita-online-autoescuelas/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-05-blog-cita-online-autoescuelas/cover.jpg",
+  "caption": "Cuadrar clases prácticas es un puzle diario 🧩\n\nCómo organizarlas con reservas online en tu autoescuela, profesor por profesor: te lo contamos en el blog.\n\n💬 Comenta \"CITA\" y te enseño cómo funciona\n👉 https://citasweb.es/blog/cita-online-autoescuelas\n\n#autoescuela #carnetdeconducir #profesordeautoescuela #agendaonline #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "cita-online-autoescuelas"
  },
  {
   "id": "2027-03-06-mc443250038",
@@ -1209,6 +1344,21 @@
   "status": "pending"
  },
  {
+  "id": "2027-03-09-blog-plantilla-politica-cancelacion-citas",
+  "when": "2027-03-09T18:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-09-blog-plantilla-politica-cancelacion-citas/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-09-blog-plantilla-politica-cancelacion-citas/cover.jpg",
+  "caption": "Un plantón es una hora de trabajo que no vuelve ⏳\n\nTe dejamos en el blog una plantilla de política de cancelación para adaptar a tu negocio, y cómo comunicarla sin incomodar.\n\n💬 Comenta \"BEAUTY\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/blog/plantilla-politica-cancelacion-citas\n\n#centrodeestetica #peluqueria #negociolocal #autonomos #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "plantilla-politica-cancelacion-citas"
+ },
+ {
   "id": "2027-03-10-mc443250056",
   "when": "2027-03-10T10:00",
   "type": "REELS",
@@ -1232,6 +1382,21 @@
   "caption": "Error #4 que te cuesta clientes: esconder tus precios 💶\n\nSi tienen que preguntar, muchos ni preguntan: se van. ¿Tienes tus precios a la vista? 👇\n\n💬 Comenta \"CITA\" y te enseño cómo mostrarlos\n👉 https://citasweb.es/\n\n#peluqueria #estetica #autonomos #reservasonline #agendaonline",
   "ai": false,
   "status": "pending"
+ },
+ {
+  "id": "2027-03-12-blog-agenda-servicios-a-domicilio",
+  "when": "2027-03-12T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-12-blog-agenda-servicios-a-domicilio/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-12-blog-agenda-servicios-a-domicilio/cover.jpg",
+  "caption": "Si trabajas a domicilio, medio día se te puede ir en el coche 🚐\n\nCómo organizar citas y rutas con una agenda online: lo tienes en nuestro blog.\n\n💬 Comenta \"SERVICIOS\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/blog/agenda-servicios-a-domicilio\n\n#serviciosadomicilio #autonomos #limpiezaadomicilio #agendaonline #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "agenda-servicios-a-domicilio"
  },
  {
   "id": "2027-03-14-mc443010338",
@@ -1259,6 +1424,21 @@
   "status": "pending"
  },
  {
+  "id": "2027-03-16-blog-fotos-negocio-con-movil",
+  "when": "2027-03-16T18:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-16-blog-fotos-negocio-con-movil/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-16-blog-fotos-negocio-con-movil/cover.jpg",
+  "caption": "Antes de reservar, la gente mira 📸\n\nTrucos para hacer buenas fotos de tu negocio con el móvil, para tu web y tus redes: en el blog.\n\n💬 Comenta \"CITA\" y te enseño cómo funciona\n👉 https://citasweb.es/blog/fotos-negocio-con-movil\n\n#fotografiaconmovil #negociolocal #marketinglocal #instagramparanegocios #autonomos",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "fotos-negocio-con-movil"
+ },
+ {
   "id": "2027-03-18-antes-2-domingos",
   "when": "2027-03-18T18:00",
   "type": "REELS",
@@ -1282,6 +1462,21 @@
   "ai": true,
   "metricool_id": 443250965,
   "status": "pending"
+ },
+ {
+  "id": "2027-03-20-blog-agenda-temporada-bodas-comuniones",
+  "when": "2027-03-20T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-20-blog-agenda-temporada-bodas-comuniones/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-20-blog-agenda-temporada-bodas-comuniones/cover.jpg",
+  "caption": "Llega la temporada de bodas y comuniones 💐\n\nCómo preparar la agenda de tu peluquería o centro de estética para no colapsar en mayo y junio: te lo contamos en el blog.\n\n💬 Comenta \"PELU\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/blog/agenda-temporada-bodas-comuniones\n\n#peluqueria #novias #comuniones #peinadosdenovia #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "agenda-temporada-bodas-comuniones"
  },
  {
   "id": "2027-03-22-antes-3-plantones",
@@ -1309,6 +1504,21 @@
   "status": "pending"
  },
  {
+  "id": "2027-03-24-blog-glosario-reservas-online",
+  "when": "2027-03-24T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-24-blog-glosario-reservas-online/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-24-blog-glosario-reservas-online/cover.jpg",
+  "caption": "Dominio, SSL, SEO local, no-show… ¿te suenan a chino? 🤯\n\nLas explicamos con palabras sencillas en nuestro blog.\n\n💬 Comenta \"CITA\" y te enseño cómo funciona\n👉 https://citasweb.es/blog/glosario-reservas-online\n\n#negociolocal #webparanegocios #seolocal #autonomos #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "glosario-reservas-online"
+ },
+ {
   "id": "2027-03-25-antes-4-imagen",
   "when": "2027-03-25T18:00",
   "type": "REELS",
@@ -1332,5 +1542,20 @@
   "ai": true,
   "metricool_id": 443250991,
   "status": "pending"
+ },
+ {
+  "id": "2027-03-28-blog-preguntas-frecuentes-citasweb",
+  "when": "2027-03-28T11:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-28-blog-preguntas-frecuentes-citasweb/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-03-28-blog-preguntas-frecuentes-citasweb/cover.jpg",
+  "caption": "¿Dudas antes de empezar con CitasWeb? 🙋\n\nPrecios, prueba gratis, permanencia, dominio propio… Reunimos todas las respuestas en nuestro blog.\n\n💬 Comenta \"CITA\" y te enseño cómo funciona\n👉 https://citasweb.es/blog/preguntas-frecuentes-citasweb\n\n#reservasonline #agendaonline #negociolocal #autonomos #emprendedores",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "blog",
+  "blog_slug": "preguntas-frecuentes-citasweb"
  }
 ]

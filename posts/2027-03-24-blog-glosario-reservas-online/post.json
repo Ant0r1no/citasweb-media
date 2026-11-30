@@ -1,0 +1,35 @@
+{
+ "sector": "fisio",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "GLOSARIO",
+   "title": "*15 palabras* de las reservas online, explicadas",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "🌐",
+   "title": "*Dominio*",
+   "body": "La dirección de tu web: tunegocio.es"
+  },
+  {
+   "type": "item",
+   "n": "🔒",
+   "title": "*SSL o https*",
+   "body": "El candado: la conexión es segura."
+  },
+  {
+   "type": "item",
+   "n": "📍",
+   "title": "*SEO local*",
+   "body": "Salir cuando buscan «peluquería en mi barrio»."
+  },
+  {
+   "type": "cta",
+   "title": "Las 15, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}

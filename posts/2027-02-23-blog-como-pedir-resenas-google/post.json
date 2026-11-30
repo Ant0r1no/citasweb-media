@@ -1,0 +1,35 @@
+{
+ "sector": "estetica",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "GUÍA PRÁCTICA",
+   "title": "Cómo pedir *reseñas en Google* sin ser pesado",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": "⏱",
+   "title": "Pídela *al terminar*",
+   "body": "Cuando el cliente está contento, no una semana después."
+  },
+  {
+   "type": "item",
+   "n": "🔗",
+   "title": "Pónselo *fácil*",
+   "body": "Enlace directo por WhatsApp o un QR en el mostrador."
+  },
+  {
+   "type": "item",
+   "n": "🚫",
+   "title": "Nunca *a cambio de algo*",
+   "body": "Ni descuentos ni sorteos: va contra las normas de Google."
+  },
+  {
+   "type": "cta",
+   "title": "Qué decir y cómo responder, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "BEAUTY"
+  }
+ ]
+}

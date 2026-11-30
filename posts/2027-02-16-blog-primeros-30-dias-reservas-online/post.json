@@ -1,0 +1,41 @@
+{
+ "sector": "fitness",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PLAN DE 30 DÍAS",
+   "title": "Tus *primeros 30 días* con reservas online",
+   "sub": "Sin agobios, semana a semana."
+  },
+  {
+   "type": "item",
+   "n": "S1",
+   "title": "Prepara *la base*",
+   "body": "Servicios con su duración real y tu horario."
+  },
+  {
+   "type": "item",
+   "n": "S2",
+   "title": "Empieza con *tus fijos*",
+   "body": "Pásales el enlace a 10 o 15 clientes de confianza."
+  },
+  {
+   "type": "item",
+   "n": "S3",
+   "title": "Hazlo *visible*",
+   "body": "Instagram, Facebook, WhatsApp y un QR en el mostrador."
+  },
+  {
+   "type": "item",
+   "n": "S4",
+   "title": "Ajusta y *mide*",
+   "body": "Cuántas entran online y qué servicios se alargan."
+  },
+  {
+   "type": "cta",
+   "title": "El plan entero, *en el blog*",
+   "body": "citasweb.es/blog · enlace en la bio",
+   "word": "CITA"
+  }
+ ]
+}
