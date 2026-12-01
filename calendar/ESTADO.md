@@ -1,19 +1,18 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 01/12/2026 11:03 (hora de Madrid)
+Última revisión: 01/12/2026 13:33 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 4
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 5
 
 En espera de activar: **3**
 
-- Pendientes: **146** · Publicadas: **4** · Con problemas: **0**
+- Pendientes: **145** · Publicadas: **5** · Con problemas: **0**
 
 ## Próximas
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-01 13:30 | REELS | 2026-12-01-lucia-02 |
 | 2026-12-02 13:30 | REELS | 2026-12-02-lucia-03 |
 | 2026-12-03 13:30 | REELS | 2026-12-03-lucia-04 |
 | 2026-12-04 13:30 | REELS | 2026-12-04-lucia-05 |
@@ -28,11 +27,13 @@ En espera de activar: **3**
 | 2026-12-11 13:30 | REELS | 2026-12-11-lucia-12 |
 | 2026-12-12 13:30 | REELS | 2026-12-12-lucia-13 |
 | 2026-12-13 13:30 | REELS | 2026-12-13-lucia-14 |
+| 2026-12-14 13:30 | REELS | 2026-12-14-lucia-15 |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-01 13:34 | 2026-12-01-lucia-02 | https://www.instagram.com/reel/DgZ_UuJyiUB/ |
 | 2026-11-30 13:34 | 2026-11-30-lucia-01 | https://www.instagram.com/reel/DgXajR_RuQ1/ |
 | 2026-11-29 11:04 | 2026-11-29-pelu-domingo-libre | https://www.instagram.com/reel/DgUkjpoKw_l/ |
 | 2026-11-28 11:13 | 2026-11-28-barber-whatsapp-noche | https://www.instagram.com/reel/DgSA4P4or50/ |
