@@ -209,6 +209,76 @@
       "sector": "asociación del sector",
       "url": "https://www.instagram.com/asociacionanaes/",
       "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Instituto Dental Alicante",
+      "ciudad": "Alicante",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/insdentalalicante/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Clínica Dentali Alicante",
+      "ciudad": "Alicante",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/clinicadentalialicante/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Odontocenter Alicante",
+      "ciudad": "Alicante",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/odontocenteralicante/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Clínica Dental Esteve",
+      "ciudad": "Alicante",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/clinicaesteve/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Inter Auto (taller mecánico)",
+      "ciudad": "Granada",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/interautoandalucia/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Totalcar Granada",
+      "ciudad": "Granada",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/totalcargranada/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Moto Check Granada",
+      "ciudad": "Granada",
+      "sector": "taller de motos",
+      "url": "https://www.instagram.com/moto_check_granada/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Talleres MX Yafi",
+      "ciudad": "Granada",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/talleresmxyafi/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Cámara de Comercio de Granada",
+      "ciudad": "Granada",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaracomerciogranada/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Cámara Alicante",
+      "ciudad": "Alicante",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaralicante/",
+      "fecha": "2026-12-01"
     }
   ],
   "facebook": [
@@ -421,6 +491,76 @@
       "sector": "asociación de comercio",
       "url": "https://www.facebook.com/Avadeco.Valladolid/",
       "fecha": "2026-11-30"
+    },
+    {
+      "nombre": "Clínica Dental OdontoAlicante",
+      "ciudad": "Alicante",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/OdontoAlicante/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Clínica Dental Esteve",
+      "ciudad": "Alicante",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/clinicadental.esteve/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Clínica Dental Ugedo y Chaves",
+      "ciudad": "Alicante",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/ClinicadentalUC/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Dueline Clínica Dental",
+      "ciudad": "Alicante",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/duelinealicante/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Inter Auto Andalucía",
+      "ciudad": "Granada",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/TallerInterAutoAndalucia/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Talleres Alonso",
+      "ciudad": "Granada",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/talleresalonsogranada/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Talleres Salcedo (Bosch Car Service)",
+      "ciudad": "Granada",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/TalleresSalcedo/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Taller Mecánico Autosport Torrenueva Costa",
+      "ciudad": "Torrenueva Costa (Granada)",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/p/Taller-Mec%C3%A1nico-Autosport-Torrenueva-Costa-100066448931882/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Cámara Alicante",
+      "ciudad": "Alicante",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/Camaralicante/",
+      "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "FACPYME (Federación Alicantina de Comercio de la Pyme)",
+      "ciudad": "Alicante",
+      "sector": "asociación de comercio",
+      "url": "https://www.facebook.com/FACPYME/",
+      "fecha": "2026-12-01"
     }
   ]
 }
