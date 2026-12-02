@@ -279,6 +279,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.instagram.com/camaralicante/",
       "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "Peluquería M&A",
+      "ciudad": "Pamplona",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/peluqueria.m.a.pamplona/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Joana Pompadour Salon (pelo rizado)",
+      "ciudad": "Pamplona",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/joanapompadoursalon/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Zhoe Peluquería",
+      "ciudad": "Pamplona",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/zhoepeluqueria/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Anna Beauty Peluquería",
+      "ciudad": "Pamplona",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/anna.pelu.pamplona/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "9,8 Gravity Coruña",
+      "ciudad": "A Coruña",
+      "sector": "centro de entrenamiento",
+      "url": "https://www.instagram.com/98gravitycoruna/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Bike & Fit Coruña",
+      "ciudad": "A Coruña",
+      "sector": "centro de entrenamiento",
+      "url": "https://www.instagram.com/bikeandfitcoruna/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "MLS Diaphoros A Coruña",
+      "ciudad": "A Coruña",
+      "sector": "entrenamiento personal",
+      "url": "https://www.instagram.com/mlsdcoruna/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Coruña Fitness",
+      "ciudad": "A Coruña",
+      "sector": "centro de fitness",
+      "url": "https://www.instagram.com/corufitness/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Comerciantes de Navarra",
+      "ciudad": "Navarra",
+      "sector": "asociación de comercio",
+      "url": "https://www.instagram.com/comerciantesdenavarra/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "AJE Navarra (Jóvenes Empresarios)",
+      "ciudad": "Navarra",
+      "sector": "asociación de empresarios",
+      "url": "https://www.instagram.com/ajenavarra/",
+      "fecha": "2026-12-02"
     }
   ],
   "facebook": [
@@ -561,6 +631,76 @@
       "sector": "asociación de comercio",
       "url": "https://www.facebook.com/FACPYME/",
       "fecha": "2026-12-01"
+    },
+    {
+      "nombre": "COCO Peluqueros Pamplona",
+      "ciudad": "Pamplona",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/cocopeluqueros/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "JF Peluquería Pamplona",
+      "ciudad": "Pamplona",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/p/JF-Peluqueria-Pamplona-100063539378542/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Peluquería Arantxa Pelucas Pamplona",
+      "ciudad": "Pamplona",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/pelucaspamplona/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Entrenamiento y Salud Coruña",
+      "ciudad": "A Coruña",
+      "sector": "entrenamiento personal",
+      "url": "https://www.facebook.com/EntrenamientoYSaludCoruna/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "BeCore Pilates Coruña",
+      "ciudad": "A Coruña",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/becore.es/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Pilates Motion Coruña",
+      "ciudad": "A Coruña",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/Pilatesmotioncoruna/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Spazio Pilates A Coruña",
+      "ciudad": "A Coruña",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/spaziopilates.coruna/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Cámara de Comercio de A Coruña",
+      "ciudad": "A Coruña",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/camaracoruna/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Federación de Comercio de A Coruña",
+      "ciudad": "A Coruña",
+      "sector": "asociación de comercio",
+      "url": "https://www.facebook.com/federacioncomerciocoruna/",
+      "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Cámara Navarra de Comercio",
+      "ciudad": "Navarra",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/camaranavarra/",
+      "fecha": "2026-12-02"
     }
   ]
 }
