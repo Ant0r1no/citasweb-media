@@ -349,6 +349,76 @@
       "sector": "asociación de empresarios",
       "url": "https://www.instagram.com/ajenavarra/",
       "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Psicóloga Salamanca Sara Manso",
+      "ciudad": "Salamanca",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/psicosaramanso/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Psicóloga Eugenia de Guzmán",
+      "ciudad": "Salamanca",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/eugenia.psicologa.salamanca/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Centro Dietético Salamanca",
+      "ciudad": "Salamanca",
+      "sector": "nutrición",
+      "url": "https://www.instagram.com/centrodietetico.salamanca/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Olga Hernández Dietista-Nutricionista",
+      "ciudad": "Salamanca",
+      "sector": "nutrición",
+      "url": "https://www.instagram.com/nutricion_salamanca/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Psicólogos Santander",
+      "ciudad": "Santander",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/psicologos_santander/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Carmen González Chana Psicóloga",
+      "ciudad": "Santander",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/psicologasantander/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Félix Ruiloba Asesores en Nutrición",
+      "ciudad": "Santander",
+      "sector": "nutrición",
+      "url": "https://www.instagram.com/fruilobanutricion/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Nutrición Marabini",
+      "ciudad": "Santander",
+      "sector": "nutrición",
+      "url": "https://www.instagram.com/nutricionmarabini/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Meix Nutricionista",
+      "ciudad": "Santander",
+      "sector": "nutrición",
+      "url": "https://www.instagram.com/meix_nutricion/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "AJE Salamanca (Jóvenes Empresarios)",
+      "ciudad": "Salamanca",
+      "sector": "asociación de empresarios",
+      "url": "https://www.instagram.com/ajesalamanca/",
+      "fecha": "2026-12-03"
     }
   ],
   "facebook": [
@@ -701,6 +771,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.facebook.com/camaranavarra/",
       "fecha": "2026-12-02"
+    },
+    {
+      "nombre": "Centro Psicológico Self",
+      "ciudad": "Salamanca",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/centropsicologicoself/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Centro de Psicología Sendín",
+      "ciudad": "Salamanca",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/centrodepsicologiasendin/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Centro Salmantino Psicólogos",
+      "ciudad": "Salamanca",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/rosamoterino/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Clínica Blanco Dietética y Nutrición",
+      "ciudad": "Salamanca",
+      "sector": "nutrición",
+      "url": "https://www.facebook.com/clinicablancodietetica/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Vidalia Salud, Centro de Psicología",
+      "ciudad": "Santander",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/vidaliasalud.es/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Serendipia Psicología Santander",
+      "ciudad": "Santander",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/serendipiapsicologiasantander",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Carlos Meix Nutricionista Santander",
+      "ciudad": "Santander",
+      "sector": "nutrición",
+      "url": "https://www.facebook.com/meixnutricion/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Nutrición y Dietética Sara Tejerina",
+      "ciudad": "Santander",
+      "sector": "nutrición",
+      "url": "https://www.facebook.com/nutricionsaratejerina/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Cámara de Comercio de Salamanca",
+      "ciudad": "Salamanca",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/camaradesalamanca/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Cámara de Comercio de Cantabria",
+      "ciudad": "Cantabria",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/camaracomerciocantabria/",
+      "fecha": "2026-12-03"
     }
   ]
 }
