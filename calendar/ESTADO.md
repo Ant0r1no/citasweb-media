@@ -1,19 +1,18 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 05/12/2026 10:52 (hora de Madrid)
+Última revisión: 05/12/2026 19:30 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 8
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 9
 
 En espera de activar: **3**
 
-- Pendientes: **142** · Publicadas: **8** · Con problemas: **0**
+- Pendientes: **141** · Publicadas: **9** · Con problemas: **0**
 
 ## Próximas
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-05 13:30 | REELS | 2026-12-05-lucia-06 |
 | 2026-12-06 13:30 | REELS | 2026-12-06-lucia-07 |
 | 2026-12-07 13:30 | REELS | 2026-12-07-lucia-08 |
 | 2026-12-07 18:00 | REELS | 2026-12-07-blog-reducir-clientes-que-no-se-presentan |
@@ -28,11 +27,13 @@ En espera de activar: **3**
 | 2026-12-14 18:00 | REELS | 2026-12-14-blog-boton-reservar-instagram-facebook-whatsapp |
 | 2026-12-14 18:30 | STORIES | 2026-12-14-historia-boton-reservar-instagram-facebook-whatsapp |
 | 2026-12-15 13:30 | REELS | 2026-12-15-lucia-16 |
+| 2026-12-16 13:30 | REELS | 2026-12-16-lucia-17 |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-05 19:31 | 2026-12-05-lucia-06 | https://www.instagram.com/reel/Dgk7YsstqqO/ |
 | 2026-12-04 19:58 | 2026-12-04-lucia-05 | https://www.instagram.com/reel/DgiZoxQN-jZ/ |
 | 2026-12-03 20:29 | 2026-12-03-lucia-04 | https://www.instagram.com/reel/Dgf4ea2zL8W/ |
 | 2026-12-02 13:34 | 2026-12-02-lucia-03 | https://www.instagram.com/reel/DgckKI0xgHh/ |
