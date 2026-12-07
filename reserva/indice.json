@@ -43,5 +43,54 @@
   "video": "reserva/estetica-whatsapp/video.mp4",
   "cover": "reserva/estetica-whatsapp/cover.jpg",
   "caption": "Te escriben a cualquier hora preguntando si tienes hueco… 💅\n\nCon tu web de reservas tus clientas ven tus huecos libres, eligen servicio y reservan solas. Tú trabajas y desconectas.\n\nPruébala 15 días gratis, sin tarjeta.\n\n💬 Comenta \"BEAUTY\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#estetica #uñas #manicura #esteticista #reservasonline"
+ },
+ {
+  "id": "restaurante-mesas",
+  "sector": "restaurante",
+  "frases": [
+   1,
+   30,
+   34,
+   47,
+   48,
+   61,
+   77
+  ],
+  "video": "reserva/restaurante-mesas/video.mp4",
+  "cover": "reserva/restaurante-mesas/cover.jpg",
+  "caption": "Las reservas siempre llaman en pleno servicio 🍽️\n\nCon reservas online tus clientes eligen día, hora y número de personas a cualquier hora, y reciben su recordatorio. Tú, atendiendo la sala.\n\nPruébala 15 días gratis, sin tarjeta.\n\n💬 Comenta \"MESA\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#restaurante #hosteleria #bares #reservasonline #tapas"
+ },
+ {
+  "id": "vet-google",
+  "sector": "vet",
+  "frases": [
+   12,
+   26,
+   41,
+   53,
+   48,
+   59,
+   73
+  ],
+  "video": "reserva/vet-google/video.mp4",
+  "cover": "reserva/vet-google/cover.jpg",
+  "caption": "Cuando buscan veterinario cerca, ¿te encuentran a ti? 🐾\n\nTu propia web para que te encuentren en Google, con citas online para consulta o vacunas y recordatorio automático.\n\n💬 Comenta \"VET\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#veterinario #clinicaveterinaria #mascotas #citaprevia #agendaonline"
+ },
+ {
+  "id": "fitness-automatica",
+  "sector": "fitness",
+  "frases": [
+   10,
+   23,
+   36,
+   45,
+   48,
+   56,
+   61,
+   70
+  ],
+  "video": "reserva/fitness-automatica/video.mp4",
+  "cover": "reserva/fitness-automatica/cover.jpg",
+  "caption": "Entrenas a tus clientes, no a tu WhatsApp 💪\n\nVen tus huecos libres, reservan su sesión en un minuto y reciben su recordatorio. Tu agenda se llena mientras entrenas.\n\nPruébala 15 días gratis, sin tarjeta.\n\n💬 Comenta \"ENTRENO\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#entrenadorpersonal #fitness #entrenamientopersonal #gimnasio #reservasonline"
  }
 ]

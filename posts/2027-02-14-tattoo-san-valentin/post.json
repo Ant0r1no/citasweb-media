@@ -1,0 +1,41 @@
+{
+ "sector": "general",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TATUADORES · SAN VALENTÍN",
+   "title": "Hoy te piden *tatuajes de pareja*",
+   "sub": "¿Y la agenda? En los DMs, como siempre."
+  },
+  {
+   "type": "chat",
+   "time": "00:12",
+   "msg": "Holaa! cuánto un tattoo de pareja pequeño? hay hueco esta semana?",
+   "title": "Tu bandeja de entrada hoy"
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "Tipo de sesión *con su duración*",
+   "body": "Pequeño, mediano, retoque, consulta de diseño."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Reservan *en un minuto*",
+   "body": "Eligen día y hora en tu web y reciben su recordatorio."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "Tú tatúas, *el móvil descansa*",
+   "body": "Los DMs, para hablar del diseño, no de la agenda."
+  },
+  {
+   "type": "cta",
+   "title": "¿Cuántos «¿hay hueco?» *te llegan al día*?",
+   "body": "citasweb.es",
+   "word": "TATTOO"
+  }
+ ]
+}

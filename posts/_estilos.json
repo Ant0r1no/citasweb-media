@@ -390,5 +390,53 @@
   "barra": "seg",
   "musica": "pop",
   "semilla": 347
+ },
+ "2027-01-06-fecha-rebajas": {
+  "transicion": "wipe",
+  "texto": "up",
+  "fondo": "rings",
+  "barra": "dots",
+  "musica": "house",
+  "semilla": 354
+ },
+ "2027-02-12-nutri-constancia": {
+  "transicion": "slide",
+  "texto": "blur",
+  "fondo": "dots",
+  "barra": "line",
+  "musica": "funk",
+  "semilla": 361
+ },
+ "2027-02-14-tattoo-san-valentin": {
+  "transicion": "zoom",
+  "texto": "scale",
+  "fondo": "plain",
+  "barra": "seg",
+  "musica": "lofi",
+  "semilla": 368
+ },
+ "2027-02-20-relax-masajes": {
+  "transicion": "rise",
+  "texto": "left",
+  "fondo": "grid",
+  "barra": "dots",
+  "musica": "disco",
+  "semilla": 375
+ },
+ "2027-02-23-autoescuela-practicas": {
+  "transicion": "flip",
+  "texto": "up",
+  "fondo": "stripes",
+  "barra": "line",
+  "musica": "chill",
+  "semilla": 382
+ },
+ "2027-02-27-dental-revisiones": {
+  "transicion": "wipe",
+  "texto": "blur",
+  "fondo": "rings",
+  "barra": "seg",
+  "musica": "pop",
+  "semilla": 389
  }
 }

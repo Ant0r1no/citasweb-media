@@ -1,0 +1,102 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/reserva-restaurante-mesas/voz.wav",
+ "sector": "restaurante",
+ "series": "CITASWEB",
+ "word": "MESA",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "reserva-restaurante-mesas",
+   "n": 1,
+   "hook": "Reservas *en pleno servicio*",
+   "start": 0,
+   "end": 21.63,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "puntos",
+    "paleta": "clara",
+    "maqueta": "tarjeta",
+    "trans": "sube",
+    "entrada": "rebote",
+    "deco": "emoji",
+    "semilla": 124
+   },
+   "music_style": "chill",
+   "music_seed": 63,
+   "phrases": [
+    [
+     0.0,
+     "Si tienes un negocio con citas, esto te interesa."
+    ],
+    [
+     3.518,
+     "Si tienes un bar o un restaurante, atento."
+    ],
+    [
+     6.691,
+     "Estás trabajando y suena el teléfono.",
+     {
+      "type": "call",
+      "name": "Cliente nuevo",
+      "time": "17:32"
+     }
+    ],
+    [
+     9.153,
+     "A cualquier hora, aunque tengas cerrado.",
+     {
+      "type": "web",
+      "biz": "Casa Lola",
+      "url": "casalola.citasweb.es",
+      "services": [
+       [
+        "Mesa 2 pers.",
+        "",
+        "Cena"
+       ],
+       [
+        "Mesa 4 pers.",
+        "",
+        "Cena"
+       ],
+       [
+        "Menú del día",
+        "14 €",
+        "Comida"
+       ]
+      ],
+      "time": "02:14"
+     }
+    ],
+    [
+     11.981,
+     "Reciben un recordatorio antes de su cita."
+    ],
+    [
+     14.991,
+     "La pruebas quince días gratis, sin tarjeta."
+    ],
+    [
+     18.198,
+     "Comenta MESA y te enseño cómo quedaría la tuya."
+    ],
+    [
+     21.63,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "sector": "general",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "MAÑANA, REBAJAS",
+   "title": "En enero *cada cita cuenta*",
+   "sub": "Rebajas, cuesta de enero… y tu agenda a medias."
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "Que te reserven *sin esperar*",
+   "body": "Si tardas en contestar, ese cliente reserva en otro sitio."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Un recordatorio *antes de cada cita*",
+   "body": "En un mes flojo, cada plantón duele el doble."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "Huecos libres *a la vista*",
+   "body": "Si alguien cancela, el hueco queda libre para otro cliente."
+  },
+  {
+   "type": "cta",
+   "title": "¿Cómo viene *tu enero*?",
+   "body": "Cuéntanoslo en comentarios 👇",
+   "word": "CITA"
+  }
+ ]
+}

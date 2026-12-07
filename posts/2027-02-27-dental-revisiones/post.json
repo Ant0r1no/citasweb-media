@@ -1,0 +1,35 @@
+{
+ "sector": "dental",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CLÍNICAS DENTALES",
+   "title": "«Ya llamaré para la revisión»… *y nunca llama*",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "Que reserve *en ese momento*",
+   "body": "Desde el móvil, en un minuto, aunque la clínica esté cerrada."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Revisión, limpieza, primera visita",
+   "body": "Cada tratamiento con su duración."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "Recordatorio *antes de la cita*",
+   "body": "Menos sillones vacíos, menos llamadas en recepción."
+  },
+  {
+   "type": "cta",
+   "title": "¿Cuántas revisiones *se quedan en «ya llamaré»*?",
+   "body": "citasweb.es",
+   "word": "DENTAL"
+  }
+ ]
+}

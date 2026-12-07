@@ -1,0 +1,105 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/2027-02-07-taller-llamadas/voz.wav",
+ "sector": "taller",
+ "series": "CITASWEB",
+ "word": "TALLER",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "2027-02-07-taller-llamadas",
+   "n": 1,
+   "hook": "¿Cuántas llamadas pierdes *debajo del coche*?",
+   "start": 0,
+   "end": 25.621,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "rayas",
+    "paleta": "viva",
+    "maqueta": "tarjeta",
+    "trans": "zoom",
+    "entrada": "desliza",
+    "deco": "emoji",
+    "semilla": 72
+   },
+   "music_style": "funk",
+   "music_seed": 22,
+   "phrases": [
+    [
+     0.0,
+     "Mira lo que pasa cuando no coges el teléfono."
+    ],
+    [
+     2.725,
+     "Si tienes un taller, esto te va a ahorrar llamadas."
+    ],
+    [
+     6.129,
+     "Estás trabajando y suena el teléfono.",
+     {
+      "type": "call",
+      "name": "Cliente nuevo",
+      "time": "17:32"
+     }
+    ],
+    [
+     8.592,
+     "Cuando devuelves la llamada, ya ha reservado en otro sitio."
+    ],
+    [
+     12.066,
+     "Con CitasWeb, tus clientes reservan solos.",
+     {
+      "type": "web",
+      "biz": "Taller Ruiz",
+      "url": "tallerruiz.citasweb.es",
+      "services": [
+       [
+        "Cambio de aceite",
+        "59 €",
+        "45 min"
+       ],
+       [
+        "Pre-ITV",
+        "35 €",
+        "40 min"
+       ],
+       [
+        "Neumáticos",
+        "Desde 60 €",
+        "60 min"
+       ]
+      ]
+     }
+    ],
+    [
+     15.597,
+     "Cada servicio con su precio y su duración."
+    ],
+    [
+     18.774,
+     "Te la dejamos configurada con tus servicios."
+    ],
+    [
+     21.564,
+     "Comenta TALLER y te enseño cómo quedaría la tuya."
+    ],
+    [
+     25.621,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

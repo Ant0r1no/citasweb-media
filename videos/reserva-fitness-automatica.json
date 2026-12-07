@@ -1,0 +1,121 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/reserva-fitness-automatica/voz.wav",
+ "sector": "fitness",
+ "series": "CITASWEB",
+ "word": "ENTRENO",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "reserva-fitness-automatica",
+   "n": 1,
+   "hook": "Tu agenda, *en automático*",
+   "start": 0,
+   "end": 25.919,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "manchas",
+    "paleta": "viva",
+    "maqueta": "centro",
+    "trans": "zoom",
+    "entrada": "desliza",
+    "deco": "emoji",
+    "semilla": 150
+   },
+   "music_style": "house",
+   "music_seed": 59,
+   "phrases": [
+    [
+     0.0,
+     "Tres cosas que tu agenda debería hacer sola."
+    ],
+    [
+     2.849,
+     "Si eres entrenador personal, mira esto."
+    ],
+    [
+     5.606,
+     "Te escriben a cualquier hora preguntando si tienes hueco.",
+     {
+      "type": "notif",
+      "clock": "23:47",
+      "items": [
+       [
+        "WhatsApp",
+        "Ana",
+        "¿Tienes hueco mañana para una sesión?"
+       ],
+       [
+        "WhatsApp",
+        "Javi",
+        "¿Y el sábado por la mañana?"
+       ],
+       [
+        "Instagram",
+        "laura_92",
+        "Hola!! precio??"
+       ]
+      ]
+     }
+    ],
+    [
+     9.398,
+     "Ven tus huecos libres y eligen día y hora.",
+     {
+      "type": "web",
+      "biz": "Entrena con Dani",
+      "url": "entrenacondani.citasweb.es",
+      "services": [
+       [
+        "Sesión 1 a 1",
+        "35 €",
+        "60 min"
+       ],
+       [
+        "Bono 8",
+        "240 €",
+        "8 sesiones"
+       ],
+       [
+        "Valoración",
+        "Gratis",
+        "30 min"
+       ]
+      ]
+     }
+    ],
+    [
+     12.662,
+     "Reciben un recordatorio antes de su cita."
+    ],
+    [
+     15.671,
+     "Tú sigues trabajando y la agenda se llena sola."
+    ],
+    [
+     19.009,
+     "La pruebas quince días gratis, sin tarjeta."
+    ],
+    [
+     22.216,
+     "Comenta ENTRENO y te enseño cómo quedaría la tuya."
+    ],
+    [
+     25.919,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

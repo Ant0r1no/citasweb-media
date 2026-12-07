@@ -53,5 +53,91 @@
    61,
    66
   ]
+ },
+ {
+  "slug": "reserva-restaurante-mesas",
+  "frases": [
+   1,
+   30,
+   34,
+   47,
+   48,
+   61,
+   77
+  ]
+ },
+ {
+  "slug": "reserva-vet-google",
+  "frases": [
+   12,
+   26,
+   41,
+   53,
+   48,
+   59,
+   73
+  ]
+ },
+ {
+  "slug": "reserva-fitness-automatica",
+  "frases": [
+   10,
+   23,
+   36,
+   45,
+   48,
+   56,
+   61,
+   70
+  ]
+ },
+ {
+  "slug": "2027-02-07-taller-llamadas",
+  "frases": [
+   8,
+   27,
+   34,
+   35,
+   44,
+   50,
+   59,
+   74
+  ]
+ },
+ {
+  "slug": "2027-02-16-limpieza-presupuestos",
+  "frases": [
+   7,
+   28,
+   39,
+   45,
+   52,
+   62,
+   75
+  ]
+ },
+ {
+  "slug": "2027-02-24-barber-recordatorio",
+  "frases": [
+   14,
+   17,
+   38,
+   48,
+   49,
+   61,
+   65
+  ]
+ },
+ {
+  "slug": "2027-02-28-servicios-domicilio",
+  "frases": [
+   2,
+   31,
+   40,
+   46,
+   52,
+   60,
+   78
+  ]
  }
 ]

@@ -43,5 +43,69 @@
   "entrada": "enfoque",
   "deco": "nada",
   "semilla": 59
+ },
+ "2027-02-07-taller-llamadas": {
+  "fondo": "rayas",
+  "paleta": "viva",
+  "maqueta": "tarjeta",
+  "trans": "zoom",
+  "entrada": "desliza",
+  "deco": "emoji",
+  "semilla": 72
+ },
+ "2027-02-16-limpieza-presupuestos": {
+  "fondo": "iconos",
+  "paleta": "clara",
+  "maqueta": "abajo",
+  "trans": "sube",
+  "entrada": "rebote",
+  "deco": "nada",
+  "semilla": 85
+ },
+ "2027-02-24-barber-recordatorio": {
+  "fondo": "foto",
+  "paleta": "oscura",
+  "maqueta": "centro",
+  "trans": "lado",
+  "entrada": "enfoque",
+  "deco": "emoji",
+  "semilla": 98,
+  "foto": "marca/fotos/barberia/pexels-1813272.jpg"
+ },
+ "2027-02-28-servicios-domicilio": {
+  "fondo": "rayas",
+  "paleta": "viva",
+  "maqueta": "arriba",
+  "trans": "zoom",
+  "entrada": "desliza",
+  "deco": "nada",
+  "semilla": 111
+ },
+ "reserva-restaurante-mesas": {
+  "fondo": "puntos",
+  "paleta": "clara",
+  "maqueta": "tarjeta",
+  "trans": "sube",
+  "entrada": "rebote",
+  "deco": "emoji",
+  "semilla": 124
+ },
+ "reserva-vet-google": {
+  "fondo": "iconos",
+  "paleta": "oscura",
+  "maqueta": "abajo",
+  "trans": "lado",
+  "entrada": "enfoque",
+  "deco": "nada",
+  "semilla": 137
+ },
+ "reserva-fitness-automatica": {
+  "fondo": "manchas",
+  "paleta": "viva",
+  "maqueta": "centro",
+  "trans": "zoom",
+  "entrada": "desliza",
+  "deco": "emoji",
+  "semilla": 150
  }
 }

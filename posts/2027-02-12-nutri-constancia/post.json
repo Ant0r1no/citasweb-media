@@ -1,0 +1,41 @@
+{
+ "sector": "fitness",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "NUTRICIONISTAS",
+   "title": "Tus pacientes no abandonan por la dieta. *Abandonan por la agenda.*",
+   "sub": ""
+  },
+  {
+   "type": "chat",
+   "time": "21:40",
+   "msg": "Hola, ¿me cambias la revisión? Esta semana no puedo 😅",
+   "title": "El mensaje de siempre"
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "Que cambien la cita *ellos solos*",
+   "body": "Ven tus huecos libres y eligen otro día, sin escribirte."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Recordatorio *antes de cada revisión*",
+   "body": "Menos olvidos, más seguimiento."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "Presencial u *online*",
+   "body": "Cada tipo de consulta con su duración."
+  },
+  {
+   "type": "cta",
+   "title": "¿Cuántas revisiones *se te caen al mes*?",
+   "body": "citasweb.es",
+   "word": "NUTRI"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "sector": "general",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AUTOESCUELAS",
+   "title": "El cuadrante de prácticas *en papel* tiene los días contados",
+   "sub": ""
+  },
+  {
+   "type": "chat",
+   "time": "22:05",
+   "msg": "Profe, ¿puedo cambiar la práctica del jueves al viernes?",
+   "title": "Cada semana, lo mismo"
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "Cada profesor *con su agenda*",
+   "body": "El alumno elige profesor, día y hora."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Cambios *sin llamadas*",
+   "body": "Si alguien cancela, el hueco queda libre para otro alumno."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "Recordatorio *antes de la clase*",
+   "body": "Menos coches esperando a un alumno que no llega."
+  },
+  {
+   "type": "cta",
+   "title": "¿Cuántos cambios *gestionas a la semana*?",
+   "body": "citasweb.es",
+   "word": "CLASE"
+  }
+ ]
+}

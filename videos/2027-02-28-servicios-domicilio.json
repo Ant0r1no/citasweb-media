@@ -1,0 +1,96 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/2027-02-28-servicios-domicilio/voz.wav",
+ "sector": "general",
+ "series": "CITASWEB",
+ "word": "SERVICIOS",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "2027-02-28-servicios-domicilio",
+   "n": 1,
+   "hook": "Trabajas en casa *del cliente*",
+   "start": 0,
+   "end": 23.82,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "rayas",
+    "paleta": "viva",
+    "maqueta": "arriba",
+    "trans": "zoom",
+    "entrada": "desliza",
+    "deco": "nada",
+    "semilla": 111
+   },
+   "music_style": "disco",
+   "music_seed": 1,
+   "phrases": [
+    [
+     0.0,
+     "Para un segundo, que esto te va a ahorrar horas."
+    ],
+    [
+     3.095,
+     "Si trabajas a domicilio, esto te interesa."
+    ],
+    [
+     6.203,
+     "Apuntas las citas en una libreta, en el móvil y en la memoria."
+    ],
+    [
+     10.453,
+     "Reservan en menos de un minuto, desde el móvil.",
+     {
+      "type": "web",
+      "biz": "Tu Negocio",
+      "url": "tunegocio.citasweb.es",
+      "services": [
+       [
+        "Servicio 1",
+        "25 €",
+        "30 min"
+       ],
+       [
+        "Servicio 2",
+        "40 €",
+        "60 min"
+       ],
+       [
+        "Primera visita",
+        "Gratis",
+        "20 min"
+       ]
+      ]
+     }
+    ],
+    [
+     13.747,
+     "Tienes la ficha de cada cliente con sus notas."
+    ],
+    [
+     16.793,
+     "Lista en veinticuatro, cuarenta y ocho horas."
+    ],
+    [
+     20.024,
+     "Comenta SERVICIOS y te enseño cómo quedaría la tuya."
+    ],
+    [
+     23.82,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

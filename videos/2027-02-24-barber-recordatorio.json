@@ -1,0 +1,94 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/2027-02-24-barber-recordatorio/voz.wav",
+ "sector": "barberia",
+ "series": "CITASWEB",
+ "word": "BARBER",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "2027-02-24-barber-recordatorio",
+   "n": 1,
+   "hook": "El hueco que *nadie ocupa*",
+   "start": 0,
+   "end": 21.964,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "foto",
+    "paleta": "oscura",
+    "maqueta": "centro",
+    "trans": "lado",
+    "entrada": "enfoque",
+    "deco": "emoji",
+    "semilla": 98,
+    "foto": "marca/fotos/barberia/pexels-1813272.jpg"
+   },
+   "music_style": "house",
+   "music_seed": 73,
+   "phrases": [
+    [
+     0.0,
+     "¿Sabes cuántas citas pierdes al mes?"
+    ],
+    [
+     2.311,
+     "Barbero, esto va por ti."
+    ],
+    [
+     4.749,
+     "Un plantón es una hora de trabajo que no vuelve.",
+     {
+      "type": "money",
+      "lines": [
+       "Ejemplo: 1 plantón = 25 €",
+       "3 a la semana = 75 €"
+      ],
+      "total": 300
+     }
+    ],
+    [
+     8.222,
+     "Reciben un recordatorio antes de su cita.",
+     {
+      "type": "notif",
+      "clock": "09:00",
+      "items": [
+       [
+        "Barbería Norte",
+        "Recordatorio de tu cita",
+        "Mañana a las 10:00 · ¡Te esperamos!"
+       ]
+      ]
+     }
+    ],
+    [
+     11.231,
+     "Si alguien cancela, el hueco vuelve a estar libre para otro."
+    ],
+    [
+     15.201,
+     "La pruebas quince días gratis, sin tarjeta."
+    ],
+    [
+     18.408,
+     "Comenta BARBER y te enseño cómo quedaría la tuya."
+    ],
+    [
+     21.964,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

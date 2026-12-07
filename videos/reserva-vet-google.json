@@ -1,0 +1,107 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/reserva-vet-google/voz.wav",
+ "sector": "vet",
+ "series": "CITASWEB",
+ "word": "VET",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "reserva-vet-google",
+   "n": 1,
+   "hook": "¿Apareces *cuando te buscan*?",
+   "start": 0,
+   "end": 22.875,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "iconos",
+    "paleta": "oscura",
+    "maqueta": "abajo",
+    "trans": "lado",
+    "entrada": "enfoque",
+    "deco": "nada",
+    "semilla": 137
+   },
+   "music_style": "lofi",
+   "music_seed": 76,
+   "phrases": [
+    [
+     0.0,
+     "Esto es lo que ve un cliente cuando te busca en Google."
+    ],
+    [
+     3.136,
+     "Si tienes una clínica veterinaria, escucha."
+    ],
+    [
+     6.496,
+     "Si no te encuentran en Google, reservan con el de al lado.",
+     {
+      "type": "search",
+      "query": "veterinario cerca de mí",
+      "results": [
+       [
+        "Otro negocio",
+        "Reserva online · 4 min",
+        true
+       ],
+       [
+        "Vet Patitas",
+        "Sin web · sin horario",
+        false
+       ]
+      ]
+     }
+    ],
+    [
+     10.226,
+     "Y tu propia web, para que te encuentren en Google.",
+     {
+      "type": "search",
+      "query": "veterinario cerca de mí",
+      "results": [
+       [
+        "Vet Patitas",
+        "Reserva online · abierto",
+        true,
+        1.6
+       ],
+       [
+        "Otro negocio",
+        "Sin web",
+        false
+       ]
+      ]
+     }
+    ],
+    [
+     13.348,
+     "Reciben un recordatorio antes de su cita."
+    ],
+    [
+     16.358,
+     "Te la dejamos configurada con tus servicios."
+    ],
+    [
+     19.148,
+     "Comenta VET y te enseño cómo quedaría la tuya."
+    ],
+    [
+     22.875,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

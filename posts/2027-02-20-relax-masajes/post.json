@@ -1,0 +1,35 @@
+{
+ "sector": "estetica",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "MASAJISTAS",
+   "title": "Un masaje relajante *no se interrumpe* para coger el teléfono",
+   "sub": ""
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "30, 60 o 90 minutos",
+   "body": "Cada masaje con su duración: la agenda cuadra sola."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Reservan *mientras tú trabajas*",
+   "body": "Tus clientes ven tus huecos libres y eligen."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "Recordatorio *automático*",
+   "body": "Para que nadie se olvide de su hora."
+  },
+  {
+   "type": "cta",
+   "title": "Tu cabina en calma, *tu agenda llena*",
+   "body": "citasweb.es",
+   "word": "RELAX"
+  }
+ ]
+}

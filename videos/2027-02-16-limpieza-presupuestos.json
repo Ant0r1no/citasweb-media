@@ -1,0 +1,118 @@
+{
+ "audio": "/home/claude/citasweb-media/videos/2027-02-16-limpieza-presupuestos/voz.wav",
+ "sector": "limpieza",
+ "series": "CITASWEB",
+ "word": "LIMPIEZA",
+ "outname": "video.mp4",
+ "music": {
+  "styles": [
+   "pop",
+   "funk",
+   "house",
+   "disco",
+   "lofi",
+   "chill"
+  ],
+  "volume": 0.6
+ },
+ "videos": [
+  {
+   "slug": "2027-02-16-limpieza-presupuestos",
+   "n": 1,
+   "hook": "Tu cliente quiere *contratar ya*",
+   "start": 0,
+   "end": 20.113,
+   "tail": 2.6,
+   "kicker": "CITASWEB",
+   "look": {
+    "fondo": "iconos",
+    "paleta": "clara",
+    "maqueta": "abajo",
+    "trans": "sube",
+    "entrada": "rebote",
+    "deco": "nada",
+    "semilla": 85
+   },
+   "music_style": "chill",
+   "music_seed": 73,
+   "phrases": [
+    [
+     0.0,
+     "Este error te está costando clientes."
+    ],
+    [
+     2.567,
+     "Si tienes una empresa de limpieza, mira esto."
+    ],
+    [
+     5.615,
+     "Te preguntan el precio veinte veces al día.",
+     {
+      "type": "chat",
+      "name": "Cliente",
+      "msgs": [
+       [
+        "in",
+        "¿Cuánto cuesta una limpieza?",
+        "10:02"
+       ],
+       [
+        "in",
+        "¿Y cuánto tarda?",
+        "10:02"
+       ],
+       [
+        "in",
+        "¿Tenéis hueco hoy?",
+        "10:03"
+       ]
+      ],
+      "typing": true
+     }
+    ],
+    [
+     8.503,
+     "Ven tus huecos libres y eligen día y hora.",
+     {
+      "type": "web",
+      "biz": "Limpiezas Brillo",
+      "url": "limpiezasbrillo.citasweb.es",
+      "services": [
+       [
+        "Limpieza 3 h",
+        "45 €",
+        "3 h"
+       ],
+       [
+        "Fin de obra",
+        "Desde 120 €",
+        "6 h"
+       ],
+       [
+        "Cristales",
+        "30 €",
+        "2 h"
+       ]
+      ]
+     }
+    ],
+    [
+     11.767,
+     "Tienes la ficha de cada cliente con sus notas."
+    ],
+    [
+     14.813,
+     "Sin permanencia."
+    ],
+    [
+     16.36,
+     "Comenta LIMPIEZA y te enseño cómo quedaría la tuya."
+    ],
+    [
+     20.113,
+     "cta"
+    ]
+   ]
+  }
+ ]
+}

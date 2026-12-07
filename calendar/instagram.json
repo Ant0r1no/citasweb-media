@@ -886,16 +886,18 @@
   "status": "pending"
  },
  {
-  "id": "2027-01-06-blog-peluqueria",
+  "id": "2027-01-06-fecha-rebajas",
   "when": "2027-01-06T10:00",
   "type": "REELS",
   "media": [
-   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-01-06-blog-peluqueria/video.mp4"
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-01-06-fecha-rebajas/video.mp4"
   ],
-  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-01-06-blog-peluqueria/cover.jpg",
-  "caption": "¿Vas a elegir programa de citas para tu peluquería o barbería? Guarda esto antes 💈✂️\n\nTe dejamos 4 de las 7 funciones que no pueden faltar. Las 7 completas, con los errores más comunes al empezar, están en nuestro blog.\n\n💬 Comenta \"PELU\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/blog\n\n#peluqueria #barberia #barbershop #estilista #reservasonline",
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-01-06-fecha-rebajas/cover.jpg",
+  "caption": "Mañana empiezan las rebajas. Y con ellas, la cuesta de enero 🛍️\n\nEn un mes flojo cada cita cuenta: que te reserven sin esperar a que contestes y que un recordatorio evite los plantones.\n\n💬 Comenta \"CITA\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#rebajas #cuestadeenero #autonomos #reservasonline #pequeñosnegocios",
   "ai": false,
-  "status": "pending"
+  "status": "pending",
+  "facebook": true,
+  "origen": "fecha"
  },
  {
   "id": "2027-01-07-estetica-23h",
@@ -1391,6 +1393,34 @@
   "status": "pending"
  },
  {
+  "id": "2027-02-06-repite-pelu-domingo-libre",
+  "when": "2027-02-06T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2026-11-29-pelu-domingo-libre/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2026-11-29-pelu-domingo-libre/cover.jpg",
+  "caption": "Domingo por la noche y el móvil no para: «¿me das hueco el martes?» ✂️📲\n\nSi tus clientas reservan solas, el domingo vuelve a ser tuyo. Y si sois varias en el salón, cada una con su propia agenda.\n\nPruébala 15 días gratis, sin tarjeta.\n\n💬 Comenta \"PELU\" y te enseño tu salón con reservas online\n👉 https://citasweb.es/\n\n#peluqueria #peluqueras #estilista #salondebelleza #agendaonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true,
+  "origen": "repeticion",
+  "repite": "2026-11-29-pelu-domingo-libre"
+ },
+ {
+  "id": "2027-02-07-taller-llamadas",
+  "when": "2027-02-07T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-07-taller-llamadas/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-07-taller-llamadas/cover.jpg",
+  "caption": "¿Cuántas llamadas se te escapan con las manos llenas de grasa? 🔧\n\nTus clientes ven tus servicios con precio, eligen hora y piden cita solos. Tú sigues debajo del coche.\n\nPruébala 15 días gratis, sin tarjeta.\n\n💬 Comenta \"TALLER\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#tallermecanico #mecanico #taller #citaprevia #automocion",
+  "ai": false,
+  "status": "pending",
+  "facebook": true
+ },
+ {
   "id": "2027-02-08-tipos-3-planton-profesional",
   "when": "2027-02-08T10:00",
   "type": "REELS",
@@ -1473,6 +1503,19 @@
   "status": "pending"
  },
  {
+  "id": "2027-02-12-nutri-constancia",
+  "when": "2027-02-12T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-12-nutri-constancia/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-12-nutri-constancia/cover.jpg",
+  "caption": "Tus pacientes no abandonan por la dieta. Abandonan por la agenda 🥗\n\nHuecos libres a la vista para reservar cuando les viene bien y un recordatorio antes de cada revisión. Presencial u online.\n\n💬 Comenta \"NUTRI\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#nutricionista #dietista #nutricion #consultaonline #agendaonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true
+ },
+ {
   "id": "2027-02-13-mc399800105",
   "when": "2027-02-13T10:00",
   "type": "REELS",
@@ -1484,6 +1527,19 @@
   "ai": true,
   "metricool_id": 399800105,
   "status": "pending"
+ },
+ {
+  "id": "2027-02-14-tattoo-san-valentin",
+  "when": "2027-02-14T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-14-tattoo-san-valentin/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-14-tattoo-san-valentin/cover.jpg",
+  "caption": "Hoy es San Valentín y tu bandeja de entrada lo sabe: «¿cuánto un tattoo de pareja?» 🖋️❤️\n\nCon tu web de reservas eligen tipo de sesión, día y hora, y reciben su recordatorio. Los DMs, para hablar del diseño.\n\n💬 Comenta \"TATTOO\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#tatuajes #tattoo #tatuador #estudiodetatuajes #sanvalentin",
+  "ai": false,
+  "status": "pending",
+  "facebook": true
  },
  {
   "id": "2027-02-15-mitos-1-prefieren-llamar",
@@ -1529,6 +1585,19 @@
   "blog_titulo": "Checklist: 10 cosas que debe tener tu web de reservas"
  },
  {
+  "id": "2027-02-16-limpieza-presupuestos",
+  "when": "2027-02-16T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-16-limpieza-presupuestos/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-16-limpieza-presupuestos/cover.jpg",
+  "caption": "Quien busca limpieza quiere contratar hoy, no esperar a que le contestes 🧽\n\nCon tu web de reservas eligen servicio, día y hora, y tú tienes la ficha de cada cliente con su dirección y sus notas.\n\n💬 Comenta \"LIMPIEZA\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#limpieza #empresadelimpieza #limpiezaadomicilio #autonomos #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true
+ },
+ {
   "id": "2027-02-17-mc399800240",
   "when": "2027-02-17T18:00",
   "type": "REELS",
@@ -1552,6 +1621,32 @@
   "caption": "Mito #2: «Eso es para negocios grandes» 🏢\n\nSi trabajas solo, lo necesitas más que nadie: es como tener recepción 24 h, sin sueldo. ¿Trabajas solo o con equipo? 👇\n\n💬 Comenta \"CITA\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#autonomos #emprendedores #barberia #estetica #agendaonline",
   "ai": false,
   "status": "pending"
+ },
+ {
+  "id": "2027-01-06-blog-peluqueria",
+  "when": "2027-02-19T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-01-06-blog-peluqueria/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-01-06-blog-peluqueria/cover.jpg",
+  "caption": "¿Vas a elegir programa de citas para tu peluquería o barbería? Guarda esto antes 💈✂️\n\nTe dejamos 4 de las 7 funciones que no pueden faltar. Las 7 completas, con los errores más comunes al empezar, están en nuestro blog.\n\n💬 Comenta \"PELU\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/blog\n\n#peluqueria #barberia #barbershop #estilista #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "movido_desde": "2027-01-06"
+ },
+ {
+  "id": "2027-02-20-relax-masajes",
+  "when": "2027-02-20T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-20-relax-masajes/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-20-relax-masajes/cover.jpg",
+  "caption": "Un masaje relajante no se interrumpe para coger el teléfono 💆\n\nCada masaje con su duración, tus huecos libres a la vista y recordatorio automático. Tu cabina, en calma.\n\n💬 Comenta \"RELAX\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#masajes #masajista #quiromasaje #bienestar #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true
  },
  {
   "id": "2027-02-21-mc443249961",
@@ -1610,6 +1705,32 @@
   "blog_titulo": "12 mensajes de WhatsApp para confirmar, recordar y cambiar citas (listos para copiar)"
  },
  {
+  "id": "2027-02-23-autoescuela-practicas",
+  "when": "2027-02-23T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-23-autoescuela-practicas/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-23-autoescuela-practicas/cover.jpg",
+  "caption": "El cuadrante de prácticas en papel tiene los días contados 🚗\n\nCada profesor con su agenda: el alumno elige día y hora desde el móvil y recibe su recordatorio. Si alguien cancela, el hueco queda libre para otro.\n\n💬 Comenta \"CLASE\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#autoescuela #carnetdeconducir #practicasdeconducir #profesordeautoescuela #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true
+ },
+ {
+  "id": "2027-02-24-barber-recordatorio",
+  "when": "2027-02-24T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-24-barber-recordatorio/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-24-barber-recordatorio/cover.jpg",
+  "caption": "Un plantón es una hora de silla vacía que no vuelve 💈\n\nRecordatorio automático antes de cada cita y, si alguien cancela, el hueco vuelve a estar libre para otro cliente.\n\nPruébala 15 días gratis, sin tarjeta.\n\n💬 Comenta \"BARBER\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#barberia #barbero #barbershop #barberospain #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true
+ },
+ {
   "id": "2027-02-25-mitos-4-caro-y-complicado",
   "when": "2027-02-25T18:00",
   "type": "REELS",
@@ -1633,6 +1754,32 @@
   "ai": true,
   "metricool_id": 443249989,
   "status": "pending"
+ },
+ {
+  "id": "2027-02-27-dental-revisiones",
+  "when": "2027-02-27T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-27-dental-revisiones/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-27-dental-revisiones/cover.jpg",
+  "caption": "«Ya llamaré para la revisión»… y nunca llama 🦷\n\nQue tus pacientes reserven en ese momento, desde el móvil, aunque la clínica esté cerrada. Con recordatorio antes de la cita.\n\n💬 Comenta \"DENTAL\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#clinicadental #dentista #odontologia #citaprevia #agendaonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true
+ },
+ {
+  "id": "2027-02-28-servicios-domicilio",
+  "when": "2027-02-28T10:00",
+  "type": "REELS",
+  "media": [
+   "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-28-servicios-domicilio/video.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2027-02-28-servicios-domicilio/cover.jpg",
+  "caption": "Trabajas en casa del cliente y la agenda la llevas en la cabeza 🏠\n\nTus clientes reservan desde el móvil en menos de un minuto y tú tienes la ficha de cada uno con su dirección y sus notas.\n\n💬 Comenta \"SERVICIOS\" y te enseño cómo quedaría la tuya\n👉 https://citasweb.es/\n\n#serviciosadomicilio #autonomos #reformas #fontanero #reservasonline",
+  "ai": false,
+  "status": "pending",
+  "facebook": true
  },
  {
   "id": "2027-03-01-errores-1-contestar-tarde",
