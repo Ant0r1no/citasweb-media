@@ -27,7 +27,7 @@
   "stats": {
    "likes": 1,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   }
  },
  {
@@ -52,7 +52,7 @@
   "stats": {
    "likes": 1,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   },
   "fb_stats": {
    "likes": 1,
@@ -82,7 +82,7 @@
   "stats": {
    "likes": 2,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   },
   "fb_stats": {
    "likes": 0,
@@ -112,7 +112,7 @@
   "stats": {
    "likes": 2,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   },
   "fb_stats": {
    "likes": 1,
@@ -142,7 +142,7 @@
   "stats": {
    "likes": 2,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   },
   "fb_stats": {
    "likes": 0,
@@ -200,7 +200,7 @@
   "stats": {
    "likes": 2,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   },
   "fb_stats": {
    "likes": 1,
@@ -230,7 +230,7 @@
   "stats": {
    "likes": 2,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   },
   "fb_stats": {
    "likes": 0,
@@ -260,7 +260,7 @@
   "stats": {
    "likes": 1,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   },
   "fb_stats": {
    "likes": 0,
@@ -290,7 +290,7 @@
   "stats": {
    "likes": 0,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   },
   "fb_stats": {
    "likes": 0,
@@ -320,7 +320,7 @@
   "stats": {
    "likes": 0,
    "comments": 0,
-   "ts": "2026-12-07T10:55+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   },
   "fb_stats": {
    "likes": 0,
@@ -346,7 +346,7 @@
   "stats": {
    "likes": 0,
    "comments": 0,
-   "ts": "2026-12-07T16:52+01:00"
+   "ts": "2026-12-08T05:43+01:00"
   }
  },
  {
@@ -380,7 +380,12 @@
   "blog_titulo": "Cómo reducir los clientes que no se presentan a su cita (y cuánto te están costando)",
   "ig_media_id": "18495989773128293",
   "permalink": "https://www.instagram.com/reel/DgrLLHSBs1P/",
-  "published_at": "2026-12-08T05:44+01:00"
+  "published_at": "2026-12-08T05:44+01:00",
+  "stats": {
+   "likes": 0,
+   "comments": 0,
+   "ts": "2026-12-08T05:43+01:00"
+  }
  },
  {
   "id": "2026-12-07-historia-reducir-clientes-que-no-se-presentan",

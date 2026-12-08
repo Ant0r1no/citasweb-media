@@ -1,19 +1,18 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 07/12/2026 16:52 (hora de Madrid)
+Última revisión: 08/12/2026 05:43 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
 Facebook: ⚪ Facebook sin conectar: 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for s
 
 En espera de activar: **3**
 
-- Pendientes: **150** · Publicadas: **11** · Con problemas: **0**
+- Pendientes: **149** · Publicadas: **12** · Con problemas: **0**
 
 ## Próximas
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-07 18:00 | REELS | 2026-12-07-blog-reducir-clientes-que-no-se-presentan |
 | 2026-12-07 18:30 | STORIES | 2026-12-07-historia-reducir-clientes-que-no-se-presentan |
 | 2026-12-08 13:30 | REELS | 2026-12-08-lucia-09 |
 | 2026-12-09 13:30 | REELS | 2026-12-09-lucia-10 |
@@ -28,11 +27,13 @@ En espera de activar: **3**
 | 2026-12-16 13:30 | REELS | 2026-12-16-lucia-17 |
 | 2026-12-17 13:30 | REELS | 2026-12-17-lucia-18 |
 | 2026-12-18 13:30 | REELS | 2026-12-18-lucia-19 |
+| 2026-12-19 13:30 | REELS | 2026-12-19-lucia-20 |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-08 05:44 | 2026-12-07-blog-reducir-clientes-que-no-se-presentan | https://www.instagram.com/reel/DgrLLHSBs1P/ |
 | 2026-12-07 16:53 | 2026-12-07-lucia-08 | https://www.instagram.com/reel/DgpyzoFOMAx/ |
 | 2026-12-06 18:03 | 2026-12-06-lucia-07 | https://www.instagram.com/reel/DgnWEtFh8Lh/ |
 | 2026-12-05 19:31 | 2026-12-05-lucia-06 | https://www.instagram.com/reel/Dgk7YsstqqO/ |
@@ -42,4 +43,3 @@ En espera de activar: **3**
 | 2026-12-01 13:34 | 2026-12-01-lucia-02 | https://www.instagram.com/reel/DgZ_UuJyiUB/ |
 | 2026-11-30 13:34 | 2026-11-30-lucia-01 | https://www.instagram.com/reel/DgXajR_RuQ1/ |
 | 2026-11-29 11:04 | 2026-11-29-pelu-domingo-libre | https://www.instagram.com/reel/DgUkjpoKw_l/ |
-| 2026-11-28 11:13 | 2026-11-28-barber-whatsapp-noche | https://www.instagram.com/reel/DgSA4P4or50/ |
