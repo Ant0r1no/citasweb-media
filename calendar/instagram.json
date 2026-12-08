@@ -396,11 +396,12 @@
   ],
   "caption": "",
   "ai": false,
-  "status": "pending",
+  "status": "missed",
   "facebook": false,
   "origen": "blog-historia",
   "blog_slug": "reducir-clientes-que-no-se-presentan",
-  "blog_titulo": "Cómo reducir los clientes que no se presentan a su cita (y cuánto te están costando)"
+  "blog_titulo": "Cómo reducir los clientes que no se presentan a su cita (y cuánto te están costando)",
+  "error": "no se publicó a tiempo (más de 12 h de retraso)"
  },
  {
   "id": "2026-12-08-lucia-09",
@@ -412,8 +413,11 @@
   "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/videos/lucia-09/cover.jpg",
   "caption": "La agenda de Lucía · Día 9/21 💇‍♀️\n\nMiércoles, 23:47: antes era un mensaje sin contestar. Hoy, una reserva confirmada.\n\n📌 Historia ficticia para enseñarte cómo funciona: Lucía y sus cifras son inventadas; los pasos, reales.\n\n🔔 Sigue el reto: mañana, día 10\n👉 https://citasweb.es/\n\n#peluqueria #reservasonline #agendaonline #autonomos #retocitasweb",
   "ai": false,
-  "status": "pending",
-  "facebook": true
+  "status": "published",
+  "facebook": true,
+  "ig_media_id": "17994402648082986",
+  "permalink": "https://www.instagram.com/reel/DgsYnl0PgbX/",
+  "published_at": "2026-12-08T17:01+01:00"
  },
  {
   "id": "2026-12-09-lucia-10",
