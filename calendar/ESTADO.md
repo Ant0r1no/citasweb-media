@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 09/12/2026 02:48 (hora de Madrid)
+Última revisión: 09/12/2026 14:45 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
 Facebook: ⚪ Facebook sin conectar: 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for s
 
 En espera de activar: **3**
 
-- Pendientes: **147** · Publicadas: **13** · Con problemas: **1**
+- Pendientes: **146** · Publicadas: **14** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-09 13:30 | REELS | 2026-12-09-lucia-10 |
 | 2026-12-10 13:30 | REELS | 2026-12-10-lucia-11 |
 | 2026-12-11 13:30 | REELS | 2026-12-11-lucia-12 |
 | 2026-12-12 13:30 | REELS | 2026-12-12-lucia-13 |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2026-12-19 13:30 | REELS | 2026-12-19-lucia-20 |
 | 2026-12-20 13:30 | REELS | 2026-12-20-lucia-21 |
 | 2026-12-21 10:00 | REELS | 2026-12-21-mc443250943 |
+| 2026-12-21 18:00 | REELS | 2026-12-21-blog-reservas-de-mesa-online-bares-restaurantes |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-09 14:46 | 2026-12-09-lucia-10 | https://www.instagram.com/reel/Dgut_-0BQeo/ |
 | 2026-12-08 17:01 | 2026-12-08-lucia-09 | https://www.instagram.com/reel/DgsYnl0PgbX/ |
 | 2026-12-08 05:44 | 2026-12-07-blog-reducir-clientes-que-no-se-presentan | https://www.instagram.com/reel/DgrLLHSBs1P/ |
 | 2026-12-07 16:53 | 2026-12-07-lucia-08 | https://www.instagram.com/reel/DgpyzoFOMAx/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-03 20:29 | 2026-12-03-lucia-04 | https://www.instagram.com/reel/Dgf4ea2zL8W/ |
 | 2026-12-02 13:34 | 2026-12-02-lucia-03 | https://www.instagram.com/reel/DgckKI0xgHh/ |
 | 2026-12-01 13:34 | 2026-12-01-lucia-02 | https://www.instagram.com/reel/DgZ_UuJyiUB/ |
-| 2026-11-30 13:34 | 2026-11-30-lucia-01 | https://www.instagram.com/reel/DgXajR_RuQ1/ |
