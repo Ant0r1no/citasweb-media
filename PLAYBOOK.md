@@ -239,3 +239,5 @@ El blog **lo publica el dueño** a mano, desde su panel. Claude no publica en la
 - Lo que sale en Instagram mientras Facebook está desconectado queda con `fb_status: "recuperar"`; cuando Facebook vuelva, el publicador lo saca en Facebook **una al día desde las 11:00**, por orden, sin perder la serie (campo `fb_recuperada: true`).
 - Clave nueva: mejor de **usuario del sistema** de Meta Business (no se anula al cambiar la contraseña). El dueño la pega en el secreto `FB_PAGE_TOKEN` de GitHub; Claude nunca la escribe.
 - Las tareas 2-6 se borraron por error ~02/12/2026 y se volvieron a crear el 09/12/2026. Si los retrasos vuelven, mirar primero que existan.
+
+- 09/12/2026 20:29: Facebook reconectado con clave de página nueva (sacada de una clave de usuario larga con el Explorador). Ya no caduca sola, pero deja de valer si se cambia la contraseña de Facebook o se quitan permisos a la app: entonces hay que repetir el proceso. Recuperación en marcha: lucia-08 ya está en FB y quedan 3, una al día desde las 11:00.
