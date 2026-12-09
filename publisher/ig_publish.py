@@ -298,7 +298,7 @@ class FB:
 
 
 def fb_due(cal, now):
-    out = []
+    out, rec = [], []
     for e in cal:
         if e.get("facebook") is False or (e["when"][:10] < FB_FROM and e.get("facebook") is not True):
             continue
@@ -309,6 +309,14 @@ def fb_due(cal, now):
         if e.get("status") == "hold":
             continue
         st = e.get("fb_status", "pending")
+        if st == "recuperar":
+            # publicación que no salió en Facebook (p. ej. porque estuvo desconectado): se recupera
+            # una al día, a partir de las 11:00, en cuanto Facebook vuelve a estar conectado
+            hoy = now.date().isoformat()
+            ya_hoy = any((x.get("fb_published_at") or "")[:10] == hoy and x.get("fb_recuperada") for x in cal)
+            if now.hour >= 11 and not ya_hoy and e.get("fb_tries", 0) < MAX_TRIES:
+                rec.append(e)
+            continue
         if st not in ("pending", "error") or e.get("fb_tries", 0) >= MAX_TRIES:
             continue
         when = datetime.fromisoformat(e["when"]).replace(tzinfo=TZ)
@@ -318,7 +326,8 @@ def fb_due(cal, now):
             e["fb_status"] = "missed"
             continue
         out.append(e)
-    return out
+    rec.sort(key=lambda x: x["when"])
+    return out + rec[:1]
 
 
 def run_facebook(cal, now, problems):
@@ -326,6 +335,11 @@ def run_facebook(cal, now, problems):
     global FB_CONN
     fb = FB()
     if not fb.connect():
+        # lo que ya salió en Instagram y no pudo salir en Facebook queda para recuperar (una al día)
+        for e in cal:
+            if (e.get("status") == "published" and e.get("facebook") is not False
+                    and e.get("fb_status", "pending") == "pending" and e["when"][:10] >= FB_FROM):
+                e["fb_status"] = "recuperar"
         return f"⚪ Facebook sin conectar: {fb.why}"
     due = fb_due(cal, now)[:1]  # como mucho una por ejecución: nunca ráfagas tras un retraso
     print(f"Facebook ({fb.name}) · {len(due)} publicación(es) por hacer")
@@ -333,14 +347,17 @@ def run_facebook(cal, now, problems):
         print(f"→ FB {e['id']}")
         if DRY:
             continue
+        recuperar = e.get("fb_status") == "recuperar"
         try:
             pid, link = fb.publish(e)
             e.update(fb_status="published", fb_post_id=pid, fb_permalink=link,
                      fb_published_at=datetime.now(TZ).isoformat(timespec="minutes"))
+            if recuperar:
+                e["fb_recuperada"] = True
             e.pop("fb_error", None)
         except (IGError, requests.RequestException) as ex:
             e["fb_tries"] = e.get("fb_tries", 0) + 1
-            e["fb_status"] = "error"
+            e["fb_status"] = "recuperar" if recuperar else "error"
             e["fb_error"] = limpio(ex)[:300]
             problems.append({"id": "FB " + e["id"], "when": e["when"], "error": e["fb_error"]})
             print(f"   ERROR FB: {ex}")

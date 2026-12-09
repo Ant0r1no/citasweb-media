@@ -347,7 +347,8 @@
    "likes": 0,
    "comments": 0,
    "ts": "2026-12-09T14:45+01:00"
-  }
+  },
+  "fb_status": "recuperar"
  },
  {
   "id": "2026-12-07-mc399799964",
@@ -385,7 +386,8 @@
    "likes": 1,
    "comments": 0,
    "ts": "2026-12-09T14:45+01:00"
-  }
+  },
+  "fb_status": "recuperar"
  },
  {
   "id": "2026-12-07-historia-reducir-clientes-que-no-se-presentan",
@@ -423,7 +425,8 @@
    "likes": 1,
    "comments": 0,
    "ts": "2026-12-09T14:45+01:00"
-  }
+  },
+  "fb_status": "recuperar"
  },
  {
   "id": "2026-12-09-lucia-10",
@@ -444,7 +447,8 @@
    "likes": 0,
    "comments": 0,
    "ts": "2026-12-09T14:45+01:00"
-  }
+  },
+  "fb_status": "recuperar"
  },
  {
   "id": "2026-12-10-lucia-11",
