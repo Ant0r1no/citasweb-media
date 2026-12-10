@@ -396,7 +396,16 @@
    "comments": 0,
    "ts": "2026-12-10T05:42+01:00"
   },
-  "fb_status": "recuperar"
+  "fb_status": "published",
+  "fb_post_id": "2152256955397233",
+  "fb_permalink": "https://www.facebook.com/2152256955397233",
+  "fb_published_at": "2026-12-10T11:03+01:00",
+  "fb_recuperada": true,
+  "fb_stats": {
+   "likes": 0,
+   "comments": 0,
+   "ts": "2026-12-10T11:03+01:00"
+  }
  },
  {
   "id": "2026-12-07-historia-reducir-clientes-que-no-se-presentan",
