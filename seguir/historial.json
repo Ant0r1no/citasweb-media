@@ -419,6 +419,76 @@
       "sector": "asociación de empresarios",
       "url": "https://www.instagram.com/ajesalamanca/",
       "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Body Positive, centro de quiromasaje",
+      "ciudad": "Gijón",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/bodypositivegijon/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Centro Retamas",
+      "ciudad": "Gijón",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/retamasgijon/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Adaia Quiromasaje Osteopatía",
+      "ciudad": "Gijón",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/adaiaquiromasaje_gijon/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "El Hammam de Gijón",
+      "ciudad": "Gijón",
+      "sector": "masajes / spa",
+      "url": "https://www.instagram.com/elhammamdegijon/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Qurtuba Senses",
+      "ciudad": "Córdoba",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/qurtubasenses/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Academia London Córdoba",
+      "ciudad": "Córdoba",
+      "sector": "academia",
+      "url": "https://www.instagram.com/londoncordoba/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Academia Cruz Conde",
+      "ciudad": "Córdoba",
+      "sector": "academia",
+      "url": "https://www.instagram.com/academiacruzconde/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "GO Idiomas",
+      "ciudad": "Gijón",
+      "sector": "academia",
+      "url": "https://www.instagram.com/goidiomasgijon/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Globe Language School",
+      "ciudad": "Gijón",
+      "sector": "academia",
+      "url": "https://www.instagram.com/globeschool/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Cámara de Comercio de Gijón",
+      "ciudad": "Gijón",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaradegijon/",
+      "fecha": "2026-12-10"
     }
   ],
   "facebook": [
@@ -841,6 +911,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.facebook.com/camaracomerciocantabria/",
       "fecha": "2026-12-03"
+    },
+    {
+      "nombre": "Centro de Masaje Bego",
+      "ciudad": "Gijón",
+      "sector": "masajes",
+      "url": "https://www.facebook.com/CentroDeMasajeBego/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Esencia Wellness, Centro de Quiromasaje",
+      "ciudad": "Gijón",
+      "sector": "masajes",
+      "url": "https://www.facebook.com/ESENCIAWELLNESS/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Tradición Wellness Gijón",
+      "ciudad": "Gijón",
+      "sector": "masajes",
+      "url": "https://www.facebook.com/tradicionwellnessgijon/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Getbak, Centro de Quiromasaje",
+      "ciudad": "Córdoba",
+      "sector": "masajes",
+      "url": "https://www.facebook.com/getbakquiromasajecordoba/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Estética y Quiromasaje Butterfly",
+      "ciudad": "Córdoba",
+      "sector": "masajes / estética",
+      "url": "https://www.facebook.com/Esteticabutterflycordoba/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Eurolingua",
+      "ciudad": "Córdoba",
+      "sector": "academia",
+      "url": "https://www.facebook.com/Eurolinguacordoba/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Academia Learning Córdoba",
+      "ciudad": "Córdoba",
+      "sector": "academia",
+      "url": "https://www.facebook.com/learningcordoba/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "GO Idiomas",
+      "ciudad": "Gijón",
+      "sector": "academia",
+      "url": "https://www.facebook.com/GoidiomasGijon/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Babel Center, Academia de Idiomas",
+      "ciudad": "Gijón",
+      "sector": "academia",
+      "url": "https://www.facebook.com/babelcentergijon/",
+      "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Cámara de Comercio de Gijón",
+      "ciudad": "Gijón",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/camaradegijon/",
+      "fecha": "2026-12-10"
     }
   ]
 }
