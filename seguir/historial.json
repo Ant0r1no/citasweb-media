@@ -489,6 +489,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.instagram.com/camaradegijon/",
       "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "Vértice Restaurante",
+      "ciudad": "Burgos",
+      "sector": "restaurante",
+      "url": "https://www.instagram.com/verticerestaurante/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "La Sastrería Restaurante",
+      "ciudad": "Burgos",
+      "sector": "restaurante",
+      "url": "https://www.instagram.com/lasastreriaburgos/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Restaurante El Lagar",
+      "ciudad": "Logroño",
+      "sector": "restaurante",
+      "url": "https://www.instagram.com/ellagarlogrono/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "La Despensa del Marqués",
+      "ciudad": "Logroño",
+      "sector": "restaurante",
+      "url": "https://www.instagram.com/ladespensadelmarques/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Limpiezas Cleymar",
+      "ciudad": "Burgos",
+      "sector": "limpieza",
+      "url": "https://www.instagram.com/limpiezascleymar/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Limpiezas Vivema",
+      "ciudad": "Burgos",
+      "sector": "limpieza",
+      "url": "https://www.instagram.com/limpiezasvivemasl/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "100% Limpio Burgos",
+      "ciudad": "Burgos",
+      "sector": "limpieza",
+      "url": "https://www.instagram.com/100xcienlimpio/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Limpiezas Rue",
+      "ciudad": "Logroño",
+      "sector": "limpieza",
+      "url": "https://www.instagram.com/limpiezasrue/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "LH Limpiezas e Higienización",
+      "ciudad": "Logroño",
+      "sector": "limpieza",
+      "url": "https://www.instagram.com/lhlimpiezas/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Cámara de Comercio de Burgos",
+      "ciudad": "Burgos",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaradeburgos/",
+      "fecha": "2026-12-11"
     }
   ],
   "facebook": [
@@ -981,6 +1051,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.facebook.com/camaradegijon/",
       "fecha": "2026-12-10"
+    },
+    {
+      "nombre": "La Sastrería Restaurante",
+      "ciudad": "Burgos",
+      "sector": "restaurante",
+      "url": "https://www.facebook.com/lasastreriarestauranteburgos/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Polvorilla Restaurante",
+      "ciudad": "Burgos",
+      "sector": "restaurante",
+      "url": "https://www.facebook.com/PolvorillaBurgos/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "El Comienzo Restaurante",
+      "ciudad": "Logroño",
+      "sector": "restaurante",
+      "url": "https://www.facebook.com/Elcomienzorestaurante/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "La Trattoria Logroño",
+      "ciudad": "Logroño",
+      "sector": "restaurante",
+      "url": "https://www.facebook.com/RestauranteLaTrattoria/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Limpiezas Express Burgos",
+      "ciudad": "Burgos",
+      "sector": "limpieza",
+      "url": "https://www.facebook.com/limpiezaburgos/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Limpiezas Vivema",
+      "ciudad": "Burgos",
+      "sector": "limpieza",
+      "url": "https://www.facebook.com/limpiezasvivema/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Limpiezas Hera",
+      "ciudad": "Logroño",
+      "sector": "limpieza",
+      "url": "https://www.facebook.com/limpiezashera/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Limpiezas CVD",
+      "ciudad": "Logroño",
+      "sector": "limpieza",
+      "url": "https://www.facebook.com/limpiezascvd/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Agencia de Limpiezas Iris",
+      "ciudad": "Logroño",
+      "sector": "limpieza",
+      "url": "https://www.facebook.com/AgenciaDeLimpiezasIris/",
+      "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "Cámara de Comercio e Industria de Burgos",
+      "ciudad": "Burgos",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/camaraburgos/",
+      "fecha": "2026-12-11"
     }
   ]
 }
