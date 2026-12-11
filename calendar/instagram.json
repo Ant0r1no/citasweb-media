@@ -521,7 +521,21 @@
   "facebook": true,
   "ig_media_id": "18086308502409292",
   "permalink": "https://www.instagram.com/reel/DgzvQa5Iut0/",
-  "published_at": "2026-12-11T13:34+01:00"
+  "published_at": "2026-12-11T13:34+01:00",
+  "fb_status": "published",
+  "fb_post_id": "1146147801563305",
+  "fb_permalink": "https://www.facebook.com/1146147801563305",
+  "fb_published_at": "2026-12-11T13:34+01:00",
+  "stats": {
+   "likes": 0,
+   "comments": 0,
+   "ts": "2026-12-11T13:33+01:00"
+  },
+  "fb_stats": {
+   "likes": 0,
+   "comments": 0,
+   "ts": "2026-12-11T13:33+01:00"
+  }
  },
  {
   "id": "2026-12-12-lucia-13",
