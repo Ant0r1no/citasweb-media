@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 12/12/2026 11:03 (hora de Madrid)
+Última revisión: 12/12/2026 13:33 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 16
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 17
 
 En espera de activar: **3**
 
-- Pendientes: **144** · Publicadas: **16** · Con problemas: **1**
+- Pendientes: **143** · Publicadas: **17** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-12 13:30 | REELS | 2026-12-12-lucia-13 |
 | 2026-12-13 13:30 | REELS | 2026-12-13-lucia-14 |
 | 2026-12-14 13:30 | REELS | 2026-12-14-lucia-15 |
 | 2026-12-14 18:00 | REELS | 2026-12-14-blog-boton-reservar-instagram-facebook-whatsapp |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2026-12-21 18:00 | REELS | 2026-12-21-blog-reservas-de-mesa-online-bares-restaurantes |
 | 2026-12-21 18:30 | STORIES | 2026-12-21-historia-reservas-de-mesa-online-bares-restaurantes |
 | 2026-12-22 18:00 | REELS | 2026-12-22-mc399799803 |
+| 2026-12-23 10:00 | REELS | 2026-12-23-mc399800319 |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-12 13:35 | 2026-12-12-lucia-13 | https://www.instagram.com/reel/Dg2ULGFo4PA/ |
 | 2026-12-11 13:34 | 2026-12-11-lucia-12 | https://www.instagram.com/reel/DgzvQa5Iut0/ |
 | 2026-12-10 13:34 | 2026-12-10-lucia-11 | https://www.instagram.com/reel/DgxKe5EAykU/ |
 | 2026-12-09 14:46 | 2026-12-09-lucia-10 | https://www.instagram.com/reel/Dgut_-0BQeo/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-06 18:03 | 2026-12-06-lucia-07 | https://www.instagram.com/reel/DgnWEtFh8Lh/ |
 | 2026-12-05 19:31 | 2026-12-05-lucia-06 | https://www.instagram.com/reel/Dgk7YsstqqO/ |
 | 2026-12-04 19:58 | 2026-12-04-lucia-05 | https://www.instagram.com/reel/DgiZoxQN-jZ/ |
-| 2026-12-03 20:29 | 2026-12-03-lucia-04 | https://www.instagram.com/reel/Dgf4ea2zL8W/ |
