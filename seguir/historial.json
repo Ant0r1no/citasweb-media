@@ -559,6 +559,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.instagram.com/camaradeburgos/",
       "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "ConCiencia Fisioterapia",
+      "ciudad": "Oviedo",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/conciencia_fisioterapia/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "MAM Fisioterapia & Osteopatía",
+      "ciudad": "Oviedo",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/mam_oviedo/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Menssana Fisioterapia Integrativa",
+      "ciudad": "Oviedo",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/menssana.oviedo/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Munia Beauty Center",
+      "ciudad": "Oviedo",
+      "sector": "centro de estética",
+      "url": "https://www.instagram.com/muniabeautycenter/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Génesis Estética",
+      "ciudad": "Oviedo",
+      "sector": "centro de estética",
+      "url": "https://www.instagram.com/genesis.estetica.oviedo/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Soma Fisioterapia",
+      "ciudad": "Almería",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/somafisioterapia_almeria/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Clínica de Fisioterapia Alfareros",
+      "ciudad": "Almería",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/fisioalfareros/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Naturamar Estética",
+      "ciudad": "Almería",
+      "sector": "centro de estética",
+      "url": "https://www.instagram.com/naturamarestetica/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Estética y Láser Almería",
+      "ciudad": "Almería",
+      "sector": "centro de estética",
+      "url": "https://www.instagram.com/esteticareyescatolicos/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Cámara de Comercio de Almería",
+      "ciudad": "Almería",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaralmeria/",
+      "fecha": "2026-12-12"
     }
   ],
   "facebook": [
@@ -1121,6 +1191,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.facebook.com/camaraburgos/",
       "fecha": "2026-12-11"
+    },
+    {
+      "nombre": "SUMA Fisioterapia",
+      "ciudad": "Oviedo",
+      "sector": "fisioterapia",
+      "url": "https://www.facebook.com/sumafisio/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Clínica de Fisioterapia María Gavito",
+      "ciudad": "Oviedo",
+      "sector": "fisioterapia",
+      "url": "https://www.facebook.com/cdfmariagavito/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Centro de Estética Coqueta",
+      "ciudad": "Oviedo",
+      "sector": "centro de estética",
+      "url": "https://www.facebook.com/Coqueta.bellezaybienestar/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Cuídateme Estética",
+      "ciudad": "Oviedo",
+      "sector": "centro de estética",
+      "url": "https://www.facebook.com/esteticacuidateme/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Fisioterapia Almería Centro",
+      "ciudad": "Almería",
+      "sector": "fisioterapia",
+      "url": "https://www.facebook.com/FisioterapiaAlmeriaCentro/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "ALMA Fisioterapia",
+      "ciudad": "Almería",
+      "sector": "fisioterapia",
+      "url": "https://www.facebook.com/ClinicaALMAFisioterapia/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Estética Ars",
+      "ciudad": "Almería",
+      "sector": "centro de estética",
+      "url": "https://www.facebook.com/ARSESTETICAALMERIA/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Estética Naturamar Almería",
+      "ciudad": "Almería",
+      "sector": "centro de estética",
+      "url": "https://www.facebook.com/CentroEsteticaAlmeriaNaturamar/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Estética Santa Rita",
+      "ciudad": "Almería",
+      "sector": "centro de estética",
+      "url": "https://www.facebook.com/esteticasantaritaalmeria/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Cámara de Comercio de Almería",
+      "ciudad": "Almería",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/camaradealmeria/",
+      "fecha": "2026-12-12"
     }
   ]
 }
