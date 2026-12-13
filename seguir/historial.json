@@ -629,6 +629,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.instagram.com/camaralmeria/",
       "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "La Barbería de Vigo",
+      "ciudad": "Vigo",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/labarberiadevigo_barbershop/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Barbería Norte Vigo",
+      "ciudad": "Vigo",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/barberianortevigo/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "La Barbería de Minguela",
+      "ciudad": "Vigo",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/labarberiademinguela/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Clínica Felina Vigo",
+      "ciudad": "Vigo",
+      "sector": "veterinaria",
+      "url": "https://www.instagram.com/clinicafelinavigo/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Centro Veterinario Navia",
+      "ciudad": "Vigo",
+      "sector": "veterinaria",
+      "url": "https://www.instagram.com/centroveterinarionavia/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Barber Shop Zona 7",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/barbershopzona_7/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Fussion Peluquería Caballeros",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/fussionpeluqueriacaballeros/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Clínica Veterinaria Tibicenas",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "sector": "veterinaria",
+      "url": "https://www.instagram.com/clinicaveterinariatibicenas/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Proxem Veterinaria",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "sector": "veterinaria",
+      "url": "https://www.instagram.com/veterinaria.proxem/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Cámara de Comercio de Pontevedra, Vigo y Vilagarcía",
+      "ciudad": "Vigo",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camarapvv/",
+      "fecha": "2026-12-13"
     }
   ],
   "facebook": [
@@ -1261,6 +1331,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.facebook.com/camaradealmeria/",
       "fecha": "2026-12-12"
+    },
+    {
+      "nombre": "Xacobe Barbería",
+      "ciudad": "Vigo",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/XacobeBarberia/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Barbería Juan",
+      "ciudad": "Vigo",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/barberiajuanvigo/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Clínica Veterinaria Tafí",
+      "ciudad": "Vigo",
+      "sector": "veterinaria",
+      "url": "https://www.facebook.com/veterinariatafi/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Sabuesos Clínica Veterinaria",
+      "ciudad": "Vigo",
+      "sector": "veterinaria",
+      "url": "https://www.facebook.com/Sabuesoscv/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Cruz Verde Veterinaria",
+      "ciudad": "Vigo",
+      "sector": "veterinaria",
+      "url": "https://www.facebook.com/vetcruzverde/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Haz Barbershop",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/hazpeluqueros/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "The Classic Barber Shop",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/theclassicbarbershop7palmas/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Clínica Veterinaria Mesa y López",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "sector": "veterinaria",
+      "url": "https://www.facebook.com/cvmesaylopez/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Clínica Veterinaria Arenales",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "sector": "veterinaria",
+      "url": "https://www.facebook.com/ClinicaVeterinariaArenales/",
+      "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Cámara de Comercio de Pontevedra, Vigo y Vilagarcía",
+      "ciudad": "Vigo",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/camaracomerciopvv/",
+      "fecha": "2026-12-13"
     }
   ]
 }
