@@ -699,6 +699,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.instagram.com/camarapvv/",
       "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "Nails Sense Palma",
+      "ciudad": "Palma",
+      "sector": "uñas",
+      "url": "https://www.instagram.com/nails_sense_palma/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Diamond Nails",
+      "ciudad": "Palma",
+      "sector": "uñas",
+      "url": "https://www.instagram.com/diamondnailspalma/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Majestic Tattoo Studio",
+      "ciudad": "Palma",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.instagram.com/majestictattoostudio/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Isla Tattoo",
+      "ciudad": "Palma",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.instagram.com/islatattoo_mallorca/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "LeQnails",
+      "ciudad": "León",
+      "sector": "uñas",
+      "url": "https://www.instagram.com/leqnailssalon/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Emporio Nails&Spa",
+      "ciudad": "León",
+      "sector": "uñas",
+      "url": "https://www.instagram.com/emporio.nails.leon/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Sunset Tattoo & Piercing",
+      "ciudad": "León",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.instagram.com/sunset.tattoostudioleon/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Inked-In Tattoo Studio",
+      "ciudad": "León",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.instagram.com/inked.in_tattoo_studio/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Cold Town Tattoo",
+      "ciudad": "León",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.instagram.com/coldtown_tattoo/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Cambra de Comerç de Mallorca",
+      "ciudad": "Palma",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/cambramallorca/",
+      "fecha": "2026-12-14"
     }
   ],
   "facebook": [
@@ -1401,6 +1471,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.facebook.com/camaracomerciopvv/",
       "fecha": "2026-12-13"
+    },
+    {
+      "nombre": "VIP Nails Palma",
+      "ciudad": "Palma",
+      "sector": "uñas",
+      "url": "https://www.facebook.com/vipnailspalma/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Anita Nails Palma",
+      "ciudad": "Palma",
+      "sector": "uñas",
+      "url": "https://www.facebook.com/anitanailspalma/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Majestic Tattoo Studio",
+      "ciudad": "Palma",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.facebook.com/majestictattoostudio/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Lucky Tattoo Studio",
+      "ciudad": "Palma",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.facebook.com/LuckyTattoStudioMallorca/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Mystic Tattoo Factory",
+      "ciudad": "Palma",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.facebook.com/mystictattoofactorymallorca/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Miss Uñas León",
+      "ciudad": "León",
+      "sector": "uñas",
+      "url": "https://www.facebook.com/salonmissunasleon/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Nails Art León",
+      "ciudad": "León",
+      "sector": "uñas",
+      "url": "https://www.facebook.com/nailsartleon/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Sunset Tattoo Studio",
+      "ciudad": "León",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.facebook.com/sunsettattoostudio/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Black Opium Tattoo Estudio León",
+      "ciudad": "León",
+      "sector": "estudio de tatuajes",
+      "url": "https://www.facebook.com/blackopiumtattoo/",
+      "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Cambra de Comerç de Mallorca",
+      "ciudad": "Palma",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/cambramallorca/",
+      "fecha": "2026-12-14"
     }
   ]
 }
