@@ -646,11 +646,14 @@
   "cover": "https://raw.githubusercontent.com/Ant0r1no/citasweb-media/main/posts/2026-12-14-blog-boton-reservar-instagram-facebook-whatsapp/cover.jpg",
   "caption": "Tus clientes ya te encuentran en Instagram, Facebook y WhatsApp 📲\n\nDónde poner tu enlace de reservas en cada red para que reserven solos, paso a paso: en nuestro blog.\n\n💬 Comenta \"CITA\" y te enseño cómo funciona\n👉 https://citasweb.es/blog/boton-reservar-instagram-facebook-whatsapp\n\n#instagramparanegocios #whatsappbusiness #reservasonline #negociolocal #autonomos",
   "ai": false,
-  "status": "pending",
+  "status": "published",
   "facebook": true,
   "origen": "blog",
   "blog_slug": "boton-reservar-instagram-facebook-whatsapp",
-  "blog_titulo": "Cómo poner un botón de reservar en Instagram, Facebook y WhatsApp (paso a paso)"
+  "blog_titulo": "Cómo poner un botón de reservar en Instagram, Facebook y WhatsApp (paso a paso)",
+  "ig_media_id": "18226628476352525",
+  "permalink": "https://www.instagram.com/reel/Dg78ownBXjs/",
+  "published_at": "2026-12-14T18:05+01:00"
  },
  {
   "id": "2026-12-14-historia-boton-reservar-instagram-facebook-whatsapp",
