@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 14/12/2026 12:03 (hora de Madrid)
+Última revisión: 14/12/2026 13:33 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 18
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 19
 
 En espera de activar: **3**
 
-- Pendientes: **142** · Publicadas: **18** · Con problemas: **1**
+- Pendientes: **141** · Publicadas: **19** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-14 13:30 | REELS | 2026-12-14-lucia-15 |
 | 2026-12-14 18:00 | REELS | 2026-12-14-blog-boton-reservar-instagram-facebook-whatsapp |
 | 2026-12-14 18:30 | STORIES | 2026-12-14-historia-boton-reservar-instagram-facebook-whatsapp |
 | 2026-12-15 13:30 | REELS | 2026-12-15-lucia-16 |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2026-12-22 18:00 | REELS | 2026-12-22-mc399799803 |
 | 2026-12-23 10:00 | REELS | 2026-12-23-mc399800319 |
 | 2026-12-24 10:00 | REELS | 2026-12-24-navidad-cierra-sin-perder |
+| 2026-12-25 10:00 | REELS | 2026-12-25-navidad-mientras-celebras |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-14 13:34 | 2026-12-14-lucia-15 | https://www.instagram.com/reel/Dg7ds99h5CE/ |
 | 2026-12-13 13:34 | 2026-12-13-lucia-14 | https://www.instagram.com/reel/Dg445tghVSb/ |
 | 2026-12-12 13:35 | 2026-12-12-lucia-13 | https://www.instagram.com/reel/Dg2ULGFo4PA/ |
 | 2026-12-11 13:34 | 2026-12-11-lucia-12 | https://www.instagram.com/reel/DgzvQa5Iut0/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-08 05:44 | 2026-12-07-blog-reducir-clientes-que-no-se-presentan | https://www.instagram.com/reel/DgrLLHSBs1P/ |
 | 2026-12-07 16:53 | 2026-12-07-lucia-08 | https://www.instagram.com/reel/DgpyzoFOMAx/ |
 | 2026-12-06 18:03 | 2026-12-06-lucia-07 | https://www.instagram.com/reel/DgnWEtFh8Lh/ |
-| 2026-12-05 19:31 | 2026-12-05-lucia-06 | https://www.instagram.com/reel/Dgk7YsstqqO/ |

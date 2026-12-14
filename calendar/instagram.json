@@ -620,7 +620,21 @@
   "facebook": true,
   "ig_media_id": "18104653490387668",
   "permalink": "https://www.instagram.com/reel/Dg7ds99h5CE/",
-  "published_at": "2026-12-14T13:34+01:00"
+  "published_at": "2026-12-14T13:34+01:00",
+  "fb_status": "published",
+  "fb_post_id": "1186666770495058",
+  "fb_permalink": "https://www.facebook.com/1186666770495058",
+  "fb_published_at": "2026-12-14T13:34+01:00",
+  "stats": {
+   "likes": 0,
+   "comments": 0,
+   "ts": "2026-12-14T13:33+01:00"
+  },
+  "fb_stats": {
+   "likes": 0,
+   "comments": 0,
+   "ts": "2026-12-14T13:33+01:00"
+  }
  },
  {
   "id": "2026-12-14-blog-boton-reservar-instagram-facebook-whatsapp",
