@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 15/12/2026 11:03 (hora de Madrid)
+Última revisión: 15/12/2026 13:33 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 20
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 21
 
 En espera de activar: **3**
 
-- Pendientes: **139** · Publicadas: **21** · Con problemas: **1**
+- Pendientes: **138** · Publicadas: **22** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-15 13:30 | REELS | 2026-12-15-lucia-16 |
 | 2026-12-16 13:30 | REELS | 2026-12-16-lucia-17 |
 | 2026-12-17 13:30 | REELS | 2026-12-17-lucia-18 |
 | 2026-12-18 13:30 | REELS | 2026-12-18-lucia-19 |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2026-12-25 10:00 | REELS | 2026-12-25-navidad-mientras-celebras |
 | 2026-12-26 10:00 | REELS | 2026-12-26-estetica-cuesta-enero |
 | 2026-12-27 10:00 | REELS | 2026-12-27-restaurante-reyes |
+| 2026-12-28 10:00 | REELS | 2026-12-28-taller-viajes-reyes |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-15 13:34 | 2026-12-15-lucia-16 | https://www.instagram.com/reel/Dg-CeWkNMYO/ |
 | 2026-12-14 18:32 | 2026-12-14-historia-boton-reservar-instagram-facebook-whatsapp | https://www.instagram.com/stories/citasweb.es/4052113027143252770 |
 | 2026-12-14 18:05 | 2026-12-14-blog-boton-reservar-instagram-facebook-whatsapp | https://www.instagram.com/reel/Dg78ownBXjs/ |
 | 2026-12-14 13:34 | 2026-12-14-lucia-15 | https://www.instagram.com/reel/Dg7ds99h5CE/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-10 13:34 | 2026-12-10-lucia-11 | https://www.instagram.com/reel/DgxKe5EAykU/ |
 | 2026-12-09 14:46 | 2026-12-09-lucia-10 | https://www.instagram.com/reel/Dgut_-0BQeo/ |
 | 2026-12-08 17:01 | 2026-12-08-lucia-09 | https://www.instagram.com/reel/DgsYnl0PgbX/ |
-| 2026-12-08 05:44 | 2026-12-07-blog-reducir-clientes-que-no-se-presentan | https://www.instagram.com/reel/DgrLLHSBs1P/ |
