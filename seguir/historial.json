@@ -769,6 +769,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.instagram.com/cambramallorca/",
       "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "DENTINY",
+      "ciudad": "Castellón de la Plana",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/dentiny.es/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Dental Plus Castellón",
+      "ciudad": "Castellón de la Plana",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/dentalpluscastellon/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Clínicas Nou Dent Castellón",
+      "ciudad": "Castellón de la Plana",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/clinicasnoudent.castellon/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Chillida & Constante",
+      "ciudad": "Castellón de la Plana",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/chillida_constante/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Meraki Badajoz",
+      "ciudad": "Badajoz",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/merakibadajoz/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Hidalgo Peluqueros Badajoz",
+      "ciudad": "Badajoz",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/hidalgopeluquerosbadajoz/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Juan Leal Peluquería",
+      "ciudad": "Badajoz",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/juanlealpeluqueria/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Alex Barber-shop Badajoz",
+      "ciudad": "Badajoz",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/alex_barbershop_badajoz_/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Comercio de Castellón",
+      "ciudad": "Castellón de la Plana",
+      "sector": "asociación de comercio",
+      "url": "https://www.instagram.com/castelloncomercio/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Cámara de Comercio de Badajoz",
+      "ciudad": "Badajoz",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camarabadajoz/",
+      "fecha": "2026-12-15"
     }
   ],
   "facebook": [
@@ -1541,6 +1611,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.facebook.com/cambramallorca/",
       "fecha": "2026-12-14"
+    },
+    {
+      "nombre": "Clínica Dental Inés Royo",
+      "ciudad": "Castellón de la Plana",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/clinicadentalinesroyo/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Clínica Dental Elena Queral",
+      "ciudad": "Castellón de la Plana",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/clinicadentalelenaqueral/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Segura Palau Clínica Dental",
+      "ciudad": "Castellón de la Plana",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/SeguraPalauClinicaDental/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Clínica Giodental",
+      "ciudad": "Castellón de la Plana",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/ClinicaGioDental/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Cyclo Peluquería Centro de Belleza",
+      "ciudad": "Badajoz",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/CycloPeluqueriaCentroDeBelleza/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Peinarte Quality&Price",
+      "ciudad": "Badajoz",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/PeinArteBadajoz/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Niny Sánchez-Hidalgo Peluqueros",
+      "ciudad": "Badajoz",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/ninysanchezpeluqueria/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "MÍA peluquería y belleza",
+      "ciudad": "Badajoz",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/miapeluqueriaybelleza/",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Cámara de Comercio de Castellón",
+      "ciudad": "Castellón de la Plana",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/173636359363430",
+      "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Cámara de Comercio de Badajoz",
+      "ciudad": "Badajoz",
+      "sector": "cámara de comercio",
+      "url": "https://www.facebook.com/camarabadajoz/",
+      "fecha": "2026-12-15"
     }
   ]
 }
