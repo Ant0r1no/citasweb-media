@@ -839,6 +839,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.instagram.com/camarabadajoz/",
       "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Tallers GT Tarragona",
+      "ciudad": "Tarragona",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/tallersgttarragona/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Taller Mecànic Romagar",
+      "ciudad": "Tarragona",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/tallerromagar_tarragona/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Pilates Corner Tarragona",
+      "ciudad": "Tarragona",
+      "sector": "estudio de pilates",
+      "url": "https://www.instagram.com/pilatescornertgn/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "ALINEA Tarragona",
+      "ciudad": "Tarragona",
+      "sector": "estudio de pilates",
+      "url": "https://www.instagram.com/alineatarragona/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Taller Mecánico Paco Guerrero",
+      "ciudad": "Albacete",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/tallermecanicopacoguerrero/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Talleres Marpu",
+      "ciudad": "Albacete",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/talleresmarpualbacete/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Talleres Auto-Herna",
+      "ciudad": "Albacete",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/talleresautoherna/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "SAPIAL Salud Pilates Albacete",
+      "ciudad": "Albacete",
+      "sector": "estudio de pilates",
+      "url": "https://www.instagram.com/saludpilatesalbacete/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Organic Pilates Albacete",
+      "ciudad": "Albacete",
+      "sector": "estudio de pilates",
+      "url": "https://www.instagram.com/organic.pilates.albacete/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "AJE Albacete (Jóvenes Empresarios)",
+      "ciudad": "Albacete",
+      "sector": "cuenta útil: asociación de empresarios",
+      "url": "https://www.instagram.com/ajealbacete/",
+      "fecha": "2026-12-16"
     }
   ],
   "facebook": [
@@ -1681,6 +1751,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.facebook.com/camarabadajoz/",
       "fecha": "2026-12-15"
+    },
+    {
+      "nombre": "Velasco Motors",
+      "ciudad": "Tarragona",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/velascomotorstarragona/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Talleres Navarro",
+      "ciudad": "Tarragona",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/talleresnavarrotgn/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Pilates Corner",
+      "ciudad": "Tarragona",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/Pilatescornertarragona/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Pilaten Tarragona",
+      "ciudad": "Tarragona",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/pilatentarragona/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Talleres AGM Albacete",
+      "ciudad": "Albacete",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/talleresagm/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Talleres La Cruz Automoción",
+      "ciudad": "Albacete",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/tallereslacruz.automocion/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "CALISTENIA Pilates & Wellness",
+      "ciudad": "Albacete",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/calisteniapilates/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Salud Pilates Albacete",
+      "ciudad": "Albacete",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/saludpilatesalbacete/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Centro Médico Pilates Albacete",
+      "ciudad": "Albacete",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/centromedicopilates/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Tarragona Comerç",
+      "ciudad": "Tarragona",
+      "sector": "cuenta útil: comercio local",
+      "url": "https://www.facebook.com/TGNComerc/",
+      "fecha": "2026-12-16"
     }
   ]
 }
