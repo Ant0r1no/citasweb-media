@@ -909,6 +909,76 @@
       "sector": "cuenta útil: asociación de empresarios",
       "url": "https://www.instagram.com/ajealbacete/",
       "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Autoescuela Cobisa",
+      "ciudad": "Cobisa (Toledo)",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelacobisa/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Autoescuela Bisagra",
+      "ciudad": "Toledo",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/bisagravial/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Psicología Cuidados Toledo",
+      "ciudad": "Toledo",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/psicologiacuidadostoledo/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Ceteco Centro Psicológico",
+      "ciudad": "Toledo",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/cetecopsicologos/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Autoescuela La Galeona",
+      "ciudad": "Cádiz",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelalagaleona/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Autoescuela Victoria",
+      "ciudad": "Cádiz",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelavictoriacadiz/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Erytheia Psicología",
+      "ciudad": "Cádiz",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/erytheiapsicologia/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Centro Syam Cádiz",
+      "ciudad": "Cádiz",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/centro_syamcadiz/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Cámara de Comercio de Toledo",
+      "ciudad": "Toledo",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaracomerciotoledo/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Cámara de Comercio de Cádiz",
+      "ciudad": "Cádiz",
+      "sector": "cámara de comercio",
+      "url": "https://www.instagram.com/camaracadiz/",
+      "fecha": "2026-12-17"
     }
   ],
   "facebook": [
@@ -1821,6 +1891,76 @@
       "sector": "cuenta útil: comercio local",
       "url": "https://www.facebook.com/TGNComerc/",
       "fecha": "2026-12-16"
+    },
+    {
+      "nombre": "Autoescuela Medina Vial",
+      "ciudad": "Toledo",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/aemedinatoledo/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Autoescuela Cobisa",
+      "ciudad": "Cobisa (Toledo)",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/p/Autoescuela-Cobisa-100033986725863/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Centro Psicología Vínculos Toledo",
+      "ciudad": "Toledo",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/vinculostoledo",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Centro de Psicología Mi Psicólogo en Toledo",
+      "ciudad": "Toledo",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/centroPsicoPo/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Autoescuela Canalejas Cádiz",
+      "ciudad": "Cádiz",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/autoescuelacanalejascadiz/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Autoescuela Élite",
+      "ciudad": "Cádiz",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/AutoescuelaEliteCadiz/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Cepsys - Psicólogo Cádiz",
+      "ciudad": "Cádiz",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/psicologocadiz/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Centro SYAM",
+      "ciudad": "Cádiz",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/centrosyam/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Agalma: Consulta de Psicología y Psiquiatría",
+      "ciudad": "Cádiz",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/SaludMentalCadiz/",
+      "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Viveros de Empresas de Toledo",
+      "ciudad": "Toledo",
+      "sector": "cuenta útil: vivero de empresas",
+      "url": "https://www.facebook.com/ViverosToledo/",
+      "fecha": "2026-12-17"
     }
   ]
 }
