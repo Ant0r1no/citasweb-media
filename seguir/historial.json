@@ -979,6 +979,76 @@
       "sector": "cámara de comercio",
       "url": "https://www.instagram.com/camaracadiz/",
       "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "Nutricionista Dietista Huelva (Dieteticon)",
+      "ciudad": "Huelva",
+      "sector": "nutricionista",
+      "url": "https://www.instagram.com/dieteconhuelva/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Centro Int. Dietética Huelva",
+      "ciudad": "Huelva",
+      "sector": "nutricionista",
+      "url": "https://www.instagram.com/centrointdedietetica/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Psicoalimentación Positiva",
+      "ciudad": "Huelva",
+      "sector": "nutricionista",
+      "url": "https://www.instagram.com/psicoalimentacionpositiva/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Kairon Masajes Huelva",
+      "ciudad": "Huelva",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/kaironmasajes.huelva/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Sshanti Massage",
+      "ciudad": "Huelva",
+      "sector": "masajes y reflexología",
+      "url": "https://www.instagram.com/sshanti_massage/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Masajes Luis Huelva (quiromasajista)",
+      "ciudad": "Huelva",
+      "sector": "quiromasaje",
+      "url": "https://www.instagram.com/masajes_luis_huelva/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Masajes y tratamientos corporales Valverde del Camino",
+      "ciudad": "Valverde del Camino (Huelva)",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/juani.masajista/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Hammam Al Qázeres",
+      "ciudad": "Cáceres",
+      "sector": "baños árabes y masajes",
+      "url": "https://www.instagram.com/hammamalqazeres/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Cámara de Comercio de Huelva",
+      "ciudad": "Huelva",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.instagram.com/camarahuelva/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Comercio de Huelva",
+      "ciudad": "Huelva",
+      "sector": "cuenta útil: comercio local",
+      "url": "https://www.instagram.com/comerciodehuelva/",
+      "fecha": "2026-12-18"
     }
   ],
   "facebook": [
@@ -1961,6 +2031,76 @@
       "sector": "cuenta útil: vivero de empresas",
       "url": "https://www.facebook.com/ViverosToledo/",
       "fecha": "2026-12-17"
+    },
+    {
+      "nombre": "AMI Quiromasaje Huelva",
+      "ciudad": "Huelva",
+      "sector": "quiromasaje",
+      "url": "https://www.facebook.com/quiromasajes.huelva/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Masajista Quiromasajista Huelva",
+      "ciudad": "Huelva",
+      "sector": "quiromasaje",
+      "url": "https://www.facebook.com/masajistaluis/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "La Primera Escuela de Quiromasaje de Huelva",
+      "ciudad": "Huelva",
+      "sector": "academia de quiromasaje",
+      "url": "https://www.facebook.com/cursodequiromasajehuelva/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Carolina Macías Nutrición y Dietética",
+      "ciudad": "Cáceres",
+      "sector": "nutricionista",
+      "url": "https://www.facebook.com/Carolina.Macias.Nutricion.y.Dietetica/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Violeta Floriano - Dietética y Nutrición",
+      "ciudad": "Cáceres",
+      "sector": "nutricionista",
+      "url": "https://www.facebook.com/nutricionistavioletafloriano/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Montaña G. Barroso. Dietista",
+      "ciudad": "Cáceres",
+      "sector": "nutricionista",
+      "url": "https://www.facebook.com/dietistacaceres/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "QuiroCáceres",
+      "ciudad": "Cáceres",
+      "sector": "quiromasaje",
+      "url": "https://www.facebook.com/quirocaceres/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Masajes Relajantes Cáceres",
+      "ciudad": "Cáceres",
+      "sector": "masajes",
+      "url": "https://www.facebook.com/masajesrelajantes.franco",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Cámara de Comercio Huelva",
+      "ciudad": "Huelva",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/camaracomerciohuelva/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Cámara de Comercio Cáceres",
+      "ciudad": "Cáceres",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/camaradecomerciodecaceres/",
+      "fecha": "2026-12-18"
     }
   ]
 }
