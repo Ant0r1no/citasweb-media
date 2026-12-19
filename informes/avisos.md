@@ -2,3 +2,4 @@
 - 2026-12-12: 📅 El lunes 14 toca publicar «Cómo poner un botón de reservar en Instagram, Facebook y WhatsApp (paso a paso)» (está en tu panel como borrador).
 - 2026-12-13: 📅 El lunes 14 toca publicar «Cómo poner un botón de reservar en Instagram, Facebook y WhatsApp (paso a paso)» (está en tu panel como borrador).
 - 2026-12-18: 📅 El lunes 21 toca publicar «Reservas de mesa online para bares y restaurantes: adiós a la libreta» (está en tu panel como borrador).
+- 2026-12-19: 📅 El lunes 21 toca publicar «Reservas de mesa online para bares y restaurantes: adiós a la libreta» (está en tu panel como borrador).
