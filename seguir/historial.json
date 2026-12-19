@@ -1049,6 +1049,76 @@
       "sector": "cuenta útil: comercio local",
       "url": "https://www.instagram.com/comerciodehuelva/",
       "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Cave Canem Clínica Veterinaria",
+      "ciudad": "Jaén",
+      "sector": "clínica veterinaria",
+      "url": "https://www.instagram.com/cavecanemjaen/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Peludos Clínica Veterinaria & Spa",
+      "ciudad": "Jaén",
+      "sector": "clínica veterinaria",
+      "url": "https://www.instagram.com/peludosclinicaveterinariayspa/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Multiservicios y Limpiezas Aranda",
+      "ciudad": "Jaén",
+      "sector": "empresa de limpieza",
+      "url": "https://www.instagram.com/multiserviciosaranda/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Limpiezas Grupo DelSur",
+      "ciudad": "Jaén",
+      "sector": "empresa de limpieza",
+      "url": "https://www.instagram.com/limpiezasgrupodelsurjaen/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "AMAtuCASA - Orden",
+      "ciudad": "Jaén",
+      "sector": "limpieza y orden a domicilio",
+      "url": "https://www.instagram.com/amatucasa.jaen/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Vets Girona",
+      "ciudad": "Girona",
+      "sector": "clínica veterinaria",
+      "url": "https://www.instagram.com/vetsgirona/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Clínica Veterinaria Veterhouse",
+      "ciudad": "Girona",
+      "sector": "clínica veterinaria",
+      "url": "https://www.instagram.com/veterhouse.girona.veterinari/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Acadèmia theNest Girona",
+      "ciudad": "Girona",
+      "sector": "academia",
+      "url": "https://www.instagram.com/thenestgirona/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Cambra de Comerç de Girona",
+      "ciudad": "Girona",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.instagram.com/cambragirona/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Comercio Jaén",
+      "ciudad": "Jaén",
+      "sector": "cuenta útil: comercio local",
+      "url": "https://www.instagram.com/comerciojaen/",
+      "fecha": "2026-12-19"
     }
   ],
   "facebook": [
@@ -2101,6 +2171,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.facebook.com/camaradecomerciodecaceres/",
       "fecha": "2026-12-18"
+    },
+    {
+      "nombre": "Clínica Veterinaria Don Perro",
+      "ciudad": "Jaén",
+      "sector": "clínica veterinaria",
+      "url": "https://www.facebook.com/DonPerroJaen/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Peludos Clínica Veterinaria & Spa",
+      "ciudad": "Jaén",
+      "sector": "clínica veterinaria",
+      "url": "https://www.facebook.com/peludosspayveterinaria/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "AJ Limpieza Jaén",
+      "ciudad": "Jaén",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/AJLimpiezaJaen/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Multiservicios y Limpiezas Aranda",
+      "ciudad": "Jaén",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/limpiezasypulimentosaranda/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Academia 10 Jaén",
+      "ciudad": "Jaén",
+      "sector": "academia",
+      "url": "https://www.facebook.com/academia10jaen/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "The English Academy",
+      "ciudad": "Jaén",
+      "sector": "academia de inglés",
+      "url": "https://www.facebook.com/TheEnglishAcademyJaen/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Vet&Vet Centre Veterinari",
+      "ciudad": "Girona",
+      "sector": "clínica veterinaria",
+      "url": "https://www.facebook.com/vetandvetgirona/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Canis Hospital Veterinari",
+      "ciudad": "Girona",
+      "sector": "hospital veterinario",
+      "url": "https://www.facebook.com/canisgirona/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Cámara de Comercio de Jaén",
+      "ciudad": "Jaén",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/camarajaen/",
+      "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Comercio Jaén (FEJCS)",
+      "ciudad": "Jaén",
+      "sector": "cuenta útil: federación de comercio",
+      "url": "https://www.facebook.com/ComercioJaenFEJCS/",
+      "fecha": "2026-12-19"
     }
   ]
 }
