@@ -856,7 +856,21 @@
   "facebook": true,
   "ig_media_id": "18394200982237655",
   "permalink": "https://www.instagram.com/reel/DhK6dE5BH8-/",
-  "published_at": "2026-12-20T13:34+01:00"
+  "published_at": "2026-12-20T13:34+01:00",
+  "fb_status": "published",
+  "fb_post_id": "1147214054992898",
+  "fb_permalink": "https://www.facebook.com/1147214054992898",
+  "fb_published_at": "2026-12-20T13:35+01:00",
+  "stats": {
+   "likes": 0,
+   "comments": 0,
+   "ts": "2026-12-20T13:33+01:00"
+  },
+  "fb_stats": {
+   "likes": 0,
+   "comments": 0,
+   "ts": "2026-12-20T13:33+01:00"
+  }
  },
  {
   "id": "2026-12-21-mc443250943",

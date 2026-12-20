@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 20/12/2026 11:04 (hora de Madrid)
+Última revisión: 20/12/2026 13:33 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 25
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 26
 
 En espera de activar: **3**
 
-- Pendientes: **134** · Publicadas: **26** · Con problemas: **1**
+- Pendientes: **133** · Publicadas: **27** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-20 13:30 | REELS | 2026-12-20-lucia-21 |
 | 2026-12-21 10:00 | REELS | 2026-12-21-mc443250943 |
 | 2026-12-21 18:00 | REELS | 2026-12-21-blog-reservas-de-mesa-online-bares-restaurantes |
 | 2026-12-21 18:30 | STORIES | 2026-12-21-historia-reservas-de-mesa-online-bares-restaurantes |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2026-12-28 18:30 | STORIES | 2026-12-28-historia-cita-previa-online-talleres-mecanicos |
 | 2026-12-29 10:00 | REELS | 2026-12-29-mc399799897 |
 | 2026-12-30 10:00 | REELS | 2026-12-30-fisio-propositos |
+| 2026-12-31 10:00 | REELS | 2026-12-31-checklist-2027 |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-20 13:34 | 2026-12-20-lucia-21 | https://www.instagram.com/reel/DhK6dE5BH8-/ |
 | 2026-12-19 13:34 | 2026-12-19-lucia-20 | https://www.instagram.com/reel/DhIVo4yBlbo/ |
 | 2026-12-18 13:34 | 2026-12-18-lucia-19 | https://www.instagram.com/reel/DhFw14xhNvm/ |
 | 2026-12-17 13:34 | 2026-12-17-lucia-18 | https://www.instagram.com/reel/DhDMDEXQXXJ/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-14 18:05 | 2026-12-14-blog-boton-reservar-instagram-facebook-whatsapp | https://www.instagram.com/reel/Dg78ownBXjs/ |
 | 2026-12-14 13:34 | 2026-12-14-lucia-15 | https://www.instagram.com/reel/Dg7ds99h5CE/ |
 | 2026-12-13 13:34 | 2026-12-13-lucia-14 | https://www.instagram.com/reel/Dg445tghVSb/ |
-| 2026-12-12 13:35 | 2026-12-12-lucia-13 | https://www.instagram.com/reel/Dg2ULGFo4PA/ |
