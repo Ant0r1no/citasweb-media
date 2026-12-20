@@ -1119,6 +1119,76 @@
       "sector": "cuenta útil: comercio local",
       "url": "https://www.instagram.com/comerciojaen/",
       "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Restaurante Asador Matxete",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "restaurante",
+      "url": "https://www.instagram.com/rmatxete/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Arabatxo Sidrería",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "restaurante (sidrería)",
+      "url": "https://www.instagram.com/arabatxosidreria/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Kairos Centro de Estética Avanzada",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "centro de estética",
+      "url": "https://www.instagram.com/kairos.estetica.vitoria/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "OM Estética",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "centro de estética",
+      "url": "https://www.instagram.com/om_estetica_vitoria/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Kamut Restaurant",
+      "ciudad": "Lleida",
+      "sector": "restaurante",
+      "url": "https://www.instagram.com/kamutrestaurant/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Restaurant L'Indret",
+      "ciudad": "Lleida",
+      "sector": "restaurante",
+      "url": "https://www.instagram.com/indret_lleida/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Síbaris Restaurant",
+      "ciudad": "Lleida",
+      "sector": "restaurante",
+      "url": "https://www.instagram.com/sibaris_restaurant_lleida/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Naturestetic",
+      "ciudad": "Lleida",
+      "sector": "centro de estética",
+      "url": "https://www.instagram.com/naturestetic_lleida/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Depiline Lleida",
+      "ciudad": "Lleida",
+      "sector": "centro de estética/depilación",
+      "url": "https://www.instagram.com/depilinelleida/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Cámara de Álava",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.instagram.com/camaradealava/",
+      "fecha": "2026-12-20"
     }
   ],
   "facebook": [
@@ -2241,6 +2311,76 @@
       "sector": "cuenta útil: federación de comercio",
       "url": "https://www.facebook.com/ComercioJaenFEJCS/",
       "fecha": "2026-12-19"
+    },
+    {
+      "nombre": "Basque Vitoria",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "restaurante",
+      "url": "https://www.facebook.com/BasqueVitoriaGasteiz/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Kromatiko Restaurante",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "restaurante",
+      "url": "https://www.facebook.com/kromatikorestaurante/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Centro de Estética Integral Sara Ugarte",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "centro de estética",
+      "url": "https://www.facebook.com/centrodeesteticasaraugarte/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Centro Estética Iasone",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "centro de estética",
+      "url": "https://www.facebook.com/centroesteticaiasone/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "TK Restaurant",
+      "ciudad": "Lleida",
+      "sector": "restaurante",
+      "url": "https://www.facebook.com/tklleida/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Crāpula Restaurant",
+      "ciudad": "Lleida",
+      "sector": "restaurante",
+      "url": "https://www.facebook.com/p/Cr%C4%81pula-Restaurant-100072203606675/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Innova Centre Estètic",
+      "ciudad": "Lleida",
+      "sector": "centro de estética",
+      "url": "https://www.facebook.com/centreInnovaLleida/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Centre Estètica Laura Elhombre",
+      "ciudad": "Lleida",
+      "sector": "centro de estética",
+      "url": "https://www.facebook.com/lauraeltoestetica/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Cambra de Comerç de Lleida",
+      "ciudad": "Lleida",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/cambralleida/",
+      "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Álava Comercio",
+      "ciudad": "Vitoria-Gasteiz",
+      "sector": "cuenta útil: federación de comercio",
+      "url": "https://www.facebook.com/ALAVACOMERCIO/",
+      "fecha": "2026-12-20"
     }
   ]
 }
