@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 21/12/2026 18:04 (hora de Madrid)
+Última revisión: 21/12/2026 18:32 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
 Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 28
 
 En espera de activar: **3**
 
-- Pendientes: **131** · Publicadas: **29** · Con problemas: **1**
+- Pendientes: **130** · Publicadas: **30** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-21 18:30 | STORIES | 2026-12-21-historia-reservas-de-mesa-online-bares-restaurantes |
 | 2026-12-22 18:00 | REELS | 2026-12-22-mc399799803 |
 | 2026-12-23 10:00 | REELS | 2026-12-23-mc399800319 |
 | 2026-12-24 10:00 | REELS | 2026-12-24-navidad-cierra-sin-perder |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2026-12-31 10:00 | REELS | 2026-12-31-checklist-2027 |
 | 2027-01-01 10:00 | REELS | 2027-01-01-proposito-2027 |
 | 2027-01-02 10:00 | REELS | 2027-01-02-barberia-cuesta-enero |
+| 2027-01-03 10:00 | REELS | 2027-01-03-dental-revisiones-enero |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-21 18:32 | 2026-12-21-historia-reservas-de-mesa-online-bares-restaurantes | https://www.instagram.com/stories/citasweb.es/4057186415612042123 |
 | 2026-12-21 18:05 | 2026-12-21-blog-reservas-de-mesa-online-bares-restaurantes | https://www.instagram.com/reel/DhN-NibhKhy/ |
 | 2026-12-21 10:04 | 2026-12-21-mc443250943 | https://www.instagram.com/reel/DhNHNwDpwi9/ |
 | 2026-12-20 13:34 | 2026-12-20-lucia-21 | https://www.instagram.com/reel/DhK6dE5BH8-/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-16 13:35 | 2026-12-16-lucia-17 | https://www.instagram.com/reel/DhAnVjJMDNj/ |
 | 2026-12-15 13:34 | 2026-12-15-lucia-16 | https://www.instagram.com/reel/Dg-CeWkNMYO/ |
 | 2026-12-14 18:32 | 2026-12-14-historia-boton-reservar-instagram-facebook-whatsapp | https://www.instagram.com/stories/citasweb.es/4052113027143252770 |
-| 2026-12-14 18:05 | 2026-12-14-blog-boton-reservar-instagram-facebook-whatsapp | https://www.instagram.com/reel/Dg78ownBXjs/ |
