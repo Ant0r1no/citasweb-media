@@ -1189,6 +1189,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.instagram.com/camaradealava/",
       "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Clínica Aleco Fisioterapia",
+      "ciudad": "Elche",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/clinicaaleco/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "OMYOS Fisioterapia Elche",
+      "ciudad": "Elche",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/omyosfisioterapiaelche/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Vitavinci · Fisioterapia Oncológica y Pilates",
+      "ciudad": "Elche",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/clinicavitavinci/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Westside Tattoo Studio",
+      "ciudad": "Elche",
+      "sector": "estudio de tatuaje",
+      "url": "https://www.instagram.com/westsidetattooelx/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Lazaro Tattoo Studio",
+      "ciudad": "Elche",
+      "sector": "estudio de tatuaje",
+      "url": "https://www.instagram.com/lazaro_tattoo_studio/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "CORE Fisioterapia Ourense",
+      "ciudad": "Ourense",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/coreourense/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Centro de Fisioterapia Ares",
+      "ciudad": "Ourense",
+      "sector": "fisioterapia",
+      "url": "https://www.instagram.com/aresfisioterapia/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "988 Tattoo Estudio",
+      "ciudad": "Ourense",
+      "sector": "estudio de tatuaje",
+      "url": "https://www.instagram.com/988tattooestudio/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Majin Tattoo Corp Ourense",
+      "ciudad": "Ourense",
+      "sector": "estudio de tatuaje",
+      "url": "https://www.instagram.com/majintattoocorp/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Confederación Empresarial de Ourense",
+      "ciudad": "Ourense",
+      "sector": "cuenta útil: confederación de empresarios",
+      "url": "https://www.instagram.com/ceourense/",
+      "fecha": "2026-12-21"
     }
   ],
   "facebook": [
@@ -2381,6 +2451,76 @@
       "sector": "cuenta útil: federación de comercio",
       "url": "https://www.facebook.com/ALAVACOMERCIO/",
       "fecha": "2026-12-20"
+    },
+    {
+      "nombre": "Fisioterapia Regenera",
+      "ciudad": "Elche",
+      "sector": "fisioterapia",
+      "url": "https://www.facebook.com/fisioterapiaelche/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "UniClinik Fisioterapia Elche",
+      "ciudad": "Elche",
+      "sector": "fisioterapia",
+      "url": "https://www.facebook.com/uniclinikfisioelche/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Galería 44 Estudio de Tatuajes",
+      "ciudad": "Elche",
+      "sector": "estudio de tatuaje",
+      "url": "https://www.facebook.com/p/Galer%C3%ADa-44-Estudio-de-Tatuajes-en-Elche-61558642587442/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Ghost Town Tattoo Elche",
+      "ciudad": "Elche",
+      "sector": "estudio de tatuaje",
+      "url": "https://www.facebook.com/p/Ghost-Town-Tattoo-Elche-100083344638601/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Clínica de Fisioterapia Torre de Ourense",
+      "ciudad": "Ourense",
+      "sector": "fisioterapia",
+      "url": "https://www.facebook.com/clinicadefisioterapiatorredeourense/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Fisiourense",
+      "ciudad": "Ourense",
+      "sector": "fisioterapia",
+      "url": "https://www.facebook.com/fisiourense/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Clínica Fisioauria Fisioterapia",
+      "ciudad": "Ourense",
+      "sector": "fisioterapia",
+      "url": "https://www.facebook.com/fisioauria/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Bonshyo Tattoo - Ourense Tatuajes",
+      "ciudad": "Ourense",
+      "sector": "estudio de tatuaje",
+      "url": "https://www.facebook.com/p/BONSHYO-TATTOO-OURENSE-TATUAJES-100079232420802/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "ACYSE - Asociación de Comercios y Servicios de Elche",
+      "ciudad": "Elche",
+      "sector": "cuenta útil: asociación de comercio",
+      "url": "https://www.facebook.com/ACySE.Elche2018/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "nombre": "Comercio Vivo Ourense",
+      "ciudad": "Ourense",
+      "sector": "cuenta útil: asociación de comercio",
+      "url": "https://www.facebook.com/asociacioncomerciovivoourense/",
+      "fecha": "2026-12-21"
     }
   ]
 }
