@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 23/12/2026 03:52 (hora de Madrid)
+Última revisión: 23/12/2026 10:03 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 29
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 30
 
 En espera de activar: **3**
 
-- Pendientes: **129** · Publicadas: **31** · Con problemas: **1**
+- Pendientes: **128** · Publicadas: **32** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-23 10:00 | REELS | 2026-12-23-mc399800319 |
 | 2026-12-24 10:00 | REELS | 2026-12-24-navidad-cierra-sin-perder |
 | 2026-12-25 10:00 | REELS | 2026-12-25-navidad-mientras-celebras |
 | 2026-12-26 10:00 | REELS | 2026-12-26-estetica-cuesta-enero |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2027-01-02 10:00 | REELS | 2027-01-02-barberia-cuesta-enero |
 | 2027-01-03 10:00 | REELS | 2027-01-03-dental-revisiones-enero |
 | 2027-01-04 10:00 | REELS | 2027-01-04-pelu-mujer |
+| 2027-01-04 18:00 | REELS | 2027-01-04-blog-primeros-30-dias-reservas-online |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-23 10:04 | 2026-12-23-mc399800319 | https://www.instagram.com/reel/DhSQv7UBDNu/ |
 | 2026-12-22 18:04 | 2026-12-22-mc399799803 | https://www.instagram.com/reel/DhQi7kdQMnZ/ |
 | 2026-12-21 18:32 | 2026-12-21-historia-reservas-de-mesa-online-bares-restaurantes | https://www.instagram.com/stories/citasweb.es/4057186415612042123 |
 | 2026-12-21 18:05 | 2026-12-21-blog-reservas-de-mesa-online-bares-restaurantes | https://www.instagram.com/reel/DhN-NibhKhy/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-18 13:34 | 2026-12-18-lucia-19 | https://www.instagram.com/reel/DhFw14xhNvm/ |
 | 2026-12-17 13:34 | 2026-12-17-lucia-18 | https://www.instagram.com/reel/DhDMDEXQXXJ/ |
 | 2026-12-16 13:35 | 2026-12-16-lucia-17 | https://www.instagram.com/reel/DhAnVjJMDNj/ |
-| 2026-12-15 13:34 | 2026-12-15-lucia-16 | https://www.instagram.com/reel/Dg-CeWkNMYO/ |
