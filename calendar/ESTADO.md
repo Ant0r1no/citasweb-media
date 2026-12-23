@@ -1,6 +1,6 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 22/12/2026 23:24 (hora de Madrid)
+Última revisión: 23/12/2026 03:52 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
 Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 29
