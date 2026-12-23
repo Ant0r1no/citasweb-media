@@ -1329,6 +1329,76 @@
       "sector": "cuenta útil: federación de comercio",
       "url": "https://www.instagram.com/federacioncomerciopontevedra/",
       "fecha": "2026-12-22"
+    },
+    {
+      "nombre": "Clínica Dental Segovia",
+      "ciudad": "Segovia",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/clinicadentalsegovia/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Clínica Dental Linde Segovia",
+      "ciudad": "Segovia",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/dentallindesegovia/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "SEGO Barbería",
+      "ciudad": "Segovia",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/segobarberia/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Amir Barber Shop Segovia",
+      "ciudad": "Segovia",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/amirbarbershops/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Compro Segovia",
+      "ciudad": "Segovia",
+      "sector": "cuenta útil: comercio local",
+      "url": "https://www.instagram.com/comprosegovia/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Clínica Dental GOI",
+      "ciudad": "Ciudad Real",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/goidental/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Clínica Dental Sanitas Milenium Ciudad Real",
+      "ciudad": "Ciudad Real",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/sanitas_dental_ciudadreal/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Clínica Dental Anaya & Robles",
+      "ciudad": "Ciudad Real",
+      "sector": "clínica dental",
+      "url": "https://www.instagram.com/clinicadentalanayarobles/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "CR Barbería",
+      "ciudad": "Ciudad Real",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/crbarberia_/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Bigotes & Gentlemen Barber Shop",
+      "ciudad": "Ciudad Real",
+      "sector": "barbería",
+      "url": "https://www.instagram.com/bigotes_barber_shop/",
+      "fecha": "2026-12-23"
     }
   ],
   "facebook": [
@@ -2661,6 +2731,76 @@
       "sector": "cuenta útil: asociación de comercio",
       "url": "https://www.facebook.com/compostelamonumental/",
       "fecha": "2026-12-22"
+    },
+    {
+      "nombre": "Clínica Dental Segovia",
+      "ciudad": "Segovia",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/dentalsegovia/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Clínica Dental Cervantes",
+      "ciudad": "Segovia",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/cdcervantessegovia/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Barber Shop Amir Segovia",
+      "ciudad": "Segovia",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/people/Barber-Shop-Amir-Segovia/100069125258067/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Cámara de Comercio de Segovia",
+      "ciudad": "Segovia",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/camara.segovia/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Clínica Dental GOI",
+      "ciudad": "Ciudad Real",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/GOIdental/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Vivanta Dental Ciudad Real",
+      "ciudad": "Ciudad Real",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/vivantadentalciudadreal/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Clínica Dental Anaya & Robles",
+      "ciudad": "Ciudad Real",
+      "sector": "clínica dental",
+      "url": "https://www.facebook.com/MariCruzRoblesJeronimoAnaya/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Barbería Real",
+      "ciudad": "Ciudad Real",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/BarberiaCiudadReal/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Peluquería - Barbería Bigotes & Gentlemen",
+      "ciudad": "Ciudad Real",
+      "sector": "barbería",
+      "url": "https://www.facebook.com/RomerosOldTimeShop/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Cámara de Comercio de Ciudad Real",
+      "ciudad": "Ciudad Real",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/camaradecomerciocr/",
+      "fecha": "2026-12-23"
     }
   ]
 }
