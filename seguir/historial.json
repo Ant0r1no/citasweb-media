@@ -1399,6 +1399,76 @@
       "sector": "barbería",
       "url": "https://www.instagram.com/bigotes_barber_shop/",
       "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "Vértice Peluquería",
+      "ciudad": "Huesca",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/verticesalonpeluqueria/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Peluquería Gama",
+      "ciudad": "Huesca",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/peluqueriagama/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Grupo 3 Peluquería Unisex",
+      "ciudad": "Huesca",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/grupo3peluqueria/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "La Lola Peluquería",
+      "ciudad": "Huesca",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/lalolapeluqueriahuesca/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Clínica Veterinaria Zoo",
+      "ciudad": "Huesca",
+      "sector": "clínica veterinaria",
+      "url": "https://www.instagram.com/zooveterinariohuesca/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Centro Veterinario de Huesca",
+      "ciudad": "Huesca",
+      "sector": "clínica veterinaria",
+      "url": "https://www.instagram.com/centroveterinariodehuesca/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Comercio Huesca",
+      "ciudad": "Huesca",
+      "sector": "cuenta útil: comercio local",
+      "url": "https://www.instagram.com/comerciohu/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Leti Estilistas",
+      "ciudad": "Zamora",
+      "sector": "peluquería y estética",
+      "url": "https://www.instagram.com/leti_estilistas/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Nuevo Stylo",
+      "ciudad": "Zamora",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/nuevo.stylo.zamora/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Cámara de Comercio de Zamora",
+      "ciudad": "Zamora",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.instagram.com/camarazamora/",
+      "fecha": "2026-12-24"
     }
   ],
   "facebook": [
@@ -2801,6 +2871,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.facebook.com/camaradecomerciocr/",
       "fecha": "2026-12-23"
+    },
+    {
+      "nombre": "La Lola Peluquería",
+      "ciudad": "Huesca",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/lalolapeluqueriahuesca/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Peluquería Vértice Huesca",
+      "ciudad": "Huesca",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/verticepeluqueria/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Ozono Peluqueros",
+      "ciudad": "Huesca",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/ozonopeluqueroshuesca/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Trenzzo Peluquería",
+      "ciudad": "Huesca",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/trenzzopeluqueriahuesca/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Clínica Veterinaria Zoo",
+      "ciudad": "Huesca",
+      "sector": "clínica veterinaria",
+      "url": "https://www.facebook.com/zooveterinariohuesca/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Centro Veterinario Los Olivos Huesca",
+      "ciudad": "Huesca",
+      "sector": "clínica veterinaria",
+      "url": "https://www.facebook.com/veterinariaolivos/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Leti Estilistas",
+      "ciudad": "Zamora",
+      "sector": "peluquería y estética",
+      "url": "https://www.facebook.com/letiestilistas/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Balborraz.3 Salón de Peluquería",
+      "ciudad": "Zamora",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/BALBORRAZ.3/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Albéitar Clínica Veterinaria",
+      "ciudad": "Zamora",
+      "sector": "clínica veterinaria",
+      "url": "https://www.facebook.com/albeitarzamora/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Cámara de Comercio, Industria y Servicios de Zamora",
+      "ciudad": "Zamora",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/camarazamora/",
+      "fecha": "2026-12-24"
     }
   ]
 }
