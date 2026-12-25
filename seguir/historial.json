@@ -1469,6 +1469,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.instagram.com/camarazamora/",
       "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Autoescuela Vial Auto",
+      "ciudad": "Guadalajara",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelavialauto/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Autoescuela Luz Verde",
+      "ciudad": "Guadalajara",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/luzverdeautoescuela/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Sird Auto",
+      "ciudad": "Guadalajara",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/sirdauto/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "CEOE Guadalajara",
+      "ciudad": "Guadalajara",
+      "sector": "cuenta útil: confederación de empresarios",
+      "url": "https://www.instagram.com/ceoeguadalajara/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Autoescuela Castilla",
+      "ciudad": "Palencia",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuela_castilla_palencia/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Autoescuela Forvial Palencia",
+      "ciudad": "Palencia",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuela_forvial/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "UCI Auto Palencia",
+      "ciudad": "Palencia",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/uci_auto/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Palencia Motors",
+      "ciudad": "Palencia",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/palencia.motors/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Taller Bricocar",
+      "ciudad": "Palencia",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/tallerbricocarpalencia/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Cámara de Comercio de Palencia",
+      "ciudad": "Palencia",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.instagram.com/camarapalencia/",
+      "fecha": "2026-12-25"
     }
   ],
   "facebook": [
@@ -2941,6 +3011,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.facebook.com/camarazamora/",
       "fecha": "2026-12-24"
+    },
+    {
+      "nombre": "Autoescuela Luz Verde Guadalajara",
+      "ciudad": "Guadalajara",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/AELuzVerde/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Autoescuela Vial Auto",
+      "ciudad": "Guadalajara",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/people/Autoescuela-VIAL-AUTO/100064737514458/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Autoescuela San Cristóbal Guadalajara",
+      "ciudad": "Guadalajara",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/p/Autoescuela-San-Crist%C3%B3bal-Guadalajara-100057787474539/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "CEOE Guadalajara",
+      "ciudad": "Guadalajara",
+      "sector": "cuenta útil: confederación de empresarios",
+      "url": "https://www.facebook.com/CEOEGuadalajara/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Autoescuela Luis",
+      "ciudad": "Palencia",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/autoescuelaluispalencia/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Autoescuela Forvial Palencia",
+      "ciudad": "Palencia",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/people/Autoescuela-Forvial-Palencia/100064071001776/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Centro Técnico de Conductores CTC Palencia",
+      "ciudad": "Palencia",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/PalenciaCTC/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Midas Palencia",
+      "ciudad": "Palencia",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/MidasPalencia/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Centro de Psicología Emma Navarro",
+      "ciudad": "Palencia",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/centrodepsicologiaemmanavarrodepalencia/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Psicología Palencia",
+      "ciudad": "Palencia",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/psicologiapalencia/",
+      "fecha": "2026-12-25"
     }
   ]
 }
