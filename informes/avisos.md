@@ -3,3 +3,4 @@
 - 2026-12-13: 📅 El lunes 14 toca publicar «Cómo poner un botón de reservar en Instagram, Facebook y WhatsApp (paso a paso)» (está en tu panel como borrador).
 - 2026-12-18: 📅 El lunes 21 toca publicar «Reservas de mesa online para bares y restaurantes: adiós a la libreta» (está en tu panel como borrador).
 - 2026-12-19: 📅 El lunes 21 toca publicar «Reservas de mesa online para bares y restaurantes: adiós a la libreta» (está en tu panel como borrador).
+- 2026-12-25: 📅 El lunes 28 toca publicar «Cita previa online para talleres mecánicos: menos llamadas, más coches en el elevador» (está en tu panel como borrador).
