@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 25/12/2026 09:02 (hora de Madrid)
+Última revisión: 25/12/2026 10:03 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 31
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 32
 
 En espera de activar: **3**
 
-- Pendientes: **127** · Publicadas: **33** · Con problemas: **1**
+- Pendientes: **126** · Publicadas: **34** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-25 10:00 | REELS | 2026-12-25-navidad-mientras-celebras |
 | 2026-12-26 10:00 | REELS | 2026-12-26-estetica-cuesta-enero |
 | 2026-12-27 10:00 | REELS | 2026-12-27-restaurante-reyes |
 | 2026-12-28 10:00 | REELS | 2026-12-28-taller-viajes-reyes |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2027-01-04 10:00 | REELS | 2027-01-04-pelu-mujer |
 | 2027-01-04 18:00 | REELS | 2027-01-04-blog-primeros-30-dias-reservas-online |
 | 2027-01-04 18:30 | STORIES | 2027-01-04-historia-primeros-30-dias-reservas-online |
+| 2027-01-05 18:00 | REELS | 2027-01-05-tipos-1-llama-en-mitad-del-corte |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-25 10:04 | 2026-12-25-navidad-mientras-celebras | https://www.instagram.com/reel/DhXaab9llu3/ |
 | 2026-12-24 10:04 | 2026-12-24-navidad-cierra-sin-perder | https://www.instagram.com/reel/DhU1j7WThgB/ |
 | 2026-12-23 10:04 | 2026-12-23-mc399800319 | https://www.instagram.com/reel/DhSQv7UBDNu/ |
 | 2026-12-22 18:04 | 2026-12-22-mc399799803 | https://www.instagram.com/reel/DhQi7kdQMnZ/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-20 13:34 | 2026-12-20-lucia-21 | https://www.instagram.com/reel/DhK6dE5BH8-/ |
 | 2026-12-19 13:34 | 2026-12-19-lucia-20 | https://www.instagram.com/reel/DhIVo4yBlbo/ |
 | 2026-12-18 13:34 | 2026-12-18-lucia-19 | https://www.instagram.com/reel/DhFw14xhNvm/ |
-| 2026-12-17 13:34 | 2026-12-17-lucia-18 | https://www.instagram.com/reel/DhDMDEXQXXJ/ |
