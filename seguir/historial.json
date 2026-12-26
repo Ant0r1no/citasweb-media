@@ -1539,6 +1539,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.instagram.com/camarapalencia/",
       "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Quirum Cartagena",
+      "ciudad": "Cartagena",
+      "sector": "centro de quiromasaje",
+      "url": "https://www.instagram.com/quirumcartagena/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "LatinaSpa Cartagena",
+      "ciudad": "Cartagena",
+      "sector": "centro de masajes / spa",
+      "url": "https://www.instagram.com/latinaspacartagena/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Quiromasaje Cartagena (Lidia)",
+      "ciudad": "Cartagena",
+      "sector": "quiromasaje",
+      "url": "https://www.instagram.com/quiromasaje_cartagena/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "MCarmen Marín Nutricionista",
+      "ciudad": "Cartagena",
+      "sector": "nutricionista",
+      "url": "https://www.instagram.com/nutricarm/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "COEC Cartagena",
+      "ciudad": "Cartagena",
+      "sector": "cuenta útil: confederación de empresarios",
+      "url": "https://www.instagram.com/coec_cartagena/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Nuteco",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "nutricionista",
+      "url": "https://www.instagram.com/nuteco.nutricion/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Pura Vida Nutrición",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "nutrición deportiva",
+      "url": "https://www.instagram.com/puravidanutriciondeportiva/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Marta Lozano Quiromasajista",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "quiromasaje",
+      "url": "https://www.instagram.com/martalozanoquiromasaje/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Head Face SPA & Estética Jerez",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "spa / masajes",
+      "url": "https://www.instagram.com/headfacespa/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Cámara de Comercio de Jerez",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.instagram.com/camarajerez/",
+      "fecha": "2026-12-26"
     }
   ],
   "facebook": [
@@ -3081,6 +3151,76 @@
       "sector": "psicología",
       "url": "https://www.facebook.com/psicologiapalencia/",
       "fecha": "2026-12-25"
+    },
+    {
+      "nombre": "Quiromasaje Carthago",
+      "ciudad": "Cartagena",
+      "sector": "quiromasaje",
+      "url": "https://www.facebook.com/QuiroCarthago/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Quirumcartagena",
+      "ciudad": "Cartagena",
+      "sector": "centro de quiromasaje",
+      "url": "https://www.facebook.com/people/Quirumcartagena/100063678784712/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Cenudi – Nutricionista María José Otón",
+      "ciudad": "Cartagena",
+      "sector": "nutricionista",
+      "url": "https://www.facebook.com/mariajose.cenudi/about",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Centro de Nutrición Isabel Aguirre",
+      "ciudad": "Cartagena",
+      "sector": "nutricionista",
+      "url": "https://www.facebook.com/CentroNutricionIsabelAguirre/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Cámara de Comercio de Cartagena",
+      "ciudad": "Cartagena",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/cocincartagena/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Nuteco",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "nutricionista",
+      "url": "https://www.facebook.com/nuteco.nutricion/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Esla Nutrición",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "nutricionista",
+      "url": "https://www.facebook.com/esla.nutricion/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Géminis Quiromasaje",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "quiromasaje",
+      "url": "https://www.facebook.com/centrogeminis/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Quiromasaje Jerez",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "quiromasaje y terapias manuales",
+      "url": "https://www.facebook.com/terapiascomplementariasymanualesjerez/",
+      "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Cámara de Comercio de Jerez de la Frontera",
+      "ciudad": "Jerez de la Frontera",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/camarajerez/",
+      "fecha": "2026-12-26"
     }
   ]
 }
