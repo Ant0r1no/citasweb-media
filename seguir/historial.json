@@ -1609,6 +1609,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.instagram.com/camarajerez/",
       "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Academia Recatelo Lugo",
+      "ciudad": "Lugo",
+      "sector": "academia",
+      "url": "https://www.instagram.com/academiarecatelo_/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "English Centre Lugo",
+      "ciudad": "Lugo",
+      "sector": "academia de inglés",
+      "url": "https://www.instagram.com/englishcentrelugo/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Erika Pilates Center",
+      "ciudad": "Lugo",
+      "sector": "estudio de pilates",
+      "url": "https://www.instagram.com/erikapilates/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Limpiezas Novoa",
+      "ciudad": "Lugo",
+      "sector": "empresa de limpieza",
+      "url": "https://www.instagram.com/limpiezasnovoa/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "CEL – Confederación de Empresarios de Lugo",
+      "ciudad": "Lugo",
+      "sector": "cuenta útil: confederación de empresarios",
+      "url": "https://www.instagram.com/empresarioslugo/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Federación de Comercio de Lugo",
+      "ciudad": "Lugo",
+      "sector": "cuenta útil: federación de comercio",
+      "url": "https://www.instagram.com/comerciodelugo/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Helen Doron English Cuenca",
+      "ciudad": "Cuenca",
+      "sector": "academia de inglés",
+      "url": "https://www.instagram.com/helendoroncuencaspain/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Limptraman",
+      "ciudad": "Cuenca",
+      "sector": "empresa de limpieza",
+      "url": "https://www.instagram.com/limptraman/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Limpiezas Hermanos Guijarro",
+      "ciudad": "Cuenca",
+      "sector": "empresa de limpieza",
+      "url": "https://www.instagram.com/limpiezasguijarro/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "CEOE CEPYME Cuenca",
+      "ciudad": "Cuenca",
+      "sector": "cuenta útil: confederación de empresarios",
+      "url": "https://www.instagram.com/ceoecuenca/",
+      "fecha": "2026-12-27"
     }
   ],
   "facebook": [
@@ -3221,6 +3291,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.facebook.com/camarajerez/",
       "fecha": "2026-12-26"
+    },
+    {
+      "nombre": "Pilates Ana",
+      "ciudad": "Lugo",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/pilates.lugo/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Matpilates Lugo",
+      "ciudad": "Lugo",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/people/Matpilates-lugo/100063696171925/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Limpiezas Novoa, S.A.",
+      "ciudad": "Lugo",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/LimpiezasNovoaSA/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Grupo San Froilán (Limpiezas San Froilán)",
+      "ciudad": "Lugo",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/limpiezas.sanfroilan/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Servylim Lugo Multiservicios y Limpiezas",
+      "ciudad": "Lugo",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/servylimlugo/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Escuela de Pilates Baobab Cuenca",
+      "ciudad": "Cuenca",
+      "sector": "estudio de pilates",
+      "url": "https://www.facebook.com/pilatesbaobabcuenca.es/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Helen Doron English Cuenca",
+      "ciudad": "Cuenca",
+      "sector": "academia de inglés",
+      "url": "https://www.facebook.com/helendoroncuencaspain/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Limpiezas Ciudad Encantada",
+      "ciudad": "Cuenca",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/LimpiezasCiudadEncantada/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "Servilimpia Cuenca",
+      "ciudad": "Cuenca",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/servilimpiacuenca/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "nombre": "CEOE CEPYME Cuenca",
+      "ciudad": "Cuenca",
+      "sector": "cuenta útil: confederación de empresarios",
+      "url": "https://www.facebook.com/CeoeCepymeCuenca/",
+      "fecha": "2026-12-27"
     }
   ]
 }
