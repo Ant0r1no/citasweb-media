@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 28/12/2026 18:03 (hora de Madrid)
+Última revisión: 28/12/2026 18:31 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
 Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 36
 
 En espera de activar: **3**
 
-- Pendientes: **122** · Publicadas: **38** · Con problemas: **1**
+- Pendientes: **121** · Publicadas: **39** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-28 18:30 | STORIES | 2026-12-28-historia-cita-previa-online-talleres-mecanicos |
 | 2026-12-29 10:00 | REELS | 2026-12-29-mc399799897 |
 | 2026-12-30 10:00 | REELS | 2026-12-30-fisio-propositos |
 | 2026-12-31 10:00 | REELS | 2026-12-31-checklist-2027 |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2027-01-07 18:00 | REELS | 2027-01-07-estetica-23h |
 | 2027-01-08 10:00 | REELS | 2027-01-08-vet-urgencia |
 | 2027-01-09 10:00 | REELS | 2027-01-09-vet-vacunas |
+| 2027-01-10 10:00 | REELS | 2027-01-10-limpieza-post-fiestas |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-28 18:31 | 2026-12-28-historia-cita-previa-online-talleres-mecanicos | https://www.instagram.com/stories/citasweb.es/4062259562799646922 |
 | 2026-12-28 18:05 | 2026-12-28-blog-cita-previa-online-talleres-mecanicos | https://www.instagram.com/reel/Dhf_rgYi5Bp/ |
 | 2026-12-28 10:06 | 2026-12-28-taller-viajes-reyes | https://www.instagram.com/reel/DhfI4brt64s/ |
 | 2026-12-27 10:04 | 2026-12-27-restaurante-reyes | https://www.instagram.com/reel/Dhcj93OOw_6/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-23 10:04 | 2026-12-23-mc399800319 | https://www.instagram.com/reel/DhSQv7UBDNu/ |
 | 2026-12-22 18:04 | 2026-12-22-mc399799803 | https://www.instagram.com/reel/DhQi7kdQMnZ/ |
 | 2026-12-21 18:32 | 2026-12-21-historia-reservas-de-mesa-online-bares-restaurantes | https://www.instagram.com/stories/citasweb.es/4057186415612042123 |
-| 2026-12-21 18:05 | 2026-12-21-blog-reservas-de-mesa-online-bares-restaurantes | https://www.instagram.com/reel/DhN-NibhKhy/ |
