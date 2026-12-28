@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 28/12/2026 07:01 (hora de Madrid)
+Última revisión: 28/12/2026 10:03 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 34
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 35
 
 En espera de activar: **3**
 
-- Pendientes: **124** · Publicadas: **36** · Con problemas: **1**
+- Pendientes: **123** · Publicadas: **37** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-28 10:00 | REELS | 2026-12-28-taller-viajes-reyes |
 | 2026-12-28 18:00 | REELS | 2026-12-28-blog-cita-previa-online-talleres-mecanicos |
 | 2026-12-28 18:30 | STORIES | 2026-12-28-historia-cita-previa-online-talleres-mecanicos |
 | 2026-12-29 10:00 | REELS | 2026-12-29-mc399799897 |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2027-01-05 18:00 | REELS | 2027-01-05-tipos-1-llama-en-mitad-del-corte |
 | 2027-01-06 10:00 | REELS | 2027-01-06-fecha-rebajas |
 | 2027-01-07 18:00 | REELS | 2027-01-07-estetica-23h |
+| 2027-01-08 10:00 | REELS | 2027-01-08-vet-urgencia |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-28 10:06 | 2026-12-28-taller-viajes-reyes | https://www.instagram.com/reel/DhfI4brt64s/ |
 | 2026-12-27 10:04 | 2026-12-27-restaurante-reyes | https://www.instagram.com/reel/Dhcj93OOw_6/ |
 | 2026-12-26 10:04 | 2026-12-26-estetica-cuesta-enero | https://www.instagram.com/reel/DhZ_KY-I4I3/ |
 | 2026-12-25 10:04 | 2026-12-25-navidad-mientras-celebras | https://www.instagram.com/reel/DhXaab9llu3/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-21 18:32 | 2026-12-21-historia-reservas-de-mesa-online-bares-restaurantes | https://www.instagram.com/stories/citasweb.es/4057186415612042123 |
 | 2026-12-21 18:05 | 2026-12-21-blog-reservas-de-mesa-online-bares-restaurantes | https://www.instagram.com/reel/DhN-NibhKhy/ |
 | 2026-12-21 10:04 | 2026-12-21-mc443250943 | https://www.instagram.com/reel/DhNHNwDpwi9/ |
-| 2026-12-20 13:34 | 2026-12-20-lucia-21 | https://www.instagram.com/reel/DhK6dE5BH8-/ |
