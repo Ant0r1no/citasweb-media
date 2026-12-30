@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 30/12/2026 03:47 (hora de Madrid)
+Última revisión: 30/12/2026 10:03 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 37
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 38
 
 En espera de activar: **3**
 
-- Pendientes: **120** · Publicadas: **40** · Con problemas: **1**
+- Pendientes: **119** · Publicadas: **41** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2026-12-30 10:00 | REELS | 2026-12-30-fisio-propositos |
 | 2026-12-31 10:00 | REELS | 2026-12-31-checklist-2027 |
 | 2027-01-01 10:00 | REELS | 2027-01-01-proposito-2027 |
 | 2027-01-02 10:00 | REELS | 2027-01-02-barberia-cuesta-enero |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2027-01-09 10:00 | REELS | 2027-01-09-vet-vacunas |
 | 2027-01-10 10:00 | REELS | 2027-01-10-limpieza-post-fiestas |
 | 2027-01-11 10:00 | REELS | 2027-01-11-fisio-ausencias |
+| 2027-01-11 18:00 | REELS | 2027-01-11-blog-como-salir-en-google-maps-negocio-local |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2026-12-30 10:04 | 2026-12-30-fisio-propositos | https://www.instagram.com/reel/DhkSWD9um7g/ |
 | 2026-12-29 10:06 | 2026-12-29-mc399799897 | https://www.instagram.com/reel/DhhtqGWB37M/ |
 | 2026-12-28 18:31 | 2026-12-28-historia-cita-previa-online-talleres-mecanicos | https://www.instagram.com/stories/citasweb.es/4062259562799646922 |
 | 2026-12-28 18:05 | 2026-12-28-blog-cita-previa-online-talleres-mecanicos | https://www.instagram.com/reel/Dhf_rgYi5Bp/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-25 10:04 | 2026-12-25-navidad-mientras-celebras | https://www.instagram.com/reel/DhXaab9llu3/ |
 | 2026-12-24 10:04 | 2026-12-24-navidad-cierra-sin-perder | https://www.instagram.com/reel/DhU1j7WThgB/ |
 | 2026-12-23 10:04 | 2026-12-23-mc399800319 | https://www.instagram.com/reel/DhSQv7UBDNu/ |
-| 2026-12-22 18:04 | 2026-12-22-mc399799803 | https://www.instagram.com/reel/DhQi7kdQMnZ/ |
