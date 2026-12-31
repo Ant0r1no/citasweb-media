@@ -1889,6 +1889,76 @@
       "sector": "restaurante",
       "url": "https://www.instagram.com/cachichocasabenito/",
       "fecha": "2026-12-30"
+    },
+    {
+      "nombre": "Merinos & Co Estilistas",
+      "ciudad": "Alcalá de Henares",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/merinos.estilistas/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "ZIK Studio",
+      "ciudad": "Alcalá de Henares",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/zikstudioalcala/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Clínica Veterinaria Cervantes",
+      "ciudad": "Alcalá de Henares",
+      "sector": "clínica veterinaria",
+      "url": "https://www.instagram.com/veterinariacervantes/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Animal Center Alcalá",
+      "ciudad": "Alcalá de Henares",
+      "sector": "clínica veterinaria y peluquería canina",
+      "url": "https://www.instagram.com/animalcenteralcala/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Centro Motor",
+      "ciudad": "Alcalá de Henares",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/centromotor.alcala/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Talleres Automonta",
+      "ciudad": "Alcalá de Henares",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/talleresautomonta/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Peluquería Creative",
+      "ciudad": "Reus",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/peluqueriacreativereus/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Venur Peluquería",
+      "ciudad": "Reus",
+      "sector": "peluquería",
+      "url": "https://www.instagram.com/venur.peluqueria.reus/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Bastet Clínica Veterinaria",
+      "ciudad": "Reus",
+      "sector": "clínica veterinaria",
+      "url": "https://www.instagram.com/bastetcv/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Taller Mecánico Healthycar",
+      "ciudad": "Reus",
+      "sector": "taller mecánico",
+      "url": "https://www.instagram.com/taller_mecanico_healthycar/",
+      "fecha": "2026-12-31"
     }
   ],
   "facebook": [
@@ -3781,6 +3851,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.facebook.com/p/C%C3%A1mara-de-Comercio-Delegaci%C3%B3n-de-Ponferrada-100070784880124/",
       "fecha": "2026-12-30"
+    },
+    {
+      "nombre": "Matías Sanz Peluqueros",
+      "ciudad": "Alcalá de Henares",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/MatiasSanzPeluqueros/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Peluquería y Estética Hada",
+      "ciudad": "Alcalá de Henares",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/peluqueria.hada.alcaladehenares/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "C.V. Animal Center Alcalá",
+      "ciudad": "Alcalá de Henares",
+      "sector": "clínica veterinaria",
+      "url": "https://www.facebook.com/animalcenteralcala/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Clínica Veterinaria La Garena",
+      "ciudad": "Alcalá de Henares",
+      "sector": "clínica veterinaria",
+      "url": "https://www.facebook.com/p/Cl%C3%ADnica-Veterinaria-La-Garena-100054548166208/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "AEDHE Asociación de Empresarios del Henares",
+      "ciudad": "Alcalá de Henares",
+      "sector": "cuenta útil: asociación empresarial",
+      "url": "https://www.facebook.com/1530710560568222",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Koko Perruqueria",
+      "ciudad": "Reus",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/koko.perruqueria/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Trasquilón Perruquers",
+      "ciudad": "Reus",
+      "sector": "peluquería",
+      "url": "https://www.facebook.com/trasquilon.perruquers/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Tallers Poblet",
+      "ciudad": "Reus",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/tallerspoblet/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Taller 22",
+      "ciudad": "Reus",
+      "sector": "taller mecánico",
+      "url": "https://www.facebook.com/taller22reus/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Cambra de Comerç de Reus",
+      "ciudad": "Reus",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/cambrareus/",
+      "fecha": "2026-12-31"
     }
   ]
 }
