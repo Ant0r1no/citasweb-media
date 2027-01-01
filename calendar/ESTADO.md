@@ -1,13 +1,13 @@
 # Estado del publicador (Instagram y Facebook)
 
-Última revisión: 01/01/2027 08:33 (hora de Madrid)
+Última revisión: 01/01/2027 10:03 (hora de Madrid)
 
 Cuenta: 🟢 Conectado como @citasweb.es (graph.facebook.com)  
-Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 39
+Facebook: 🟢 Facebook conectado: página CitasWeb · publicadas allí: 40
 
 En espera de activar: **3**
 
-- Pendientes: **118** · Publicadas: **42** · Con problemas: **1**
+- Pendientes: **117** · Publicadas: **43** · Con problemas: **1**
 
 ## ⚠️ Con problemas
 
@@ -19,7 +19,6 @@ En espera de activar: **3**
 
 | Fecha | Tipo | Publicación |
 |---|---|---|
-| 2027-01-01 10:00 | REELS | 2027-01-01-proposito-2027 |
 | 2027-01-02 10:00 | REELS | 2027-01-02-barberia-cuesta-enero |
 | 2027-01-03 10:00 | REELS | 2027-01-03-dental-revisiones-enero |
 | 2027-01-04 10:00 | REELS | 2027-01-04-pelu-mujer |
@@ -34,11 +33,13 @@ En espera de activar: **3**
 | 2027-01-11 10:00 | REELS | 2027-01-11-fisio-ausencias |
 | 2027-01-11 18:00 | REELS | 2027-01-11-blog-como-salir-en-google-maps-negocio-local |
 | 2027-01-11 18:30 | STORIES | 2027-01-11-historia-como-salir-en-google-maps-negocio-local |
+| 2027-01-12 18:00 | IMAGE | 2027-01-12-restaurante |
 
 ## Últimas publicadas
 
 | Fecha | Publicación | Enlace |
 |---|---|---|
+| 2027-01-01 10:04 | 2027-01-01-proposito-2027 | https://www.instagram.com/reel/DhpcATDOVP7/ |
 | 2026-12-31 10:04 | 2026-12-31-checklist-2027 | https://www.instagram.com/reel/Dhm3Hg8lHFV/ |
 | 2026-12-30 10:04 | 2026-12-30-fisio-propositos | https://www.instagram.com/reel/DhkSWD9um7g/ |
 | 2026-12-29 10:06 | 2026-12-29-mc399799897 | https://www.instagram.com/reel/DhhtqGWB37M/ |
@@ -48,4 +49,3 @@ En espera de activar: **3**
 | 2026-12-27 10:04 | 2026-12-27-restaurante-reyes | https://www.instagram.com/reel/Dhcj93OOw_6/ |
 | 2026-12-26 10:04 | 2026-12-26-estetica-cuesta-enero | https://www.instagram.com/reel/DhZ_KY-I4I3/ |
 | 2026-12-25 10:04 | 2026-12-25-navidad-mientras-celebras | https://www.instagram.com/reel/DhXaab9llu3/ |
-| 2026-12-24 10:04 | 2026-12-24-navidad-cierra-sin-perder | https://www.instagram.com/reel/DhU1j7WThgB/ |
