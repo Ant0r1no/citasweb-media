@@ -1959,6 +1959,76 @@
       "sector": "taller mecánico",
       "url": "https://www.instagram.com/taller_mecanico_healthycar/",
       "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Autoescuela Maximux Driver",
+      "ciudad": "Murcia",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuela_maximuxdriver/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Autoescuela Mar Menor",
+      "ciudad": "Murcia",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelamarmenormurcia/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Centro de Psicología Alma",
+      "ciudad": "Murcia",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/centroalma.murcia/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Centro de Psicología Pepa Fernández",
+      "ciudad": "Murcia",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/centropsico.pepafernandez/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Atiempo Psicología",
+      "ciudad": "Murcia",
+      "sector": "psicología",
+      "url": "https://www.instagram.com/atiempopsicologiacentro/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "CROEM",
+      "ciudad": "Murcia",
+      "sector": "cuenta útil: confederación de empresarios",
+      "url": "https://www.instagram.com/croemurcia/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Autoescuela Marbesula",
+      "ciudad": "Marbella",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/autoescuelamarbesula/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Autoescuela Marbella",
+      "ciudad": "Marbella",
+      "sector": "autoescuela",
+      "url": "https://www.instagram.com/auto_escuelamarbella/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "FG Nutrición Marbella",
+      "ciudad": "Marbella",
+      "sector": "nutricionista",
+      "url": "https://www.instagram.com/fgnutricion_marbella/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Nordic Nutrition Marbella",
+      "ciudad": "Marbella",
+      "sector": "nutricionista",
+      "url": "https://www.instagram.com/nordicnutritionmarbella/",
+      "fecha": "2027-01-01"
     }
   ],
   "facebook": [
@@ -3921,6 +3991,76 @@
       "sector": "cuenta útil: cámara de comercio",
       "url": "https://www.facebook.com/cambrareus/",
       "fecha": "2026-12-31"
+    },
+    {
+      "nombre": "Autoescuela Cosmos Calidad",
+      "ciudad": "Murcia",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/cosmoscalidadmurcia/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Murcia Terapia Centro de Psicología",
+      "ciudad": "Murcia",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/murciaterapia.psicologia/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Prosalud Psicología",
+      "ciudad": "Murcia",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/prosaludpsicologiamurcia/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Luz'on Centro de Psicología",
+      "ciudad": "Murcia",
+      "sector": "psicología",
+      "url": "https://www.facebook.com/carmenluzon.es/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Cámara de Comercio de Murcia",
+      "ciudad": "Murcia",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.facebook.com/camaramurcia/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Autoescuela Costa del Sol - Marbella",
+      "ciudad": "Marbella",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/aecostadelsolmarbella/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Auto Escuela San Carlos Formación",
+      "ciudad": "Marbella",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/SanCarlosFormacion/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Autoescuela Marbella",
+      "ciudad": "Marbella",
+      "sector": "autoescuela",
+      "url": "https://www.facebook.com/p/Autoescuela-Marbella-100047014846626/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "FGnutricion",
+      "ciudad": "Marbella",
+      "sector": "nutricionista",
+      "url": "https://www.facebook.com/people/FGnutricion/100031027013826/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "CIT Marbella",
+      "ciudad": "Marbella",
+      "sector": "cuenta útil: asociación de empresarios",
+      "url": "https://www.facebook.com/citmarbella/",
+      "fecha": "2027-01-01"
     }
   ]
 }
