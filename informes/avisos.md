@@ -5,3 +5,4 @@
 - 2026-12-19: 📅 El lunes 21 toca publicar «Reservas de mesa online para bares y restaurantes: adiós a la libreta» (está en tu panel como borrador).
 - 2026-12-25: 📅 El lunes 28 toca publicar «Cita previa online para talleres mecánicos: menos llamadas, más coches en el elevador» (está en tu panel como borrador).
 - 2027-01-01: 📅 El lunes 4 toca publicar «Tus primeros 30 días con reservas online: plan semana a semana» (está en tu panel como borrador).
+- 2027-01-02: 📅 El lunes 4 toca publicar «Tus primeros 30 días con reservas online: plan semana a semana» (está en tu panel como borrador).
