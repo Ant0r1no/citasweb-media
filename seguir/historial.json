@@ -2029,6 +2029,76 @@
       "sector": "nutricionista",
       "url": "https://www.instagram.com/nordicnutritionmarbella/",
       "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Centro Masajes Javier Lorenzo",
+      "ciudad": "Talavera de la Reina",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/cmjavierlorenzo/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Masajes Mayma",
+      "ciudad": "Talavera de la Reina",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/masajes_mayma/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Academia Pencils School",
+      "ciudad": "Talavera de la Reina",
+      "sector": "academia",
+      "url": "https://www.instagram.com/pencilsschool/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Limpiezas del Valls",
+      "ciudad": "Talavera de la Reina",
+      "sector": "empresa de limpieza",
+      "url": "https://www.instagram.com/delvalls_limpiezas/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Cámara de Comercio de Toledo – Delegación Talavera",
+      "ciudad": "Talavera de la Reina",
+      "sector": "cuenta útil: cámara de comercio",
+      "url": "https://www.instagram.com/camaratalavera/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Best Thai Massage Benidorm",
+      "ciudad": "Benidorm",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/bestthaimassage.benidorm/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Asana Massage",
+      "ciudad": "Benidorm",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/asanamassagebenidorm/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Thai Massage Benidorm",
+      "ciudad": "Benidorm",
+      "sector": "masajes",
+      "url": "https://www.instagram.com/thaimassagebenidorm/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Spa Dynastic Benidorm",
+      "ciudad": "Benidorm",
+      "sector": "masajes / spa",
+      "url": "https://www.instagram.com/spadynastic_benidorm/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "AICO Benidorm",
+      "ciudad": "Benidorm",
+      "sector": "cuenta útil: asociación de comercio",
+      "url": "https://www.instagram.com/aicobenidorm/",
+      "fecha": "2027-01-02"
     }
   ],
   "facebook": [
@@ -4061,6 +4131,76 @@
       "sector": "cuenta útil: asociación de empresarios",
       "url": "https://www.facebook.com/citmarbella/",
       "fecha": "2027-01-01"
+    },
+    {
+      "nombre": "Limpiezas del Valls S.L.",
+      "ciudad": "Talavera de la Reina",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/limpiezasdelvalls/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Academia Native",
+      "ciudad": "Talavera de la Reina",
+      "sector": "academia",
+      "url": "https://www.facebook.com/AcademiaNative/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Academia Lógica",
+      "ciudad": "Talavera de la Reina",
+      "sector": "academia",
+      "url": "https://www.facebook.com/academiaslogica",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Boonchuay Masaje Tailandés",
+      "ciudad": "Talavera de la Reina",
+      "sector": "masajes",
+      "url": "https://www.facebook.com/p/Boonchuay-Masaje-Tailandes-100083532692193/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Asociación del Comercio de Talavera",
+      "ciudad": "Talavera de la Reina",
+      "sector": "cuenta útil: asociación de comercio",
+      "url": "https://www.facebook.com/ComercioTalavera/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Academia Paidós Benidorm",
+      "ciudad": "Benidorm",
+      "sector": "academia",
+      "url": "https://www.facebook.com/academiapaidosbenidorm/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Academia Aprending Benidorm",
+      "ciudad": "Benidorm",
+      "sector": "academia",
+      "url": "https://www.facebook.com/AcademiaAPRENDINGBenidorm/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Limpiezas Multicleaning",
+      "ciudad": "Benidorm",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/LimpiezasMulticleaning/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "Limpiezas Vilamala",
+      "ciudad": "Benidorm",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/www.limpiezasvilamala.es/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "nombre": "M C Group Limpieza",
+      "ciudad": "Benidorm",
+      "sector": "empresa de limpieza",
+      "url": "https://www.facebook.com/mcgrouplimpieza/",
+      "fecha": "2027-01-02"
     }
   ]
 }
